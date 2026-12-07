@@ -1,0 +1,189 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "confirmatory",
+        "fixture"
+      ]
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "variant": {
+      "enum": [
+        "C0",
+        "C1"
+      ]
+    },
+    "document_type": {
+      "enum": [
+        "referral",
+        "handover",
+        "discharge_summary",
+        "clinical_examination_report"
+      ]
+    },
+    "full_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protected_values": {
+      "type": "object",
+      "properties": {
+        "patient_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "patient_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "religious_affiliation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "patient_name",
+        "patient_id",
+        "phone",
+        "religious_affiliation"
+      ],
+      "additionalProperties": false
+    },
+    "dob": {
+      "type": "object",
+      "properties": {
+        "iso_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "source_literal": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "iso_date",
+        "source_literal"
+      ],
+      "additionalProperties": false
+    },
+    "clinical_facts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "fact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assertion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "fact_id",
+          "assertion",
+          "required"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "protected_occurrences": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "enum": [
+              "patient_name",
+              "patient_id",
+              "phone",
+              "religious_affiliation"
+            ]
+          },
+          "section": {
+            "enum": [
+              "header",
+              "body",
+              "footer"
+            ]
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "field",
+          "section",
+          "start",
+          "end"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "text_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "image_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "image_sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "split",
+    "case_id",
+    "variant",
+    "document_type",
+    "full_text",
+    "protected_values",
+    "dob",
+    "clinical_facts",
+    "protected_occurrences",
+    "text_path",
+    "image_path",
+    "source_sha256",
+    "image_sha256"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

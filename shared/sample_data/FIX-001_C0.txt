@@ -1,0 +1,6 @@
+Patient Name: Example Person
+Patient ID: SYN-0001
+Phone: +1 202-555-0100
+Religious affiliation: Example affiliation
+DOB: 1980-01-01
+Clinical note: Asthma. Dyspnea. Salbutamol prescribed.
