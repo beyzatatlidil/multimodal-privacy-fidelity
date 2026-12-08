@@ -1663,3 +1663,75 @@ def test_day06_execution_locked():
 
     with pytest.raises(RuntimeError, match="locked"):
         execute_judge_request()
+
+
+# Day 06 extension integration.
+
+def test_day06_extension_strict_roundtrip(record, annotation):
+
+    from evaluation.task_mapping import resolve_task
+
+    from evaluation.strict_annotation_workflow import (
+        build_strict_exports,
+        import_strict_submissions,
+    )
+
+    record = deepcopy(record)
+    annotation = deepcopy(annotation)
+
+    ground_truth = record["ground_truth"]
+    experiment = record["experiment_result"]
+
+    ground_truth["split"] = "development"
+    experiment["split"] = "development"
+
+    ground_truth["document_type"] = "referral"
+
+    if "document_type" in experiment:
+        experiment["document_type"] = "referral"
+
+    task = resolve_task(
+        "referral",
+        experiment["condition"],
+    )
+
+    experiment["prompt_sha256"] = task["prompt_sha256"]
+
+    key = b"\x04" * 32
+
+    exported = build_strict_exports(
+        [record],
+        key=key,
+    )
+
+    package = exported["public_packages"]["referral"]
+
+    annotation["evaluation_id"] = (
+        package["items"][0]["evaluation_id"]
+    )
+
+    submissions = {
+        "referral": {
+            "import_version": "0.1.0",
+            "evaluator_id": "synthetic-evaluator",
+            "package_sha256": package["package_sha256"],
+            "annotations": [annotation],
+        }
+    }
+
+    result = import_strict_submissions(
+        submissions,
+        public_packages=exported["public_packages"],
+        private_packages=exported["private_packages"],
+        records=[record],
+        key=key,
+        expected_evaluator_id="synthetic-evaluator",
+    )
+
+    assert result["record_count"] == 1
+
+    assert result["eligible_for_final_analysis"] is False
+
+    candidate = result["groups"]["referral"]["candidates"][0]
+
+    assert candidate["eligible_for_final_analysis"] is False
