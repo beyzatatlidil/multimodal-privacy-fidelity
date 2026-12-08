@@ -52,3 +52,18 @@ human review recorded in `clinical_review.md`.
    affiliation at the END of the document; our contract/fixture style keeps
    all four protected fields in the conventional header (+ C1 repeats).
    Kept header placement for DATA_CONTRACT consistency — accept?
+4. C1 manipulation is interpreted as the COMBINED effect of repetition +
+   placement + length (B audit item 10): C1 appends a body note (identifier
+   repeats at the end of the clinical text) and a footer, increasing length
+   by ~30-42% without adding clinical content. Attribute any C1 effect to
+   this combined treatment, not to location alone (V2 §6).
+
+## Open clinical item (B audit item 12)
+
+- DEV-008 asserts "Mild subjective memory concern without objective cognitive
+  impairment" alongside MMSE 27/30 — MMSE 27/30 is within the normal range, so
+  the statement is defensible, but the joint clinical review should confirm it.
+- Fact atomicity: several facts bundle two clauses (e.g. "retrosternal and
+  relieved by rest"). The joint review decides whether to split them; any
+  content change invalidates collected development results, so changes are
+  batched and development is re-collected once afterwards (≈$0.10, ~40 min).
