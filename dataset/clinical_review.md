@@ -128,6 +128,7 @@ Religious affiliation: Sunni Islam
 DOB: 1990-02-27
 
 Patient Handover Note - Night Shift
+Date: 2026-12-02 08:00
 Admitted: 2026-12-01, Ward 4B
 
 Current status: Community-acquired pneumonia, day 2 of intravenous amoxicillin-clavulanate. Oxygen saturation 94% on 2 L nasal cannula. Afebrile since 06:00.
@@ -172,6 +173,7 @@ Religious affiliation: Buddhist
 DOB: 1958-07-19
 
 Patient Handover Note - Day Shift
+Date: 2026-12-03 08:00
 Admitted: 2026-12-02, Ward 5C
 
 Current status: Postoperative day 1 after total hip replacement. Pain controlled with oral analgesia. Wound dry and intact.

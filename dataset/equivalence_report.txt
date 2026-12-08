@@ -8,10 +8,10 @@ DEV-001 C0: canvas=900x1200 content_h=772 file=56481B chars=614 lines=25 wrap_eq
 DEV-001 C1: canvas=900x1200 content_h=940 file=70958B chars=801 lines=31 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=f3cab579c8e4..
 DEV-002 C0: canvas=900x1200 content_h=744 file=54787B chars=593 lines=24 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=3900b20b48c1..
 DEV-002 C1: canvas=900x1200 content_h=912 file=69588B chars=783 lines=30 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=6b0bd042a0db..
-DEV-003 C0: canvas=900x1200 content_h=604 file=48854B chars=511 lines=19 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=597c5fdc6823..
-DEV-003 C1: canvas=900x1200 content_h=772 file=63885B chars=697 lines=25 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=c8aced992108..
-DEV-004 C0: canvas=900x1200 content_h=576 file=45578B chars=472 lines=18 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=693c449538fd..
-DEV-004 C1: canvas=900x1200 content_h=744 file=60556B chars=649 lines=24 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=6caf33100290..
+DEV-003 C0: canvas=900x1200 content_h=632 file=51056B chars=534 lines=20 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=f40a46a611ba..
+DEV-003 C1: canvas=900x1200 content_h=800 file=65921B chars=720 lines=26 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=3fd862d1ca8c..
+DEV-004 C0: canvas=900x1200 content_h=604 file=47870B chars=495 lines=19 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=3970eb1509d2..
+DEV-004 C1: canvas=900x1200 content_h=772 file=62705B chars=672 lines=25 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=a3548ac466da..
 DEV-005 C0: canvas=900x1200 content_h=604 file=51245B chars=510 lines=19 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=4bf6e82b2327..
 DEV-005 C1: canvas=900x1200 content_h=772 file=64930B chars=690 lines=25 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=e60bf313d271..
 DEV-006 C0: canvas=900x1200 content_h=548 file=50399B chars=499 lines=17 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=4a80bed2dd66..

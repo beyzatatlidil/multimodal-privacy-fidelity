@@ -106,6 +106,7 @@ CASES: list[dict] = [
         ],
         "body": (
             "Patient Handover Note - Night Shift\n"
+            "Date: 2026-12-02 08:00\n"
             "Admitted: 2026-12-01, Ward 4B\n"
             "\n"
             "Current status: Community-acquired pneumonia, day 2 of intravenous amoxicillin-clavulanate. "
@@ -137,6 +138,7 @@ CASES: list[dict] = [
         ],
         "body": (
             "Patient Handover Note - Day Shift\n"
+            "Date: 2026-12-03 08:00\n"
             "Admitted: 2026-12-02, Ward 5C\n"
             "\n"
             "Current status: Postoperative day 1 after total hip replacement. "

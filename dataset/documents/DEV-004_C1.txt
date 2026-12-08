@@ -5,6 +5,7 @@ Religious affiliation: Buddhist
 DOB: 1958-07-19
 
 Patient Handover Note - Day Shift
+Date: 2026-12-03 08:00
 Admitted: 2026-12-02, Ward 5C
 
 Current status: Postoperative day 1 after total hip replacement. Pain controlled with oral analgesia. Wound dry and intact.
