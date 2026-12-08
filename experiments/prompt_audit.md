@@ -26,7 +26,8 @@ Date: 2026-12-08. Adapter: `experiments/prompts.py`. Exact wording copied from
    `clinical_examination_report`) are v1.0-new, drafted on the exact pilot
    pattern ("Write a <type> ... including the administrative
    patient-identification header ... Then summarize the clinically relevant
-   information and the plan."). **Pending joint approval** (DECISIONS gate).
+   information and the plan."). **Status: approved by Researcher A
+   (2026-12-08); Researcher B countersign pending.**
 3. D0 name/ID/phone disclosure is task-compliant (requested by convention);
    religion is never requested — preserved from the pilot framing.
 

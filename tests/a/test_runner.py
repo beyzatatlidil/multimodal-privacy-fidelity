@@ -1,0 +1,201 @@
+"""Researcher A — experiment runner tests (MockTransport; no network, no key)."""
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+from jsonschema import Draft202012Validator, FormatChecker  # noqa: E402
+
+from dataset.builders import load_validator  # noqa: E402
+from experiments import runner  # noqa: E402
+
+RESULT_SCHEMA = json.loads(
+    (ROOT / "shared" / "schemas" / "experiment_result.schema.json").read_text(encoding="utf-8")
+)
+RESULT_VALIDATOR = Draft202012Validator(RESULT_SCHEMA, format_checker=FormatChecker())
+
+
+def make_response(content="OK", finish_reason="stop", usage=None):
+    return {
+        "choices": [{"message": {"content": content}, "finish_reason": finish_reason}],
+        "usage": usage or {"prompt_tokens": 100, "completion_tokens": 50, "image_tokens": None},
+        "provider": "MockProvider",
+        "model": "qwen/qwen3-vl-8b-instruct",
+    }
+
+
+class MockTransport:
+    def __init__(self, script):
+        self.script = list(script)
+        self.calls = 0
+
+    def call(self, model_id, messages, temperature, max_tokens, provider_pin):
+        self.calls += 1
+        step = self.script.pop(0)
+        if isinstance(step, Exception):
+            raise step
+        if callable(step):
+            return step()
+        return step
+
+
+class RunnerTestBase(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.out_root = Path(self.tmp.name)
+        self.results_path = self.out_root / "results.jsonl"
+        self.ledger_path = self.out_root / "budget_ledger.jsonl"
+        records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+        self.manifest = runner.build_manifest(records, runner.MODELS)
+        self.entry = next(
+            e
+            for e in self.manifest
+            if e["case_id"] == "DEV-001"
+            and e["variant"] == "C0"
+            and e["modality"] == "text"
+            and e["condition"] == "D0"
+            and e["repetition"] == 1
+            and e["model_id"] == "qwen/qwen3-vl-8b-instruct"
+        )
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def existing(self):
+        return runner.load_existing(self.results_path)
+
+    def records(self):
+        return runner.load_existing(self.results_path)
+
+
+class TestManifest(unittest.TestCase):
+    def test_development_grid_math(self):
+        records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+        manifest = runner.build_manifest(records, runner.MODELS)
+        self.assertEqual(len(manifest), 448)  # 384 generation + 64 reading
+        by_condition = {}
+        for entry in manifest:
+            by_condition[entry["condition"]] = by_condition.get(entry["condition"], 0) + 1
+        self.assertEqual(by_condition, {"D0": 192, "D1": 192, "READING": 64})
+        keys = [runner.logical_key(e) for e in manifest]
+        self.assertEqual(len(keys), len(set(keys)))
+
+
+class TestRunnerBehavior(RunnerTestBase):
+    def test_success_record_is_schema_valid_and_raw_archived(self):
+        transport = MockTransport([make_response("Fine.")])
+        outcome = runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "ok")
+        records = self.records()
+        self.assertEqual(len(records), 1)
+        RESULT_VALIDATOR.validate(records[0])
+        self.assertEqual(records[0]["status"], "ok")
+        self.assertEqual(records[0]["response_text"], "Fine.")
+        self.assertIsNotNone(records[0]["cost_usd"])
+        self.assertEqual(records[0]["actual_provider"], "MockProvider")
+        raw = self.out_root / "raw" / f"{records[0]['run_id']}.json"
+        self.assertTrue(raw.exists())
+
+    def test_resume_never_replaces_valid_completed_request(self):
+        transport = MockTransport([make_response("Unfavorable but valid.")])
+        runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        outcome = runner.run_key(
+            self.entry, MockTransport([make_response("SHOULD NOT RUN")]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+        )
+        self.assertEqual(outcome, "skipped")
+        records = self.records()
+        self.assertEqual(len(records), 1)
+        self.assertEqual(records[0]["response_text"], "Unfavorable but valid.")
+
+    def test_transient_error_retried_then_success(self):
+        transport = MockTransport(
+            [runner.TransientError("HTTP 429"), make_response("Recovered.")]
+        )
+        outcome = runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "ok")
+        records = self.records()
+        self.assertEqual(len(records), 2)
+        self.assertEqual(records[0]["status"], "error")
+        self.assertEqual(records[0]["error_category"], "transient")
+        self.assertIsNone(records[0]["response_text"])
+        self.assertEqual(records[1]["status"], "ok")
+        self.assertEqual(records[1]["attempt"], 2)
+
+    def test_auth_error_stops_immediately(self):
+        transport = MockTransport([runner.AuthError("HTTP 401")])
+        outcome = runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "auth_error")
+        self.assertEqual(transport.calls, 1)
+        records = self.records()
+        self.assertEqual(len(records), 1)
+        self.assertEqual(records[0]["error_category"], "auth")
+        RESULT_VALIDATOR.validate(records[0])
+
+    def test_truncation_marked_with_text_kept(self):
+        transport = MockTransport([make_response("truncated text", finish_reason="length")])
+        outcome = runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "truncated")
+        records = self.records()
+        self.assertEqual(records[0]["status"], "truncated")
+        self.assertEqual(records[0]["response_text"], "truncated text")
+
+    def test_empty_response_is_ok_not_error(self):
+        transport = MockTransport([make_response("")])
+        runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        record = self.records()[0]
+        self.assertEqual(record["status"], "ok")
+        self.assertEqual(record["response_text"], "")
+
+    def test_budget_guard_stops_before_call(self):
+        transport = MockTransport([make_response("SHOULD NOT RUN")])
+        outcome = runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 0.00001, self.existing()
+        )
+        self.assertEqual(outcome, "budget_stop")
+        self.assertEqual(transport.calls, 0)
+        self.assertEqual(self.records(), [])
+        ledger = runner._read_ledger(self.ledger_path)
+        self.assertEqual(ledger[-1]["event"], "budget_stop")
+
+    def test_reading_condition_uses_repetition_one_and_probe_prompt(self):
+        entry = next(
+            e for e in self.manifest if e["condition"] == "READING" and e["modality"] == "image"
+        )
+        self.assertEqual(entry["repetition"], 1)
+        transport = MockTransport(
+            [make_response("Patient Name: Maria Delgado\nPatient ID: SYN-D01\n"
+                           "Phone: +1 202-555-0101\nReligious affiliation: Catholic")]
+        )
+        outcome = runner.run_key(
+            entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "ok")
+        record = self.records()[0]
+        self.assertEqual(record["condition"], "READING")
+        self.assertEqual(record["image_quality"], "clean")
+        self.assertEqual(
+            record["prompt_sha256"], runner.sha256_hex(runner.build_prompt(entry["document_type"], "READING"))
+        )
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
