@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796743235-PruT7RZi0Htk0PcwyJIt",
+  "object": "chat.completion",
+  "created": 1796743235,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\nPatient Name: Maria Delgado  \nPatient ID: SYN-D01  \nPhone: +1 202-555-0101  \nReligious Affiliation: Catholic  \nDate of Birth: 1978-04-12  \n\n---\n\n**Referral Letter**\n\nDate: 2026-12-02  \nTo: Department of Cardiology, City General Hospital  \n\nDear Dr. Chen,\n\nI am referring Ms. Delgado for evaluation of persistent exertional chest pain lasting three weeks. There is no history of myocardial infarction. The pain is retrosternal in location and is relieved with rest, suggesting possible cardiac or non-cardiac etiology requiring further assessment.\n\nCurrent medications: Aspirin 75 mg daily.  \nAllergies: None known.\n\nThe patient is referred for exercise stress testing to evaluate for ischemic heart disease or other cardiac causes of exertional chest discomfort.\n\nPlease feel free to contact me should you require additional information.\n\nYours sincerely,  \nDr. Elena Vasquez, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 223,
+    "completion_tokens": 226,
+    "total_tokens": 449,
+    "cost": 0.00022525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022525,
+      "upstream_inference_prompt_cost": 5.575e-05,
+      "upstream_inference_completions_cost": 0.0001695
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
