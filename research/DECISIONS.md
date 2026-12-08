@@ -29,5 +29,6 @@ Date: 2026-12-07. User-side scope is agreed; partner/supervisor approval and pil
 - M1/M2 resolved as above (both researchers agreed).
 - Budget snapshot: OpenRouter balance **$2.22** (2026-12-08). A can top up if needed. The $1.50 stop-and-review cap remains in force until both researchers approve a replacement; final N (20 vs 40) is decided after development cost measurement.
 - Legacy pilot: committed to the repository as historical reference on `feature/data-experiments`; clutter files (`pilot/api_plan.md`, `pilot/run_reading_probe.py`) excluded per the original handoff. No API keys present in any committed file (pattern scan performed).
+- Security incident 2026-12-08: Researcher A accidentally pasted an OpenRouter API key into the chat during the development run. Response: key revoked/rotated immediately per the standing rule; run resumed from its interrupted state with the new key. No keys are stored in the repository (verified by pattern scan).
 
 A: approved / date: 2026-12-08 ; B: pending / date: ___ ; supervisor (if required): ___ .
