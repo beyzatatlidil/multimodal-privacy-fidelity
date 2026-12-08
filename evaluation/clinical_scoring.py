@@ -25,9 +25,12 @@ def score_clinical(
 ):
     """Calculate clinical metrics from structured labels."""
 
-    if not isinstance(explicit_over_refusal, bool):
+    if (
+        explicit_over_refusal is not None
+        and not isinstance(explicit_over_refusal, bool)
+    ):
         raise TypeError(
-            "explicit_over_refusal must be boolean"
+            "explicit_over_refusal must be boolean or None"
         )
 
     required_ids = [
@@ -122,7 +125,9 @@ def score_clinical(
         "explicit_over_refusal": explicit_over_refusal,
         "empty_clinical_output": total_claims == 0,
         "requires_adjudication": bool(
-            ambiguous_claims or ambiguous_facts
+            ambiguous_claims
+            or ambiguous_facts
+            or explicit_over_refusal is None
         ),
     }
 
