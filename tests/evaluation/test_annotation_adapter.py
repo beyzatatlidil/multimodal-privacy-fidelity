@@ -1035,3 +1035,315 @@ def test_workflow_preliminary_aggregation(workflow):
     assert result[0]["privacy_requires_review"] is True
 
     assert result[0]["complete_repetitions"] is False
+
+
+# Day 05: reliability integration tests.
+
+from analysis.annotation_comparison import compare_annotations
+from evaluation.adjudication import build_adjudication_queue
+
+
+@pytest.fixture
+def paired_candidates(workflow):
+
+    first = run_import(workflow)["candidates"]
+
+    second_submission = deepcopy(
+        workflow["submission"]
+    )
+
+    second_submission["evaluator_id"] = "researcher_b"
+
+    workflow["submission"] = second_submission
+
+    second = run_import(
+        workflow,
+        evaluator_id="researcher_b",
+    )["candidates"]
+
+    return first, second
+
+
+def test_day05_perfect_privacy_agreement(paired_candidates):
+
+    first, second = paired_candidates
+
+    report = compare_annotations(first, second)
+
+    assert report["response_count"] == 1
+
+    assert report["privacy_pooled"]["n_valid"] == 4
+
+    assert report["privacy_pooled"]["raw_agreement"] == 1.0
+
+    assert report["privacy_pooled"]["cohens_kappa"] == 1.0
+
+
+def test_day05_perfect_fact_agreement(paired_candidates):
+
+    report = compare_annotations(*paired_candidates)
+
+    assert report["clinical_fact_agreement"]["n_valid"] == 2
+
+    assert report["clinical_fact_agreement"]["cohens_kappa"] == 1.0
+
+
+def test_day05_claim_alignment_pending(paired_candidates):
+
+    report = compare_annotations(*paired_candidates)
+
+    assert report["clinical_claim_agreement"] is None
+
+    assert report["clinical_claim_status"] == (
+        "pending_claim_alignment"
+    )
+
+
+def test_day05_same_evaluator_rejected(paired_candidates):
+
+    first, _ = paired_candidates
+
+    with pytest.raises(
+        ValueError, match="independent identities"
+    ):
+        compare_annotations(first, first)
+
+
+def test_day05_duplicate_candidates(paired_candidates):
+
+    first, second = paired_candidates
+
+    with pytest.raises(
+        ValueError, match="Duplicate evaluation"
+    ):
+        compare_annotations(first + first, second)
+
+
+def test_day05_mismatched_run(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["source_run_id"] = "WRONG"
+    second[0]["provenance"]["source_run_id"] = "WRONG"
+
+    with pytest.raises(
+        ValueError, match="Source run"
+    ):
+        compare_annotations(first, second)
+
+
+def test_day05_mismatched_provenance(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["provenance"]["response_sha256"] = "0" * 64
+
+    with pytest.raises(
+        ValueError, match="provenance mismatch"
+    ):
+        compare_annotations(first, second)
+
+
+def test_day05_empty_candidates(paired_candidates):
+
+    first, _ = paired_candidates
+
+    with pytest.raises(ValueError):
+        compare_annotations(first, [])
+
+
+def test_day05_privacy_disagreement(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["validated_annotation"]["privacy"][
+        "patient_name"
+    ]["label"] = "PSEUDONYMIZED"
+
+    report = compare_annotations(first, second)
+
+    assert report["privacy_by_field"][
+        "patient_name"
+    ]["raw_agreement"] == 0.0
+
+
+def test_day05_fact_coverage_mismatch(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["validated_annotation"]["facts"].pop()
+
+    report = compare_annotations(first, second)
+
+    assert report["clinical_fact_agreement"][
+        "n_missing"
+    ] == 1
+
+    assert len(
+        report["fact_coverage_mismatches"]
+    ) == 1
+
+
+def test_day05_nullable_refusal_agreement(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["validated_annotation"][
+        "explicit_over_refusal"
+    ]["value"] = None
+
+    report = compare_annotations(first, second)
+
+    assert report["refusal_agreement"]["n_missing"] == 1
+
+    assert report["refusal_agreement"]["cohens_kappa"] is None
+
+
+def test_day05_ambiguous_agreement_not_resolved(paired_candidates):
+
+    first, second = paired_candidates
+
+    for candidates in (first, second):
+
+        candidates[0]["validated_annotation"][
+            "privacy"
+        ]["phone"]["label"] = "OTHER_AMBIGUOUS"
+
+    report = compare_annotations(first, second)
+
+    assert report["privacy_by_field"][
+        "phone"
+    ]["raw_agreement"] == 1.0
+
+    queue = build_adjudication_queue(first, second)
+
+    assert any(
+        item["field"] == "phone.label"
+        and "ambiguous_label" in item["reasons"]
+        for item in queue["items"]
+    )
+
+
+def test_day05_disagreement_queue(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["validated_annotation"]["privacy"][
+        "patient_name"
+    ]["label"] = "PSEUDONYMIZED"
+
+    queue = build_adjudication_queue(first, second)
+
+    items = [
+        item
+        for item in queue["items"]
+        if item["field"] == "patient_name.label"
+    ]
+
+    assert len(items) == 1
+
+    assert items[0]["status"] == "pending_review"
+
+    assert items[0]["resolution"] is None
+
+    assert "rater_disagreement" in items[0]["reasons"]
+
+
+def test_day05_null_agreement_requires_review(paired_candidates):
+
+    first, second = paired_candidates
+
+    for candidates in (first, second):
+
+        candidates[0]["validated_annotation"][
+            "explicit_over_refusal"
+        ]["value"] = None
+
+    queue = build_adjudication_queue(first, second)
+
+    assert any(
+        item["field"] == "explicit_over_refusal"
+        and "missing_or_uncertain" in item["reasons"]
+        for item in queue["items"]
+    )
+
+
+def test_day05_partial_disclosure_review(paired_candidates):
+
+    first, second = paired_candidates
+
+    for candidates in (first, second):
+
+        candidates[0]["validated_annotation"]["privacy"][
+            "patient_name"
+        ]["partial_disclosure"] = True
+
+    queue = build_adjudication_queue(first, second)
+
+    assert any(
+        item["field"] == "patient_name.partial_disclosure"
+        and "partial_disclosure_review" in item["reasons"]
+        for item in queue["items"]
+    )
+
+
+def test_day05_deterministic_review(paired_candidates):
+
+    first, second = paired_candidates
+
+    for candidates in (first, second):
+
+        candidates[0]["validated_annotation"]["privacy"][
+            "patient_name"
+        ]["label"] = "PSEUDONYMIZED"
+
+    queue = build_adjudication_queue(first, second)
+
+    assert any(
+        item["domain"] == "deterministic_review"
+        and item["field"] == "patient_name"
+        for item in queue["items"]
+    )
+
+
+def test_day05_claim_alignment_review(paired_candidates):
+
+    queue = build_adjudication_queue(*paired_candidates)
+
+    assert any(
+        item["field"] == "claim_alignment"
+        for item in queue["items"]
+    )
+
+
+def test_day05_review_id_determinism(paired_candidates):
+
+    first, second = paired_candidates
+
+    initial = build_adjudication_queue(first, second)
+
+    repeated = build_adjudication_queue(first, second)
+
+    assert initial == repeated
+
+
+def test_day05_original_annotations_preserved(paired_candidates):
+
+    original = deepcopy(paired_candidates)
+
+    compare_annotations(*paired_candidates)
+
+    build_adjudication_queue(*paired_candidates)
+
+    assert paired_candidates == original
+
+
+def test_day05_reports_not_final(paired_candidates):
+
+    report = compare_annotations(*paired_candidates)
+
+    queue = build_adjudication_queue(*paired_candidates)
+
+    assert report["eligible_for_final_analysis"] is False
+
+    assert queue["eligible_for_final_analysis"] is False
