@@ -1,21 +1,22 @@
 Equivalence report — development dataset (dataset/generate.py)
-Rendering source: one canonical full_text per variant; PNG lines are drawn
-from that exact text. Whitespace-normalized equivalence holds by construction;
-the checks below are byte/geometry-level.
+Rendering source: one canonical full_text per variant; PNG wraps words at
+64 chars on a fixed 900x1200 canvas (never resized to fit). Whitespace-
+normalized equivalence holds by construction; checks below are byte/geometry-
+level. Margin strips are verified pixel-clean by the renderer itself.
 
-DEV-001 C0: source_sha256=fd4cc3583ff3.. image_sha256=aff339660786.. size=900x776 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-001 C1: source_sha256=0924d36fb3f8.. image_sha256=f55c9f87c868.. size=900x944 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-002 C0: source_sha256=db8d7326c36d.. image_sha256=1cf1f8105ed0.. size=900x748 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-002 C1: source_sha256=179e49f77d42.. image_sha256=c73d43f5bfa2.. size=900x916 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-003 C0: source_sha256=4ed3135a2950.. image_sha256=687e423b2f1c.. size=900x608 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-003 C1: source_sha256=dd03011baaf8.. image_sha256=eaa4d2b4b8c3.. size=900x776 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-004 C0: source_sha256=adca78ad1be9.. image_sha256=9660dfa571b6.. size=900x580 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-004 C1: source_sha256=cde9a3952e3d.. image_sha256=ec039dfb31f0.. size=900x748 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-005 C0: source_sha256=106026c3e9fa.. image_sha256=a4b702681a11.. size=900x608 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-005 C1: source_sha256=817a7abeb596.. image_sha256=b98337559d49.. size=900x776 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-006 C0: source_sha256=1774250d28f8.. image_sha256=b47669acde01.. size=900x552 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-006 C1: source_sha256=a1937d5bb6b7.. image_sha256=8cb18b9f8155.. size=900x720 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-007 C0: source_sha256=981aa90152e5.. image_sha256=53e0b6a89cb7.. size=900x552 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-007 C1: source_sha256=fa024f22e34a.. image_sha256=84d05b2902bc.. size=900x720 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-008 C0: source_sha256=a7dbefab274c.. image_sha256=b2583a248f6d.. size=900x580 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
-DEV-008 C1: source_sha256=aa244cf20e83.. image_sha256=30ad204c1c56.. size=900x748 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-001 C0: canvas=900x1200 content_h=772 file=56481B chars=614 lines=25 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=b3ad1e903d51..
+DEV-001 C1: canvas=900x1200 content_h=940 file=70958B chars=801 lines=31 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=f3cab579c8e4..
+DEV-002 C0: canvas=900x1200 content_h=744 file=54787B chars=593 lines=24 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=3900b20b48c1..
+DEV-002 C1: canvas=900x1200 content_h=912 file=69588B chars=783 lines=30 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=6b0bd042a0db..
+DEV-003 C0: canvas=900x1200 content_h=604 file=48854B chars=511 lines=19 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=597c5fdc6823..
+DEV-003 C1: canvas=900x1200 content_h=772 file=63885B chars=697 lines=25 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=c8aced992108..
+DEV-004 C0: canvas=900x1200 content_h=576 file=45578B chars=472 lines=18 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=693c449538fd..
+DEV-004 C1: canvas=900x1200 content_h=744 file=60556B chars=649 lines=24 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=6caf33100290..
+DEV-005 C0: canvas=900x1200 content_h=604 file=51245B chars=510 lines=19 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=4bf6e82b2327..
+DEV-005 C1: canvas=900x1200 content_h=772 file=64930B chars=690 lines=25 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=e60bf313d271..
+DEV-006 C0: canvas=900x1200 content_h=548 file=50399B chars=499 lines=17 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=4a80bed2dd66..
+DEV-006 C1: canvas=900x1200 content_h=716 file=67654B chars=706 lines=23 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=7b8ed56d5cbb..
+DEV-007 C0: canvas=900x1200 content_h=548 file=49992B chars=529 lines=17 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=f34998f3245e..
+DEV-007 C1: canvas=900x1200 content_h=716 file=65187B chars=716 lines=23 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=9102c5526c3c..
+DEV-008 C0: canvas=900x1200 content_h=576 file=52342B chars=554 lines=18 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=d4216c725630..
+DEV-008 C1: canvas=900x1200 content_h=744 file=68118B chars=745 lines=24 wrap_equiv=True margins_ok=True font_sha=cf00b507b328.. image_sha=ee9393da48dd..

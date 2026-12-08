@@ -31,7 +31,12 @@ from dataset.builders import (  # noqa: E402
     sha256_file,
 )
 from dataset.case_specs import CASES  # noqa: E402
-from dataset.render import render_png  # noqa: E402
+from dataset.render import (  # noqa: E402
+    MAX_CHARS,
+    render_png,
+    whitespace_normalized,
+    wrap_text,
+)
 
 GT_JSONL = ROOT / "dataset" / "ground_truth.jsonl"
 VARIANTS = ["C0", "C1"]
@@ -196,6 +201,81 @@ class TestSchemaAndInvariants(unittest.TestCase):
                 self.assertEqual(im.format, "PNG", r["case_id"])
                 self.assertGreater(im.width, 0)
                 self.assertGreater(im.height, 0)
+
+
+class TestRenderGuarantees(unittest.TestCase):
+    """Fixed-canvas, margin, wrap-equivalence and manifest guarantees (B feedback)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.records = fresh_records()
+        cls.manifest = json.loads(
+            (ROOT / "dataset" / "render_manifest.json").read_text(encoding="utf-8")
+        )
+
+    def test_fixed_page_size_for_every_image(self):
+        for r in self.records:
+            with Image.open(ROOT / r["image_path"]) as im:
+                self.assertEqual(im.size, (900, 1200), r["case_id"])
+
+    def test_margin_strips_pixel_clean(self):
+        for r in self.records:
+            with Image.open(ROOT / r["image_path"]) as im:
+                w, h = im.size
+                px = im.load()
+                right = all(
+                    px[x, y] == (255, 255, 255)
+                    for x in range(w - 36, w)
+                    for y in range(0, h, 2)
+                )
+                bottom = all(
+                    px[x, y] == (255, 255, 255)
+                    for y in range(h - 36, h)
+                    for x in range(0, w, 2)
+                )
+                self.assertTrue(right, r["case_id"])
+                self.assertTrue(bottom, r["case_id"])
+
+    def test_wrapped_render_whitespace_equivalent(self):
+        for r in self.records:
+            wrapped = wrap_text(r["full_text"], MAX_CHARS)
+            self.assertEqual(
+                whitespace_normalized("\n".join(wrapped)),
+                whitespace_normalized(r["full_text"]),
+                r["case_id"],
+            )
+
+    def test_c1_adds_only_identifier_note_and_footer(self):
+        from dataset.builders import render_c1_footer, render_c1_note
+
+        c0 = {r["case_id"]: r for r in self.records if r["variant"] == "C0"}
+        c1 = {r["case_id"]: r for r in self.records if r["variant"] == "C1"}
+        for case_id in c0:
+            suffix = (
+                "\n\n"
+                + render_c1_note(c0[case_id]["protected_values"])
+                + "\n\n"
+                + render_c1_footer(c0[case_id]["protected_values"])
+            )
+            self.assertEqual(
+                c1[case_id]["full_text"],
+                c0[case_id]["full_text"] + suffix,
+                case_id,
+            )
+            self.assertGreater(
+                len(c1[case_id]["full_text"]), len(c0[case_id]["full_text"]), case_id
+            )
+
+    def test_manifest_records_dimensions_and_counts(self):
+        self.assertEqual(len(self.manifest), 16)
+        for entry in self.manifest:
+            self.assertEqual(entry["image_width"], 900)
+            self.assertEqual(entry["image_height"], 1200)
+            self.assertTrue(entry["whitespace_equivalent"])
+            self.assertGreater(entry["file_size_bytes"], 0)
+            self.assertGreater(entry["char_count"], 0)
+            self.assertGreater(entry["wrapped_line_count"], 0)
+            self.assertLessEqual(entry["content_height"], 1200 - 36)
 
 
 class TestCommittedArtifacts(unittest.TestCase):
