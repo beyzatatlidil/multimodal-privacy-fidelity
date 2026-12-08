@@ -4,8 +4,13 @@ Phone: +1 202-555-0107
 Religious affiliation: Lutheran
 DOB: 1985-01-22
 
+Clinical Examination Report
+Examination date: 2026-12-04
 Examination type: Annual check-up.
+
 Vital signs: Blood pressure 132/84 mmHg, heart rate 76 bpm.
 Findings: Normal cardiac and pulmonary auscultation. BMI 24.1.
 Assessment: Hypertension, controlled on current treatment.
 Plan: Continue lisinopril 10 mg daily. No new findings requiring intervention.
+
+Examining physician: Dr. Omar Haddad, General Practice

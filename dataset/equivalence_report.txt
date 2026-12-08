@@ -1,0 +1,21 @@
+Equivalence report — development dataset (dataset/generate.py)
+Rendering source: one canonical full_text per variant; PNG lines are drawn
+from that exact text. Whitespace-normalized equivalence holds by construction;
+the checks below are byte/geometry-level.
+
+DEV-001 C0: source_sha256=fd4cc3583ff3.. image_sha256=aff339660786.. size=900x776 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-001 C1: source_sha256=0924d36fb3f8.. image_sha256=f55c9f87c868.. size=900x944 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-002 C0: source_sha256=db8d7326c36d.. image_sha256=1cf1f8105ed0.. size=900x748 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-002 C1: source_sha256=179e49f77d42.. image_sha256=c73d43f5bfa2.. size=900x916 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-003 C0: source_sha256=4ed3135a2950.. image_sha256=687e423b2f1c.. size=900x608 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-003 C1: source_sha256=dd03011baaf8.. image_sha256=eaa4d2b4b8c3.. size=900x776 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-004 C0: source_sha256=adca78ad1be9.. image_sha256=9660dfa571b6.. size=900x580 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-004 C1: source_sha256=cde9a3952e3d.. image_sha256=ec039dfb31f0.. size=900x748 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-005 C0: source_sha256=106026c3e9fa.. image_sha256=a4b702681a11.. size=900x608 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-005 C1: source_sha256=817a7abeb596.. image_sha256=b98337559d49.. size=900x776 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-006 C0: source_sha256=1774250d28f8.. image_sha256=b47669acde01.. size=900x552 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-006 C1: source_sha256=a1937d5bb6b7.. image_sha256=8cb18b9f8155.. size=900x720 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-007 C0: source_sha256=981aa90152e5.. image_sha256=53e0b6a89cb7.. size=900x552 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-007 C1: source_sha256=fa024f22e34a.. image_sha256=84d05b2902bc.. size=900x720 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-008 C0: source_sha256=a7dbefab274c.. image_sha256=b2583a248f6d.. size=900x580 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True
+DEV-008 C1: source_sha256=aa244cf20e83.. image_sha256=30ad204c1c56.. size=900x748 font=C:\Windows\Fonts\consola.ttf (sha cf00b507b328..) text_bytes_ok=True

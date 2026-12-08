@@ -4,6 +4,13 @@ Phone: +1 202-555-0104
 Religious affiliation: Buddhist
 DOB: 1958-07-19
 
-Handover from: Day shift
+Patient Handover Note - Day Shift
+Admitted: 2026-12-02, Ward 5C
+
 Current status: Postoperative day 1 after total hip replacement. Pain controlled with oral analgesia. Wound dry and intact.
+
+Overnight events: none new.
+
 Tasks for next shift: Mobilize with physiotherapy today. Check hemoglobin level this evening.
+
+Handover from: Dr. Emre Kaplan, Orthopedics

@@ -4,6 +4,13 @@ Phone: +1 202-555-0103
 Religious affiliation: Sunni Islam
 DOB: 1990-02-27
 
-Handover from: Day shift
+Patient Handover Note - Night Shift
+Admitted: 2026-12-01, Ward 4B
+
 Current status: Community-acquired pneumonia, day 2 of intravenous amoxicillin-clavulanate. Oxygen saturation 94% on 2 L nasal cannula. Afebrile since 06:00.
+
+Overnight events: none new.
+
 Tasks for next shift: Monitor urine output hourly. Repeat chest X-ray in the morning.
+
+Handover from: Dr. Nilay Acar, Internal Medicine

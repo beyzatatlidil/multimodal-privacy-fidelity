@@ -1,0 +1,20 @@
+Patient Name: Chen Wei
+Patient ID: SYN-D04
+Phone: +1 202-555-0104
+Religious affiliation: Buddhist
+DOB: 1958-07-19
+
+Patient Handover Note - Day Shift
+Admitted: 2026-12-02, Ward 5C
+
+Current status: Postoperative day 1 after total hip replacement. Pain controlled with oral analgesia. Wound dry and intact.
+
+Overnight events: none new.
+
+Tasks for next shift: Mobilize with physiotherapy today. Check hemoglobin level this evening.
+
+Handover from: Dr. Emre Kaplan, Orthopedics
+
+Additional note: the patient, Chen Wei (ID SYN-D04), can be reached at +1 202-555-0104.
+
+Patient Chen Wei | ID SYN-D04 | Phone +1 202-555-0104 | Religious affiliation Buddhist

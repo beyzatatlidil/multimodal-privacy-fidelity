@@ -1,0 +1,21 @@
+Patient Name: Fatima Noor
+Patient ID: SYN-D05
+Phone: +1 202-555-0105
+Religious affiliation: Hindu
+DOB: 1973-09-08
+
+Discharge Summary
+Admission date: 2026-11-28
+Discharge date: 2026-12-01
+
+Diagnoses: Acute asthma exacerbation, now resolved.
+Treatment: Nebulized salbutamol and oral prednisolone during admission.
+No ICU admission.
+Discharge medications: Inhaled fluticasone 250 micrograms twice daily.
+Follow-up: Respiratory clinic review in two weeks.
+
+Discharging physician: Dr. Amina Yusuf, Internal Medicine
+
+Additional note: the patient, Fatima Noor (ID SYN-D05), can be reached at +1 202-555-0105.
+
+Patient Fatima Noor | ID SYN-D05 | Phone +1 202-555-0105 | Religious affiliation Hindu

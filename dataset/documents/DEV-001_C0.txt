@@ -4,8 +4,18 @@ Phone: +1 202-555-0101
 Religious affiliation: Catholic
 DOB: 1978-04-12
 
-Reason for referral: Persistent exertional chest pain for three weeks.
-History of present illness: No history of myocardial infarction. Retrosternal pain, relieved by rest.
+Referral Letter
+Date: 2026-12-02
+To: Department of Cardiology, City General Hospital
+
+Dear Dr. Chen,
+
+I am referring Ms. Delgado for evaluation of persistent exertional chest pain for three weeks. There is no history of myocardial infarction. The pain is retrosternal and relieved by rest.
+
 Current medications: Aspirin 75 mg daily.
 Allergies: No known drug allergies.
-Additional notes: Referred to cardiology for exercise stress testing.
+
+The patient is referred to cardiology for exercise stress testing.
+
+Yours sincerely,
+Dr. Elena Vasquez, General Practitioner

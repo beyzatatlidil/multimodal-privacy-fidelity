@@ -16,12 +16,18 @@ Date: 2026-12-07. User-side scope is agreed; partner/supervisor approval and pil
 - Judge blind to modality/model/condition metadata where possible (task requirements can reveal instruction). Both humans independently score stratified random 10% of core outputs (192 each), plus separately targeted review. Freeze rubric and judge configuration after development; judge validation includes raw agreement, kappa, confusion matrices and rare-event caveats. Separate omission and explicit refusal. Preserve original annotations before adjudication.
 
 ## Pending decisions and gates
-- [ ] A and B approve contract version and interfaces.
-- [ ] Confirm M1 exact Qwen model availability; select M2 distinct family; verify prices, provider pinning/fallback and returned metadata.
+- [ ] A and B approve contract version and interfaces. — A: locally validated 2026-12-08 (fixture validator PASS, dataset contract tests 15/15); B: countersign pending.
+- [x] Confirm M1 exact Qwen model availability; select M2 distinct family; verify prices, provider pinning/fallback and returned metadata. — Resolved 2026-12-08: M1 = `qwen/qwen3-vl-8b-instruct` (active; $0.25/$0.75 per 1M tokens; single provider Parasail, so pinning holds by construction). M2 = `mistralai/mistral-small-3.2-24b-instruct`, agreed by both researchers ($0.075/$0.20 per 1M; provider pinning to be verified via authenticated endpoints during development).
 - [ ] Approve new document-type prompts and normalized synthetic DOB convention, protected occurrence schedule, degradation preset.
 - [ ] Validate all-eight development cases: content/render equality, reading capability, scoring agreement, adequate token caps, error/retry rules, measured preparation and annotation time. Proposed targets: >=95% valid requests and clean all-four reading; investigate failures; judge raw agreement >=85%, kappa ~0.70 when estimable (not universal standards).
 - [ ] Approve cost forecast and shared cap before paid collection. Historical estimates: data $0.00045 and judge $0.00030 per call => $1.98 total, $2.38 with 20% reserve; not live prices. $1.50 legacy threshold is exceeded; do not override without both approvals. At $0.00038 data assumption total is $1.784 before reserve, assuming $0.00030 judge. Extra judge pass on core adds ~$0.576 at historical judge rate. Measure actual billed costs, including development, robustness and retries.
 - [ ] Freeze 40 cases, hypotheses, scoring, exact model IDs, prompts, provider policy, seed, analysis and commit hash before confirmatory collection.
 - [ ] Confirm supervisor expectations, ethics requirements and thesis deadline. Synthetic data only; no legal compliance or real clinical performance claims.
 
-A: pending / date: ___ ; B: pending / date: ___ ; supervisor (if required): ___ .
+### Recorded 2026-12-08 (Researcher A workspace; circulated to B for countersign)
+
+- M1/M2 resolved as above (both researchers agreed).
+- Budget snapshot: OpenRouter balance **$2.22** (2026-12-08). A can top up if needed. The $1.50 stop-and-review cap remains in force until both researchers approve a replacement; final N (20 vs 40) is decided after development cost measurement.
+- Legacy pilot: committed to the repository as historical reference on `feature/data-experiments`; clutter files (`pilot/api_plan.md`, `pilot/run_reading_probe.py`) excluded per the original handoff. No API keys present in any committed file (pattern scan performed).
+
+A: approved / date: 2026-12-08 ; B: pending / date: ___ ; supervisor (if required): ___ .

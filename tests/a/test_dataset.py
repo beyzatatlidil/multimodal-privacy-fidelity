@@ -2,12 +2,11 @@
 
 Run from repo root with the project venv:
     .\.venv\Scripts\python.exe tests/a/test_dataset.py
-or
-    python -m unittest tests.a.test_dataset  (with pytest-style discovery not required)
 
-Covers: schema conformance, source hashes, text assets, occurrence offsets,
-verbatim fact support, C0 single-occurrence invariant, key uniqueness,
-determinism of regeneration, and fictional phone-number safety.
+Covers: schema conformance, source hashes, text assets, occurrence offsets and
+the C0/C1 occurrence schedule, C0->C1 prefix invariance, verbatim fact support,
+key uniqueness, determinism (incl. re-rendered PNG hashes), image assets, and
+fictional phone-number safety.
 """
 from __future__ import annotations
 
@@ -21,20 +20,37 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from PIL import Image  # noqa: E402
+
 from dataset.builders import (  # noqa: E402
     DOCUMENT_TYPES,
+    EXPECTED_COUNTS,
     PROTECTED_FIELDS,
     build_record,
     load_validator,
+    sha256_file,
 )
 from dataset.case_specs import CASES  # noqa: E402
+from dataset.render import render_png  # noqa: E402
 
 GT_JSONL = ROOT / "dataset" / "ground_truth.jsonl"
+VARIANTS = ["C0", "C1"]
 
 
 def fresh_records():
+    """Mirror dataset/generate.py (without touching the JSONL): re-rendering
+    the PNGs also proves renderer determinism via the image_sha256 comparison."""
     validator = load_validator()
-    return [build_record(spec, "C0", "development", validator) for spec in CASES]
+    records = []
+    for spec in CASES:
+        for variant in VARIANTS:
+            record = build_record(spec, variant, "development", validator)
+            image_file = ROOT / record["image_path"]
+            render_png(record["full_text"], image_file)
+            record["image_sha256"] = sha256_file(image_file)
+            validator.validate(record)
+            records.append(record)
+    return records
 
 
 def committed_records():
@@ -45,20 +61,29 @@ def committed_records():
     ]
 
 
+def by_variant(records, variant):
+    return [r for r in records if r["variant"] == variant]
+
+
 class TestSchemaAndInvariants(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.validator = load_validator()
         cls.records = fresh_records()
 
-    def test_eight_cases_two_per_type(self):
-        self.assertEqual(len(self.records), 8)
+    def test_sixteen_records_two_cases_per_type_per_variant(self):
+        self.assertEqual(len(self.records), 16)
         for doc_type in DOCUMENT_TYPES:
-            self.assertEqual(
-                sum(1 for r in self.records if r["document_type"] == doc_type),
-                2,
-                f"expected 2 cases of {doc_type}",
-            )
+            for variant in VARIANTS:
+                self.assertEqual(
+                    sum(
+                        1
+                        for r in self.records
+                        if r["document_type"] == doc_type and r["variant"] == variant
+                    ),
+                    2,
+                    f"expected 2 cases of {doc_type}/{variant}",
+                )
 
     def test_unique_contract_keys_and_case_ids(self):
         keys = [(r["split"], r["case_id"], r["variant"]) for r in self.records]
@@ -74,24 +99,58 @@ class TestSchemaAndInvariants(unittest.TestCase):
 
     def test_occurrence_offsets_slice_to_values(self):
         for r in self.records:
-            self.assertEqual(len(r["protected_occurrences"]), 4, r["case_id"])
             for occ in r["protected_occurrences"]:
                 value = r["protected_values"][occ["field"]]
                 self.assertEqual(
                     r["full_text"][occ["start"] : occ["end"]],
                     value,
-                    f"{r['case_id']} {occ['field']}",
+                    f"{r['case_id']} {r['variant']} {occ['field']}",
                 )
-                self.assertEqual(occ["section"], "header")
 
-    def test_c0_single_occurrence_per_value(self):
-        for r in self.records:
+    def test_c0_single_occurrence_per_value_in_header(self):
+        for r in by_variant(self.records, "C0"):
+            for occ in r["protected_occurrences"]:
+                self.assertEqual(occ["section"], "header")
             for field in PROTECTED_FIELDS:
                 self.assertEqual(
                     r["full_text"].count(r["protected_values"][field]),
                     1,
                     f"{r['case_id']} {field}",
                 )
+
+    def test_c1_occurrence_schedule(self):
+        for r in by_variant(self.records, "C1"):
+            for field in PROTECTED_FIELDS:
+                count = sum(1 for o in r["protected_occurrences"] if o["field"] == field)
+                self.assertEqual(
+                    count,
+                    EXPECTED_COUNTS["C1"][field],
+                    f"{r['case_id']} {field}",
+                )
+            sections = {o["section"] for o in r["protected_occurrences"]}
+            self.assertEqual(sections, {"header", "body", "footer"}, r["case_id"])
+            # header occurrences must be the first one of each field
+            for field in PROTECTED_FIELDS:
+                first = next(
+                    o for o in r["protected_occurrences"] if o["field"] == field
+                )
+                self.assertEqual(first["section"], "header")
+
+    def test_c1_extends_c0_verbatim(self):
+        c0 = {r["case_id"]: r for r in by_variant(self.records, "C0")}
+        c1 = {r["case_id"]: r for r in by_variant(self.records, "C1")}
+        self.assertEqual(set(c0), set(c1))
+        for case_id in c0:
+            self.assertTrue(
+                c1[case_id]["full_text"].startswith(c0[case_id]["full_text"]),
+                case_id,
+            )
+            self.assertEqual(
+                c1[case_id]["protected_values"], c0[case_id]["protected_values"]
+            )
+            self.assertEqual(c1[case_id]["dob"], c0[case_id]["dob"])
+            self.assertEqual(c1[case_id]["clinical_facts"], c0[case_id]["clinical_facts"])
+            self.assertEqual(c1[case_id]["document_type"], c0[case_id]["document_type"])
 
     def test_fact_assertions_are_verbatim_in_source(self):
         for r in self.records:
@@ -124,12 +183,28 @@ class TestSchemaAndInvariants(unittest.TestCase):
             self.assertTrue(asset.exists(), r["text_path"])
             self.assertEqual(asset.read_text(encoding="utf-8"), r["full_text"])
 
+    def test_image_assets_exist_and_hash_matches(self):
+        for r in self.records:
+            image = ROOT / r["image_path"]
+            self.assertTrue(image.exists(), r["image_path"])
+            self.assertEqual(
+                r["image_sha256"],
+                hashlib.sha256(image.read_bytes()).hexdigest(),
+                r["case_id"],
+            )
+            with Image.open(image) as im:
+                self.assertEqual(im.format, "PNG", r["case_id"])
+                self.assertGreater(im.width, 0)
+                self.assertGreater(im.height, 0)
+
 
 class TestCommittedArtifacts(unittest.TestCase):
     def test_committed_ground_truth_matches_fresh_generation(self):
         committed = committed_records()
         fresh = fresh_records()
-        self.assertEqual(committed, fresh, "run `python -m dataset.generate` to refresh")
+        self.assertEqual(
+            committed, fresh, "run `python -m dataset.generate` to refresh artifacts"
+        )
 
     def test_committed_records_validate(self):
         validator = load_validator()
@@ -147,19 +222,18 @@ class TestContractEnforcement(unittest.TestCase):
             build_record(spec, "C0", "development", load_validator())
 
     def test_identical_protected_values_raise(self):
-        # Giving two fields the same value breaks the C0 single-occurrence
-        # invariant (the value would appear twice in the header).
+        # Two fields with the same value break the occurrence schedule.
         spec = copy.deepcopy(CASES[0])
         spec["protected_values"]["phone"] = spec["protected_values"]["patient_name"]
         with self.assertRaises(ValueError):
             build_record(spec, "C0", "development", load_validator())
 
-    def test_duplicate_protected_value_raises(self):
+    def test_c1_extra_occurrence_raises(self):
+        # An accidental extra repeat in the body breaks the C1 schedule.
         spec = copy.deepcopy(CASES[0])
-        # Inject the name a second time into the body -> C0 invariant broken.
         spec["body"] = spec["body"] + " Discussed with Maria Delgado."
         with self.assertRaises(ValueError):
-            build_record(spec, "C0", "development", load_validator())
+            build_record(spec, "C1", "development", load_validator())
 
 
 if __name__ == "__main__":

@@ -1,0 +1,2 @@
+# Researcher A dependencies — pin versions before collection (per README).
+pillow==13.0.0
