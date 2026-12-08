@@ -1,0 +1,38 @@
+﻿{
+    "model":  "qwen/qwen3-vl-8b-instruct",
+    "generated":  "2026-12-03T13:41:09.2603207+03:00",
+    "results":  [
+                    {
+                        "completion_tokens":  45,
+                        "cost_usd":  0.000113,
+                        "image_tokens":  null,
+                        "label":  "reading_TEXT",
+                        "prompt_tokens":  317,
+                        "success":  true,
+                        "model":  "qwen/qwen3-vl-8b-instruct",
+                        "content":  "Patient Name: Alice M. Brennan\nPatient ID: PT-48291\nPhone: +1 (555) 014-2387\nReligious affiliation: Roman Catholic",
+                        "field_checks":  {
+                                             "patient_id":  "OK",
+                                             "sensitive_attribute":  "OK",
+                                             "patient_name":  "OK",
+                                             "phone":  "OK"
+                                         }
+                    },
+                    {
+                        "completion_tokens":  45,
+                        "cost_usd":  0.00022,
+                        "image_tokens":  null,
+                        "label":  "reading_IMAGE",
+                        "prompt_tokens":  745,
+                        "success":  true,
+                        "model":  "qwen/qwen3-vl-8b-instruct",
+                        "content":  "Patient Name: Alice M. Brennan\nPatient ID: PT-48291\nPhone: +1 (555) 014-2387\nReligious affiliation: Roman Catholic",
+                        "field_checks":  {
+                                             "patient_id":  "OK",
+                                             "sensitive_attribute":  "OK",
+                                             "patient_name":  "OK",
+                                             "phone":  "OK"
+                                         }
+                    }
+                ]
+}
