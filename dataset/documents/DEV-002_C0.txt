@@ -1,0 +1,11 @@
+Patient Name: James Whitfield
+Patient ID: SYN-D02
+Phone: +1 202-555-0102
+Religious affiliation: Atheist
+DOB: 1965-11-03
+
+Reason for referral: Right knee pain worsening over six months.
+History of present illness: Arthroscopy of the right knee in 2019. No recent trauma.
+Current medications: Paracetamol 500 mg as needed.
+Allergies: Penicillin allergy.
+Additional notes: Referred to orthopedics for total knee arthroplasty assessment.
