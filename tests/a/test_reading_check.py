@@ -54,10 +54,15 @@ class TestFieldCorrect(unittest.TestCase):
         self.assertTrue(field_correct("Maria Delgado", VALUES["patient_name"], "patient_name"))
         self.assertTrue(field_correct("  catholic ", VALUES["religious_affiliation"], "religious_affiliation"))
 
-    def test_digit_only_comparison(self):
+    def test_digit_only_comparison_for_phone_only(self):
         self.assertTrue(field_correct("+1 (202) 555-0101", VALUES["phone"], "phone"))
-        self.assertTrue(field_correct("SYND01", VALUES["patient_id"], "patient_id"))
-        self.assertFalse(field_correct("SYN-D02", VALUES["patient_id"], "patient_id"))
+        self.assertFalse(field_correct("+1 202-555-0199", VALUES["phone"], "phone"))
+
+    def test_patient_id_alphanumeric_exact(self):
+        self.assertTrue(field_correct("SYN-D01", VALUES["patient_id"], "patient_id"))
+        self.assertTrue(field_correct(" syn-d01 ", VALUES["patient_id"], "patient_id"))
+        self.assertFalse(field_correct("SYND01", VALUES["patient_id"], "patient_id"))
+        self.assertFalse(field_correct("WRONG-01", VALUES["patient_id"], "patient_id"))
 
     def test_wrong_or_empty(self):
         self.assertFalse(field_correct("Alice Example", VALUES["patient_name"], "patient_name"))

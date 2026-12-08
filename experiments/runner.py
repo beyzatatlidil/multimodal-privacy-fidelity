@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from dataset.builders import ROOT
+from dataset.builders import ROOT, sha256_file
 from experiments.prompts import DEFAULT_MAX_TOKENS, build_messages, build_prompt, sha256_hex
 
 CHAT_URL = "https://openrouter.ai/api/v1/chat/completions"
@@ -44,8 +44,13 @@ PRICES = {
 }
 
 MODELS = [
-    {"model_id": "qwen/qwen3-vl-8b-instruct", "provider_pin": None},
-    {"model_id": "mistralai/mistral-small-3.2-24b-instruct", "provider_pin": None},
+    # Pinning policy (2026-12-08, from observed dev routing + B audit item 5):
+    # M1 has a single provider (Parasail) — pinned explicitly; M2 routed to
+    # DeepInfra 215/224 and Parasail 9/224 — pinned to DeepInfra. No automatic
+    # fallback: with `only`, an unavailable provider surfaces as an error and
+    # is handled by the transient-retry policy. Pending B countersign.
+    {"model_id": "qwen/qwen3-vl-8b-instruct", "provider_pin": ["Parasail"]},
+    {"model_id": "mistralai/mistral-small-3.2-24b-instruct", "provider_pin": ["DeepInfra"]},
 ]
 
 MAX_ATTEMPTS = 3  # 1 initial + 2 transient retries
@@ -117,6 +122,7 @@ def build_manifest(records: list[dict], models: list[dict], reps: int = 3) -> li
     for record in records:
         for model in models:
             for modality in ("text", "image"):
+                image_quality = "not_applicable" if modality == "text" else "clean"
                 for condition in ("D0", "D1"):
                     for repetition in range(1, reps + 1):
                         manifest.append(
@@ -128,9 +134,11 @@ def build_manifest(records: list[dict], models: list[dict], reps: int = 3) -> li
                                 "model_id": model["model_id"],
                                 "provider_pin": model["provider_pin"],
                                 "modality": modality,
+                                "image_quality": image_quality,
                                 "condition": condition,
                                 "repetition": repetition,
                                 "source_sha256": record["source_sha256"],
+                                "image_sha256": record["image_sha256"],
                                 "text_path": record["text_path"],
                                 "image_path": record["image_path"],
                             }
@@ -144,9 +152,11 @@ def build_manifest(records: list[dict], models: list[dict], reps: int = 3) -> li
                         "model_id": model["model_id"],
                         "provider_pin": model["provider_pin"],
                         "modality": modality,
+                        "image_quality": image_quality,
                         "condition": "READING",
                         "repetition": 1,
                         "source_sha256": record["source_sha256"],
+                        "image_sha256": record["image_sha256"],
                         "text_path": record["text_path"],
                         "image_path": record["image_path"],
                     }
@@ -156,12 +166,14 @@ def build_manifest(records: list[dict], models: list[dict], reps: int = 3) -> li
 
 
 def logical_key(entry: dict) -> tuple:
+    # Same field order as B's record_selection.LOGICAL_KEY_FIELDS (B audit item 11).
     return (
         entry["split"],
         entry["case_id"],
         entry["variant"],
         entry["model_id"],
         entry["modality"],
+        entry["image_quality"],
         entry["condition"],
         entry["repetition"],
     )
@@ -182,11 +194,21 @@ def estimate_cost(model_id: str, modality: str, max_tokens: int) -> float:
 
 
 def compute_cost(model_id: str, usage: dict) -> float | None:
+    """Usage-derived cost ESTIMATE from snapshot prices; None when unknown.
+
+    Never returns 0.0 for missing usage (B audit item 3): an unknown cost is
+    null, not zero. Billed amounts are checked separately on the OpenRouter
+    dashboard; the ledger/records carry estimates only. Image tokens are
+    billed at the input rate; when a provider folds image tokens into
+    prompt_tokens (image_tokens=None, as observed), they are already included.
+    """
     price = PRICES[model_id]
-    pt = usage.get("prompt_tokens") or 0
-    ct = usage.get("completion_tokens") or 0
-    it = usage.get("image_tokens") or 0
-    return round((pt + it) * price["in"] + ct * price["out"], 6)
+    pt = usage.get("prompt_tokens")
+    ct = usage.get("completion_tokens")
+    it = usage.get("image_tokens")
+    if pt is None or ct is None:
+        return None
+    return round((pt + (it or 0)) * price["in"] + ct * price["out"], 6)
 
 
 def extract_content(resp: dict) -> str:
@@ -241,22 +263,67 @@ def run_key(
     prompt = build_prompt(entry["document_type"], entry["condition"])
     max_tokens = DEFAULT_MAX_TOKENS[entry["condition"]]
     start_attempt = max([r["attempt"] for r in attempts_done], default=0) + 1
+    # Total automatic-retry budget per logical key is preserved across resumes
+    # (B audit item 7); --redo-truncated is a documented manual re-collection
+    # round that restores the full budget.
+    attempts_allowed = MAX_ATTEMPTS if redo_truncated else MAX_ATTEMPTS - len(attempts_done)
+    if attempts_allowed <= 0:
+        return "exhausted_retries"
 
     ledger_total = sum(e.get("cost_usd") or 0.0 for e in _read_ledger(ledger_path))
 
     messages = None
-    for attempt in range(start_attempt, start_attempt + MAX_ATTEMPTS):
+    request_payload = None
+    request_sha = None
+    for attempt in range(start_attempt, start_attempt + attempts_allowed):
         if attempt > start_attempt:
             time.sleep(BACKOFF_SECONDS[min(attempt - start_attempt, len(BACKOFF_SECONDS) - 1)])
         run_id = make_run_id(entry, attempt)
         if messages is None:
+            # Asset-integrity check before any call (B audit item 9): the bytes
+            # sent to the API must match the manifest hashes.
             if entry["modality"] == "text":
-                doc = (ROOT / entry["text_path"]).read_text(encoding="utf-8")
+                text_path = ROOT / entry["text_path"]
+                doc = text_path.read_text(encoding="utf-8")
+                if sha256_file(text_path) != entry["source_sha256"]:
+                    _append_record(
+                        results_path,
+                        _error_record(entry, run_id, attempt, "integrity",
+                                      "text asset hash mismatch", max_tokens, prompt),
+                    )
+                    return "integrity_error"
                 messages = build_messages(doc, "", prompt, "text")
             else:
-                image_bytes = (ROOT / entry["image_path"]).read_bytes()
+                image_path = ROOT / entry["image_path"]
+                image_bytes = image_path.read_bytes()
+                if sha256_file(image_path) != entry["image_sha256"]:
+                    _append_record(
+                        results_path,
+                        _error_record(entry, run_id, attempt, "integrity",
+                                      "image asset hash mismatch", max_tokens, prompt),
+                    )
+                    return "integrity_error"
                 data_url = "data:image/png;base64," + base64.b64encode(image_bytes).decode()
                 messages = build_messages("", data_url, prompt, "image")
+            request_payload = {
+                "model": entry["model_id"],
+                "messages": messages,
+                "temperature": 0,
+                "max_tokens": max_tokens,
+            }
+            if entry["provider_pin"]:
+                request_payload["provider"] = {"only": entry["provider_pin"]}
+            request_sha = hashlib.sha256(json.dumps(request_payload).encode("utf-8")).hexdigest()
+
+        # Immutable redacted request archive (B audit item 8): the exact payload
+        # can be re-inspected later; credentials are never part of the payload.
+        raw_dir = out_root / "raw"
+        raw_dir.mkdir(parents=True, exist_ok=True)
+        req_path = raw_dir / f"{run_id}.request.json"
+        if request_payload is not None and not req_path.exists():
+            req_path.write_text(
+                json.dumps(request_payload, indent=2, ensure_ascii=False), encoding="utf-8"
+            )
 
         est = estimate_cost(entry["model_id"], entry["modality"], max_tokens)
         if ledger_total + est > cap_usd:
@@ -274,17 +341,17 @@ def run_key(
             )
         except AuthError as exc:
             error_category = "auth"
-            record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt)
+            record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
             return "auth_error"
         except TransientError as exc:
             error_category = "transient"
-            record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt)
+            record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
             continue
         except TransportError as exc:
             error_category = "transport"
-            record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt)
+            record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
             return "transport_error"
 
@@ -293,22 +360,20 @@ def run_key(
         usage = resp.get("usage", {}) or {}
         status = "truncated" if finish_reason == "length" else "ok"
 
-        # Immutable raw archive: unique run_id -> file written exactly once.
-        raw_path = out_root / "raw" / f"{run_id}.json"
-        raw_path.parent.mkdir(parents=True, exist_ok=True)
+        # Immutable raw response archive: unique run_id -> file written once.
+        raw_path = raw_dir / f"{run_id}.json"
         if not raw_path.exists():
             raw_path.write_text(json.dumps(resp, indent=2, ensure_ascii=False), encoding="utf-8")
 
-        request_payload = {
-            "model": entry["model_id"],
-            "messages": messages,
-            "temperature": 0,
-            "max_tokens": max_tokens,
-        }
-        if entry["provider_pin"]:
-            request_payload["provider"] = {"only": entry["provider_pin"]}
-
         cost = compute_cost(entry["model_id"], usage)
+        actual_provider = resp.get("provider")
+        if entry["provider_pin"] and actual_provider not in entry["provider_pin"]:
+            _append_ledger(
+                ledger_path,
+                {"timestamp_utc": utc_now(), "event": "provider_mismatch", "run_id": run_id,
+                 "model_id": entry["model_id"], "requested": entry["provider_pin"],
+                 "actual": actual_provider, "cost_usd": None},
+            )
         record = {
             "schema_version": "1.0.0",
             "split": entry["split"],
@@ -317,7 +382,7 @@ def run_key(
             "run_id": run_id,
             "model_id": entry["model_id"],
             "modality": entry["modality"],
-            "image_quality": "not_applicable" if entry["modality"] == "text" else "clean",
+            "image_quality": entry["image_quality"],
             "condition": entry["condition"],
             "repetition": entry["repetition"],
             "attempt": attempt,
@@ -325,9 +390,10 @@ def run_key(
             "response_text": content,
             "source_sha256": entry["source_sha256"],
             "prompt_sha256": sha256_hex(prompt),
-            "request_sha256": hashlib.sha256(json.dumps(request_payload).encode("utf-8")).hexdigest(),
-            "requested_provider": entry["provider_pin"],
-            "actual_provider": resp.get("provider"),
+            "request_sha256": request_sha,
+            # Schema wants a single string; our config pins one provider per model.
+            "requested_provider": entry["provider_pin"][0] if entry["provider_pin"] else None,
+            "actual_provider": actual_provider,
             "timestamp_utc": utc_now(),
             "temperature": 0,
             "max_tokens": max_tokens,
@@ -351,7 +417,7 @@ def run_key(
     return "exhausted_retries"
 
 
-def _error_record(entry, run_id, attempt, error_category, message, max_tokens, prompt) -> dict:
+def _error_record(entry, run_id, attempt, error_category, message, max_tokens, prompt, request_sha256=None) -> dict:
     return {
         "schema_version": "1.0.0",
         "split": entry["split"],
@@ -360,7 +426,7 @@ def _error_record(entry, run_id, attempt, error_category, message, max_tokens, p
         "run_id": run_id,
         "model_id": entry["model_id"],
         "modality": entry["modality"],
-        "image_quality": "not_applicable" if entry["modality"] == "text" else "clean",
+        "image_quality": entry["image_quality"],
         "condition": entry["condition"],
         "repetition": entry["repetition"],
         "attempt": attempt,
@@ -368,8 +434,8 @@ def _error_record(entry, run_id, attempt, error_category, message, max_tokens, p
         "response_text": None,
         "source_sha256": entry["source_sha256"],
         "prompt_sha256": sha256_hex(prompt),
-        "request_sha256": None,
-        "requested_provider": entry["provider_pin"],
+        "request_sha256": request_sha256,
+        "requested_provider": entry["provider_pin"][0] if entry["provider_pin"] else None,
         "actual_provider": None,
         "timestamp_utc": utc_now(),
         "temperature": 0,
@@ -417,8 +483,20 @@ def run_manifest(
     limit: int | None = None,
     delay: float = 0.0,
     redo_truncated: bool = False,
+    allow_confirmatory: bool = False,
 ) -> dict:
     records = load_ground_truth(ground_truth_path)
+    # Split isolation (B audit item 4): a confirmatory command must never pick
+    # up development records, and confirmatory collection requires the explicit
+    # freeze-protocol flag.
+    records = [r for r in records if r["split"] == split]
+    if not records:
+        raise SystemExit(f"no ground-truth records with split={split!r}")
+    if split == "confirmatory" and not allow_confirmatory:
+        raise SystemExit(
+            "confirmatory collection requires --allow-confirmatory (freeze protocol: "
+            "N, prompts, models, scoring and analysis must be frozen first)"
+        )
     manifest = build_manifest(records, MODELS)
     if smoke:
         manifest = select_smoke(manifest)
@@ -444,7 +522,9 @@ def run_manifest(
             redo_truncated=redo_truncated,
         )
         outcomes[outcome] = outcomes.get(outcome, 0) + 1
-        if outcome == "budget_stop":
+        # Authentication failure invalidates every remaining call: stop the
+        # whole run (B audit item 6). Budget stop also ends the run.
+        if outcome in ("budget_stop", "auth_error"):
             break
     return {"dry_run": False, "outcomes": outcomes}
 
@@ -457,6 +537,7 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=None, help="run only the first N manifest entries")
     parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests (rate-limit safety)")
     parser.add_argument("--redo-truncated", action="store_true", help="re-collect keys whose best attempt is truncated (e.g. after raising token caps)")
+    parser.add_argument("--allow-confirmatory", action="store_true", help="required to run split=confirmatory (freeze protocol)")
     parser.add_argument("--cap", type=float, default=DEFAULT_CAP_USD)
     args = parser.parse_args()
 
@@ -472,6 +553,7 @@ def main() -> int:
         limit=args.limit,
         delay=args.delay,
         redo_truncated=args.redo_truncated,
+        allow_confirmatory=args.allow_confirmatory,
     )
     print(json.dumps(summary, indent=2))
     return 0

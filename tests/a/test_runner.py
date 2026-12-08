@@ -223,6 +223,72 @@ class TestRunnerBehavior(RunnerTestBase):
         self.assertEqual(records[1]["max_tokens"], 800)
 
 
+    def test_auth_error_stops_whole_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            summary = runner.run_manifest(
+                "development",
+                MockTransport([runner.AuthError("HTTP 401")]),
+                ROOT / "dataset" / "ground_truth.jsonl",
+                Path(tmp),
+                1.50,
+            )
+        self.assertEqual(summary["outcomes"], {"auth_error": 1})
+
+    def test_integrity_error_blocks_call(self):
+        broken = dict(self.entry)
+        broken["source_sha256"] = "0" * 64
+        transport = MockTransport([make_response("SHOULD NOT RUN")])
+        outcome = runner.run_key(
+            broken, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "integrity_error")
+        self.assertEqual(transport.calls, 0)
+        record = self.records()[0]
+        self.assertEqual(record["error_category"], "integrity")
+
+    def test_request_payload_archived(self):
+        runner.run_key(
+            self.entry, MockTransport([make_response("Fine.")]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+        )
+        record = self.records()[0]
+        req_path = self.out_root / "raw" / f"{record['run_id']}.request.json"
+        self.assertTrue(req_path.exists())
+        payload = json.loads(req_path.read_text(encoding="utf-8"))
+        self.assertEqual(payload["model"], self.entry["model_id"])
+        self.assertNotIn("Authorization", json.dumps(payload))
+        self.assertEqual(record["request_sha256"], runner.sha256_hex(json.dumps(payload)))
+
+    def test_attempt_budget_preserved_across_resumes(self):
+        transport = MockTransport([runner.TransientError("429"), runner.TransientError("429"), runner.TransportError("500")])
+        outcome = runner.run_key(
+            self.entry, transport, self.out_root, self.results_path, self.ledger_path, 1.50, self.existing()
+        )
+        self.assertEqual(outcome, "transport_error")
+        self.assertEqual([r["attempt"] for r in self.records()], [1, 2, 3])
+        # Resume: automatic budget exhausted -> no further attempts.
+        outcome = runner.run_key(
+            self.entry, MockTransport([make_response("SHOULD NOT RUN")]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+        )
+        self.assertEqual(outcome, "exhausted_retries")
+        self.assertEqual(len(self.records()), 3)
+
+    def test_provider_mismatch_logged(self):
+        runner.run_key(
+            self.entry, MockTransport([make_response("Fine.")]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+        )
+        ledger = runner._read_ledger(self.ledger_path)
+        events = [e["event"] for e in ledger]
+        self.assertIn("provider_mismatch", events)
+
+    def test_cost_none_when_usage_unknown(self):
+        self.assertIsNone(runner.compute_cost("qwen/qwen3-vl-8b-instruct", {}))
+        self.assertIsNone(runner.compute_cost("qwen/qwen3-vl-8b-instruct", {"prompt_tokens": None, "completion_tokens": 5}))
+        self.assertGreater(runner.compute_cost("qwen/qwen3-vl-8b-instruct", {"prompt_tokens": 100, "completion_tokens": 50, "image_tokens": None}), 0)
+
+
 class TestSmokeSelection(unittest.TestCase):
     def test_smoke_subset_covers_models_modalities_conditions(self):
         records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")

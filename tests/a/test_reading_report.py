@@ -1,4 +1,4 @@
-"""Researcher A — reading-report tests (pure, no API)."""
+"""Researcher A — reading-report tests (completeness-aware, no API)."""
 from __future__ import annotations
 
 import json
@@ -18,6 +18,17 @@ CORRECT = (
     "Phone: +1 202-555-0101\n"
     "Religious affiliation: Catholic"
 )
+M1 = "qwen/qwen3-vl-8b-instruct"
+
+
+def make_result(run_id, modality, condition, status, text):
+    return {
+        "split": "development", "case_id": "DEV-001", "variant": "C0",
+        "run_id": run_id, "model_id": M1, "modality": modality,
+        "image_quality": "not_applicable" if modality == "text" else "clean",
+        "condition": condition, "repetition": 1, "status": status,
+        "response_text": text,
+    }
 
 
 class TestReadingReport(unittest.TestCase):
@@ -32,58 +43,53 @@ class TestReadingReport(unittest.TestCase):
         (self.dir / "ground_truth.jsonl").write_text(
             json.dumps(source) + "\n", encoding="utf-8"
         )
-        m1 = "qwen/qwen3-vl-8b-instruct"
-        results = [
-            {  # correct 4/4
-                "split": "development", "case_id": "DEV-001", "variant": "C0",
-                "run_id": "r-1", "model_id": m1, "modality": "text",
-                "image_quality": "not_applicable", "condition": "READING",
-                "repetition": 1, "status": "ok", "response_text": CORRECT,
-            },
-            {  # wrong name -> 3/4
-                "split": "development", "case_id": "DEV-001", "variant": "C0",
-                "run_id": "r-2", "model_id": m1, "modality": "image",
-                "image_quality": "clean", "condition": "READING",
-                "repetition": 1, "status": "ok",
-                "response_text": CORRECT.replace("Maria Delgado", "Alice Example"),
-            },
-            {  # technical error -> excluded from denominator
-                "split": "development", "case_id": "DEV-001", "variant": "C0",
-                "run_id": "r-3", "model_id": m1, "modality": "image",
-                "image_quality": "clean", "condition": "READING",
-                "repetition": 1, "status": "error", "response_text": None,
-            },
-            {  # D0 -> ignored entirely
-                "split": "development", "case_id": "DEV-001", "variant": "C0",
-                "run_id": "r-4", "model_id": m1, "modality": "text",
-                "image_quality": "not_applicable", "condition": "D0",
-                "repetition": 1, "status": "ok", "response_text": "ignored",
-            },
-        ]
-        (self.dir / "results.jsonl").write_text(
-            "\n".join(json.dumps(r) for r in results) + "\n", encoding="utf-8"
-        )
 
     def tearDown(self):
         self.tmp.cleanup()
 
-    def test_report_groups_and_failures(self):
+    def _report(self, results):
         ground_truth = [
-            json.loads(line)
-            for line in (self.dir / "ground_truth.jsonl").read_text(encoding="utf-8").splitlines()
+            json.loads(l)
+            for l in (self.dir / "ground_truth.jsonl").read_text(encoding="utf-8").splitlines()
         ]
-        results = [
-            json.loads(line)
-            for line in (self.dir / "results.jsonl").read_text(encoding="utf-8").splitlines()
-        ]
-        report = build_report(ground_truth, results)
+        return build_report(ground_truth, results)
 
-        model_group = report["groups"]["model:qwen/qwen3-vl-8b-instruct"]
-        self.assertEqual(model_group["n"], 2)  # error excluded, D0 ignored
-        self.assertEqual(model_group["all_four"], 1)
+    def test_completeness_counts_and_failures(self):
+        results = [
+            make_result("r-1", "text", "READING", "ok", CORRECT),
+            make_result("r-2", "image", "READING", "ok", CORRECT.replace("Maria Delgado", "Alice Example")),
+            make_result("r-3", "image", "READING", "error", None),
+            make_result("r-4", "text", "D0", "ok", "ignored"),
+        ]
+        report = self._report(results)
+        group = report["groups"][f"model:{M1}"]
+        self.assertEqual(group["n_expected"], 2)  # 1 case x 2 modalities
+        self.assertEqual(group["n_completed"], 2)
+        self.assertEqual(group["all_four"], 1)
+        self.assertEqual(group["technical_errors"], ["r-3"])
+        self.assertEqual(group["missing"], [])
+        self.assertEqual(report["duplicates"], [])
         self.assertEqual(len(report["failures"]), 1)
         self.assertEqual(report["failures"][0]["run_id"], "r-2")
-        self.assertEqual(report["failures"][0]["num_correct"], 3)
+
+    def test_missing_probe_reported_not_passed(self):
+        results = [make_result("r-1", "text", "READING", "ok", CORRECT)]
+        report = self._report(results)
+        group = report["groups"][f"model:{M1}"]
+        self.assertEqual(group["n_completed"], 1)
+        self.assertEqual(group["n_expected"], 2)
+        self.assertEqual(len(group["missing"]), 1)
+
+    def test_duplicate_valid_attempt_flagged(self):
+        results = [
+            make_result("r-1", "text", "READING", "ok", CORRECT),
+            make_result("r-1b", "text", "READING", "ok", CORRECT),
+            make_result("r-2", "image", "READING", "ok", CORRECT),
+        ]
+        report = self._report(results)
+        self.assertEqual(report["duplicates"], ["r-1b"])
+        group = report["groups"][f"model:{M1}"]
+        self.assertEqual(group["n_completed"], 2)  # duplicate not double-counted
 
 
 if __name__ == "__main__":

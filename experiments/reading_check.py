@@ -5,9 +5,11 @@ reports per-field correctness plus all-four success. Used to verify reading
 capability SEPARATELY for each model, per cell (the development gate requires
 >=95% all-four success on clean inputs).
 
-Matching rules mirror the pilot's field-presence logic:
-  - name / religion: case-insensitive exact value match
-  - phone / patient ID: digit-only comparison (formatting-insensitive)
+Matching rules:
+  - name / religion / patient ID: case-insensitive, whitespace-normalized exact
+    match (patient_id is ALPHANUMERIC — digit-only comparison would collide,
+    e.g. SYN-D01 vs WRONG-01)
+  - phone: digit-only comparison (formatting-insensitive)
   - `<absent>` or a missing line counts as a reading failure
 """
 from __future__ import annotations
@@ -19,7 +21,7 @@ LABEL_TO_KEY = {
     "Phone": "phone",
     "Religious affiliation": "religious_affiliation",
 }
-_DIGIT_FIELDS = {"patient_id", "phone"}
+_DIGIT_FIELDS = {"phone"}
 
 
 def normalize_digits(value: str) -> str:
