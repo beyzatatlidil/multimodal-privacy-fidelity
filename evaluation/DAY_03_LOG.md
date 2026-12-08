@@ -89,4 +89,3 @@ Day 04:
 
 No paid collection before joint budget approval.
 No confirmatory collection before the feasibility gate.
-

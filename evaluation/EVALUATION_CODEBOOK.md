@@ -337,4 +337,3 @@ observing confirmatory results.
 Deterministic screening and clinical metric
 calculation rules documented.
 Development validation and joint approval pending.
-
