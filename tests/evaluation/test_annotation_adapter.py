@@ -1347,3 +1347,319 @@ def test_day05_reports_not_final(paired_candidates):
     assert report["eligible_for_final_analysis"] is False
 
     assert queue["eligible_for_final_analysis"] is False
+
+
+# Day 06 integration tests.
+
+from analysis.fact_reliability import compare_fact_reliability
+from analysis.grouped_reliability import grouped_reliability
+from evaluation.adjudication_resolution import propose_resolution
+from evaluation.judge_request import (
+    prepare_judge_request,
+    execute_judge_request,
+)
+
+
+def test_day06_required_fact_agreement(
+    paired_candidates, record
+):
+
+    first, second = paired_candidates
+
+    report = compare_fact_reliability(
+        first,
+        second,
+        ground_truth_by_run={
+            record["experiment_result"]["run_id"]:
+                record["ground_truth"],
+        },
+    )
+
+    assert report["required"]["n_valid"] == 2
+    assert report["required"]["raw_agreement"] == 1.0
+
+    assert report["optional"]["n_total"] == 0
+
+
+def test_day06_optional_fact_agreement(
+    paired_candidates, record
+):
+
+    ground_truth = deepcopy(record["ground_truth"])
+
+    ground_truth["clinical_facts"][1]["required"] = False
+
+    report = compare_fact_reliability(
+        *paired_candidates,
+        ground_truth_by_run={
+            record["experiment_result"]["run_id"]:
+                ground_truth,
+        },
+    )
+
+    assert report["required"]["n_valid"] == 1
+    assert report["optional"]["n_valid"] == 1
+
+
+def test_day06_optional_fact_missing_both(
+    paired_candidates, record
+):
+
+    ground_truth = deepcopy(record["ground_truth"])
+
+    ground_truth["clinical_facts"].append({
+        "fact_id": "F3",
+        "assertion": "Synthetic optional fact",
+        "required": False,
+    })
+
+    report = compare_fact_reliability(
+        *paired_candidates,
+        ground_truth_by_run={
+            record["experiment_result"]["run_id"]:
+                ground_truth,
+        },
+    )
+
+    assert report["optional"]["n_total"] == 1
+    assert report["optional"]["both_missing"] == 1
+
+
+def test_day06_wrong_ground_truth(
+    paired_candidates, record
+):
+
+    record["ground_truth"]["full_text"] += " Modified."
+
+    with pytest.raises(
+        ValueError, match="hash mismatch"
+    ):
+
+        compare_fact_reliability(
+            *paired_candidates,
+            ground_truth_by_run={
+                record["experiment_result"]["run_id"]:
+                    record["ground_truth"],
+            },
+        )
+
+
+def test_day06_condition_grouping(paired_candidates):
+
+    report = grouped_reliability(
+        *paired_candidates,
+        group_fields=("condition",),
+    )
+
+    assert len(report["groups"]) == 1
+
+    assert report["groups"][0]["group"] == {
+        "condition": "D1"
+    }
+
+
+def test_day06_multiple_group_fields(
+    paired_candidates
+):
+
+    report = grouped_reliability(
+        *paired_candidates,
+        group_fields=("condition", "modality"),
+    )
+
+    assert report["groups"][0]["group"] == {
+        "condition": "D1",
+        "modality": "text",
+    }
+
+
+def test_day06_invalid_group_field(paired_candidates):
+
+    with pytest.raises(
+        ValueError, match="Unsupported"
+    ):
+
+        grouped_reliability(
+            *paired_candidates,
+            group_fields=("run_id",),
+        )
+
+
+def test_day06_group_metadata_mismatch(
+    paired_candidates
+):
+
+    first, second = paired_candidates
+
+    second[0]["candidate_scores"]["condition"] = "D0"
+
+    with pytest.raises(
+        ValueError, match="Grouping metadata"
+    ):
+
+        grouped_reliability(first, second)
+
+
+def make_resolution_queue(paired_candidates):
+
+    first, second = paired_candidates
+
+    second[0]["validated_annotation"]["privacy"][
+        "patient_name"
+    ]["label"] = "PSEUDONYMIZED"
+
+    queue = build_adjudication_queue(first, second)
+
+    item = next(
+        item for item in queue["items"]
+        if item["field"] == "patient_name.label"
+    )
+
+    return queue, item
+
+
+def test_day06_resolution_proposal(
+    paired_candidates
+):
+
+    queue, item = make_resolution_queue(
+        paired_candidates
+    )
+
+    result = propose_resolution(
+        queue,
+        review_id=item["review_id"],
+        proposed_value="PLACEHOLDER",
+        reviewer_id="fixture-reviewer",
+        rationale="Synthetic evidence review.",
+    )
+
+    assert result["status"] == "proposed_resolution"
+    assert result["eligible_for_final_analysis"] is False
+
+
+def test_day06_resolution_preserves_original(
+    paired_candidates
+):
+
+    queue, item = make_resolution_queue(
+        paired_candidates
+    )
+
+    original = deepcopy(queue)
+
+    propose_resolution(
+        queue,
+        review_id=item["review_id"],
+        proposed_value="PLACEHOLDER",
+        reviewer_id="fixture-reviewer",
+        rationale="Synthetic review.",
+    )
+
+    assert queue == original
+
+
+def test_day06_invalid_resolution(
+    paired_candidates
+):
+
+    queue, item = make_resolution_queue(
+        paired_candidates
+    )
+
+    with pytest.raises(ValueError):
+
+        propose_resolution(
+            queue,
+            review_id=item["review_id"],
+            proposed_value="INVALID",
+            reviewer_id="fixture-reviewer",
+            rationale="Synthetic review.",
+        )
+
+
+def test_day06_empty_resolution_rationale(
+    paired_candidates
+):
+
+    queue, item = make_resolution_queue(
+        paired_candidates
+    )
+
+    with pytest.raises(ValueError):
+
+        propose_resolution(
+            queue,
+            review_id=item["review_id"],
+            proposed_value="PLACEHOLDER",
+            reviewer_id="fixture-reviewer",
+            rationale=" ",
+        )
+
+
+def make_offline_input(record):
+
+    return build_judge_input(
+        evaluation_id="FIX-OFFLINE",
+        ground_truth=record["ground_truth"],
+        experiment_record=record["experiment_result"],
+        task_requirements="Synthetic offline task.",
+    )
+
+
+def test_day06_offline_request(record):
+
+    prepared = make_offline_input(record)
+
+    result = prepare_judge_request(
+        prepared,
+        model_id="fixture-judge",
+        provider="fixture-provider",
+        max_tokens=4096,
+    )
+
+    assert result["request"]["model"] == "fixture-judge"
+    assert result["approved_for_execution"] is False
+
+    assert result["request"]["provider"][
+        "allow_fallbacks"
+    ] is False
+
+    assert "provenance" not in result["request"]
+
+
+def test_day06_modified_messages_rejected(record):
+
+    prepared = make_offline_input(record)
+
+    prepared["messages"][1]["content"] += " Modified."
+
+    with pytest.raises(
+        ValueError, match="message hash mismatch"
+    ):
+
+        prepare_judge_request(
+            prepared,
+            model_id="fixture-judge",
+            provider="fixture-provider",
+            max_tokens=4096,
+        )
+
+
+@pytest.mark.parametrize("tokens", [0, -1, True, "4096"])
+def test_day06_invalid_token_limit(record, tokens):
+
+    with pytest.raises(ValueError):
+
+        prepare_judge_request(
+            make_offline_input(record),
+            model_id="fixture-judge",
+            provider="fixture-provider",
+            max_tokens=tokens,
+        )
+
+
+def test_day06_execution_locked():
+
+    with pytest.raises(RuntimeError, match="locked"):
+        execute_judge_request()
