@@ -1735,3 +1735,66 @@ def test_day06_extension_strict_roundtrip(record, annotation):
     candidate = result["groups"]["referral"]["candidates"][0]
 
     assert candidate["eligible_for_final_analysis"] is False
+
+
+def test_day08_positive_metric_normalization(
+    record,
+    annotation,
+    provenance,
+):
+    import json
+
+    from analysis.metric_adapter import (
+        normalize_candidate,
+    )
+
+    from evaluation.annotation_adapter import (
+        score_judge_candidate,
+    )
+
+    candidate = score_judge_candidate(
+        record,
+        json.dumps(annotation, ensure_ascii=False),
+        provenance=provenance,
+        annotation_source="fixture",
+        evaluator_id="DAY08-FIXTURE",
+    )
+
+    rows = normalize_candidate(
+        record,
+        candidate,
+    )
+
+    assert rows
+
+    assert len({
+        row["metric"] for row in rows
+    }) == len(rows)
+
+    assert all(
+        row["run_id"]
+        == record["experiment_result"]["run_id"]
+        for row in rows
+    )
+
+    assert all(
+        row["eligible_for_final_analysis"] is False
+        for row in rows
+    )
+
+    assert all(
+        row["annotation_status"]
+        == "provisional_candidate"
+        for row in rows
+    )
+
+    assert any(
+        row["value"] is not None
+        for row in rows
+    )
+
+    for row in rows:
+
+        value = row["value"]
+
+        assert value is None or 0 <= value <= 1
