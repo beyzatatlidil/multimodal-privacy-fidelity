@@ -389,6 +389,21 @@ def _read_ledger(ledger_path: Path) -> list[dict]:
     ]
 
 
+def select_smoke(manifest: list[dict]) -> list[dict]:
+    """Small pre-run subset: first READING + first D0(r1) per (model, modality)."""
+    reading: dict = {}
+    d0: dict = {}
+    for entry in manifest:
+        key = (entry["model_id"], entry["modality"])
+        if entry["condition"] == "READING":
+            reading.setdefault(key, entry)
+        elif entry["condition"] == "D0" and entry["repetition"] == 1:
+            d0.setdefault(key, entry)
+    picked = list(reading.values()) + list(d0.values())
+    picked.sort(key=lambda e: (e["model_id"], e["modality"], e["condition"]))
+    return picked
+
+
 def run_manifest(
     split: str,
     transport,
@@ -396,9 +411,16 @@ def run_manifest(
     out_root: Path,
     cap_usd: float,
     dry_run: bool = False,
+    smoke: bool = False,
+    limit: int | None = None,
+    delay: float = 0.0,
 ) -> dict:
     records = load_ground_truth(ground_truth_path)
     manifest = build_manifest(records, MODELS)
+    if smoke:
+        manifest = select_smoke(manifest)
+    if limit is not None:
+        manifest = manifest[:limit]
     results_path = out_root / "results.jsonl"
     ledger_path = out_root / "budget_ledger.jsonl"
     out_root.mkdir(parents=True, exist_ok=True)
@@ -411,7 +433,9 @@ def run_manifest(
 
     existing = load_existing(results_path)
     outcomes: dict[str, int] = {}
-    for entry in manifest:
+    for i, entry in enumerate(manifest):
+        if i > 0 and delay > 0:
+            time.sleep(delay)
         outcome = run_key(entry, transport, out_root, results_path, ledger_path, cap_usd, existing)
         outcomes[outcome] = outcomes.get(outcome, 0) + 1
         if outcome == "budget_stop":
@@ -423,6 +447,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Run the development experiment grid")
     parser.add_argument("--split", default="development", choices=["development", "confirmatory"])
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--smoke", action="store_true", help="8-call pre-run subset (2 models x 2 modalities x READING/D0)")
+    parser.add_argument("--limit", type=int, default=None, help="run only the first N manifest entries")
+    parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests (rate-limit safety)")
     parser.add_argument("--cap", type=float, default=DEFAULT_CAP_USD)
     args = parser.parse_args()
 
@@ -434,6 +461,9 @@ def main() -> int:
         out_root,
         args.cap,
         dry_run=args.dry_run,
+        smoke=args.smoke,
+        limit=args.limit,
+        delay=args.delay,
     )
     print(json.dumps(summary, indent=2))
     return 0

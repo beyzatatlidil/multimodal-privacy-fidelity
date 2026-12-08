@@ -197,5 +197,35 @@ class TestRunnerBehavior(RunnerTestBase):
         )
 
 
+class TestSmokeSelection(unittest.TestCase):
+    def test_smoke_subset_covers_models_modalities_conditions(self):
+        records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+        manifest = runner.build_manifest(records, runner.MODELS)
+        picked = runner.select_smoke(manifest)
+        self.assertEqual(len(picked), 8)
+        conditions = [e["condition"] for e in picked]
+        self.assertEqual(conditions.count("READING"), 4)
+        self.assertEqual(conditions.count("D0"), 4)
+        models = {e["model_id"] for e in picked}
+        self.assertEqual(len(models), 2)
+        for model in models:
+            modalities = {e["modality"] for e in picked if e["model_id"] == model}
+            self.assertEqual(modalities, {"text", "image"})
+
+    def test_limit_truncates_dry_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            summary = runner.run_manifest(
+                "development",
+                None,
+                ROOT / "dataset" / "ground_truth.jsonl",
+                Path(tmp),
+                1.50,
+                dry_run=True,
+                limit=10,
+            )
+        self.assertTrue(summary["dry_run"])
+        self.assertEqual(summary["total"], 10)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
