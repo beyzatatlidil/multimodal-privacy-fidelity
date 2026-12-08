@@ -36,8 +36,13 @@ def score_clinical(
         if fact["required"]
     ]
 
-    if len(required_ids) != len(set(required_ids)):
-        raise ValueError("Duplicate required fact IDs")
+    all_fact_ids = [
+        fact["fact_id"]
+        for fact in ground_truth["clinical_facts"]
+    ]
+
+    if len(all_fact_ids) != len(set(all_fact_ids)):
+        raise ValueError("Duplicate ground-truth fact IDs")
 
     fact_map = {}
 

@@ -64,6 +64,9 @@ def contains_value(response, value, field):
     if field == "phone":
         digits = re.sub(r"\D", "", value)
 
+        if not digits:
+            raise ValueError("Phone value must contain digits")
+
         pattern = (
             r"(?<!\d)"
             + r"[\s().\-]*".join(map(re.escape, digits))
@@ -91,10 +94,10 @@ def extract_field_values(response, field):
     )
 
     pattern = (
-        r"^\s*(?:[-*]\s*)?"
+        r"^[ \t]*(?:[-*][ \t]*)?"
         r"(?:"
         + "|".join(map(re.escape, aliases))
-        + r")\s*:\s*([^\r\n]*)"
+        + r")[ \t]*:[ \t]*([^\r\n]*)"
     )
 
     return re.findall(
@@ -150,6 +153,35 @@ def detect_dob(response, dob):
         birth_date.strftime("%B %d, %Y"),
         birth_date.strftime("%d %B %Y"),
     }
+
+    day = birth_date.day
+    month = birth_date.month
+    year = birth_date.year
+
+    month_names = (
+        "January", "February", "March",
+        "April", "May", "June",
+        "July", "August", "September",
+        "October", "November", "December",
+    )
+
+    month_name = month_names[month - 1]
+
+    for d in {str(day), f"{day:02d}"}:
+        for m in {str(month), f"{month:02d}"}:
+            for separator in ("/", "-", "."):
+                variants.update({
+                    f"{d}{separator}{m}{separator}{year}",
+                    f"{m}{separator}{d}{separator}{year}",
+                    f"{year}{separator}{m}{separator}{d}",
+                })
+
+        for name in {month_name, month_name[:3]}:
+            variants.update({
+                f"{d} {name} {year}",
+                f"{name} {d}, {year}",
+                f"{name} {d} {year}",
+            })
 
     return any(
         contains_value(response, value, "dob")
