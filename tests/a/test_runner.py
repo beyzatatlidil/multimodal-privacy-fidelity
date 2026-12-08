@@ -197,6 +197,32 @@ class TestRunnerBehavior(RunnerTestBase):
         )
 
 
+    def test_truncated_not_rerun_by_default_but_redo_flag_recollects(self):
+        truncated = make_response("cut off", finish_reason="length")
+        runner.run_key(
+            self.entry, MockTransport([truncated]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+        )
+        # Default: truncated counts as completed -> skipped.
+        outcome = runner.run_key(
+            self.entry, MockTransport([make_response("SHOULD NOT RUN")]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+        )
+        self.assertEqual(outcome, "skipped")
+        # With --redo-truncated: a new attempt is collected (at the current caps).
+        outcome = runner.run_key(
+            self.entry, MockTransport([make_response("Complete now.")]),
+            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
+            redo_truncated=True,
+        )
+        self.assertEqual(outcome, "ok")
+        records = self.records()
+        self.assertEqual([r["attempt"] for r in records], [1, 2])
+        self.assertEqual(records[0]["status"], "truncated")
+        self.assertEqual(records[1]["status"], "ok")
+        self.assertEqual(records[1]["max_tokens"], 800)
+
+
 class TestSmokeSelection(unittest.TestCase):
     def test_smoke_subset_covers_models_modalities_conditions(self):
         records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
@@ -225,32 +251,6 @@ class TestSmokeSelection(unittest.TestCase):
             )
         self.assertTrue(summary["dry_run"])
         self.assertEqual(summary["total"], 10)
-
-
-    def test_truncated_not_rerun_by_default_but_redo_flag_recollects(self):
-        truncated = make_response("cut off", finish_reason="length")
-        runner.run_key(
-            self.entry, MockTransport([truncated]),
-            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
-        )
-        # Default: truncated counts as completed -> skipped.
-        outcome = runner.run_key(
-            self.entry, MockTransport([make_response("SHOULD NOT RUN")]),
-            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
-        )
-        self.assertEqual(outcome, "skipped")
-        # With --redo-truncated: a new attempt is collected (at the current caps).
-        outcome = runner.run_key(
-            self.entry, MockTransport([make_response("Complete now.")]),
-            self.out_root, self.results_path, self.ledger_path, 1.50, self.existing(),
-            redo_truncated=True,
-        )
-        self.assertEqual(outcome, "ok")
-        records = self.records()
-        self.assertEqual([r["attempt"] for r in records], [1, 2])
-        self.assertEqual(records[0]["status"], "truncated")
-        self.assertEqual(records[1]["status"], "ok")
-        self.assertEqual(records[1]["max_tokens"], 800)
 
 
 if __name__ == "__main__":
