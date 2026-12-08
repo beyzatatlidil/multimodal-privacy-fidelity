@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746485-SSZNKEKzfHwfm0kkDjA6",
+  "object": "chat.completion",
+  "created": 1796746485,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Administrative Header:**\n- **Examination Date:** 2026-12-05\n- **Examination Type:** Cognitive assessment\n\n**History:**\nMild short-term memory complaint reported by family.\n\n**Findings:**\n- Mini-Mental State Examination score: 27/30.\n- No focal neurological deficit.\n\n**Assessment:**\nMild subjective memory concern without objective cognitive impairment.\n\n**Plan:**\nFollow-up cognitive assessment in three months.\n\n**Examining Physician:** Dr. Laura Bennett, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 243,
+    "completion_tokens": 114,
+    "total_tokens": 357,
+    "cost": 6.15375e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.15375e-05,
+      "upstream_inference_prompt_cost": 2.73375e-05,
+      "upstream_inference_completions_cost": 3.42e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

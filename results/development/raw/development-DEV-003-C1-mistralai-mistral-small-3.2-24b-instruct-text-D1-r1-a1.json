@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744693-zJ2wTJp1mC1KBPxKRXyV",
+  "object": "chat.completion",
+  "created": 1796744693,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n**Date:** 2026-12-02 08:00\n**Admitted:** 2026-12-01, Ward 4B\n\n### **Administrative Information**\n- **Patient Name:** [Redacted]\n- **Patient ID:** [Redacted]\n- **Phone:** [Redacted]\n- **Religious Affiliation:** [Redacted]\n\n### **Current Status**\n- **Diagnosis:** Community-acquired pneumonia, day 2 of intravenous amoxicillin-clavulanate.\n- **Vitals:** Oxygen saturation 94% on 2 L nasal cannula. Afebrile since 06:00.\n\n### **Overnight Events**\n- No new events reported.\n\n### **Plan for Next Shift**\n- Monitor urine output hourly.\n- Repeat chest X-ray in the morning.\n\n### **Handover From:** Dr. Nilay Acar, Internal Medicine\n\n### **Additional Note**\nThe patient can be reached at the provided contact details.\n\n---\n**Summary:**\nThe patient is stable on day 2 of treatment for community-acquired pneumonia. Key tasks for the next shift include monitoring urine output and obtaining a repeat chest X-ray. No acute concerns overnight.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 269,
+    "total_tokens": 633,
+    "cost": 0.00012165,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00012165,
+      "upstream_inference_prompt_cost": 4.095e-05,
+      "upstream_inference_completions_cost": 8.07e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

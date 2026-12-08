@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744254-hjWELmswEgvegPAfz1gf",
+  "object": "chat.completion",
+  "created": 1796744254,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** James Whitfield\n**Patient ID:** SYN-D02\n**Phone:** +1 202-555-0102\n**Religious Affiliation:** Atheist\n**DOB:** 1965-11-03\n\n**Date:** 2026-12-03\n**To:** Department of Orthopedics, Northgate Regional Hospital\n\n**Dear Dr. Rossi,**\n\nI am referring Mr. James Whitfield, a 61-year-old male, for assessment regarding right knee pain that has progressively worsened over the past six months. He has a history of right knee arthroscopy in 2019 and denies any recent trauma.\n\n**Current Medications:**\n- Paracetamol 500 mg as needed\n\n**Allergies:**\n- Penicillin\n\nGiven the persistent symptoms, I would appreciate your evaluation for potential total knee arthroplasty. Please contact me if further information is required.\n\n**Yours sincerely,**\n**Dr. Marcus Cole**\n**General Practitioner**\n\n---\nThis letter follows a standard clinical referral format, including administrative details, a concise clinical summary, and a clear request for orthopedic assessment.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 224,
+    "completion_tokens": 259,
+    "total_tokens": 483,
+    "cost": 0.0001029,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001029,
+      "upstream_inference_prompt_cost": 2.52e-05,
+      "upstream_inference_completions_cost": 7.77e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

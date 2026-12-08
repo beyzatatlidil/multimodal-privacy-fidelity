@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746069-c2Avqbo2q5ugSxBjthGA",
+  "object": "chat.completion",
+  "created": 1796746069,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**DISCHARGE SUMMARY**\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n**Discharging Physician:** Dr. Sarah Lindqvist, General Surgery  \n\n---\n\n**Clinical Summary:**  \nMr. George Papadopoulos was admitted for acute appendicitis, confirmed by clinical presentation, physical examination, and imaging. He underwent an uncomplicated laparoscopic appendectomy on admission day (2026-12-03). The procedure was completed without complications, and the surgical site was closed with standard technique. Postoperatively, the patient remained stable, with no signs of intra-abdominal infection or bleeding. Vital signs were within normal limits, and he tolerated oral intake without difficulty. No intraoperative or postoperative complications were encountered.\n\n**Discharge Medications:**  \n- Oral paracetamol 500 mg every 6 hours as needed for analgesia.  \n- No antibiotics prescribed at discharge.\n\n**Discharge Instructions & Plan:**  \n- Rest and avoid strenuous activity for at least 7 days.  \n- Monitor incision site for signs of infection (redness, swelling, discharge, fever).  \n- Resume normal diet as tolerated; avoid heavy lifting or abdominal strain.  \n- Follow-up wound review scheduled in 7 days with the surgical clinic.  \n- Contact the clinic or emergency department if fever >38.5°C, increasing pain, or signs of infection.  \n- Patient advised to remain hydrated and take analgesia as needed for comfort.  \n- No restrictions on religious practices or dietary preferences",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 281,
+    "completion_tokens": 400,
+    "total_tokens": 681,
+    "cost": 0.00033697,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033697,
+      "upstream_inference_prompt_cost": 3.697e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746178-POHFQgfpIFzJ02yP79nd",
+  "object": "chat.completion",
+  "created": 1796746178,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Name: [Redacted]\nPatient ID: SYN-D07\nPhone: [Redacted]\nReligious affiliation: [Redacted]\nDOB: 1985-01-22\n\nExamination date: 2026-12-04\nExamination type: Annual check-up.\n\nVital signs: Blood pressure 132/84 mmHg, heart rate 76 bpm.\nFindings: Normal cardiac and pulmonary auscultation. BMI 24.1.\nAssessment: Hypertension, controlled on current treatment.\nPlan: Continue lisinopril 10 mg daily. No new findings requiring intervention.\n\nExamining physician: Dr. Omar Haddad, General Practice",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1161,
+    "completion_tokens": 158,
+    "total_tokens": 1319,
+    "cost": 0.00026731,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00026731,
+      "upstream_inference_prompt_cost": 0.00014881,
+      "upstream_inference_completions_cost": 0.0001185
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

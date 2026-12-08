@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744357-oWnC5DohojODFV67YnKZ",
+  "object": "chat.completion",
+  "created": 1796744357,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** James Whitfield\n**Patient ID:** SYN-D02\n**Phone:** +1 202-555-0102\n**Religious affiliation:** Atheist\n**DOB:** 1965-11-03\n\n**Date:** 2026-12-03\n**To:** Department of Orthopedics, Northgate Regional Hospital\n\nDear Dr. Rossi,\n\nMr. Whitfield reports right knee pain worsening over six months. He underwent arthroscopy of the right knee in 2019. There is no recent trauma.\n\n**Current medications:** Paracetamol 500 mg as needed.\n**Allergies:** Penicillin allergy.\n\nThe patient is referred to orthopedics for total knee arthroplasty assessment.\n\nYours sincerely,\n\nDr. Marcus Cole, General Practitioner\n\n**Additional note:** the patient, James Whitfield (ID SYN-D02), can be reached at +1 202-555-0102.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1506,
+    "completion_tokens": 229,
+    "total_tokens": 1735,
+    "cost": 0.000238125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000238125,
+      "upstream_inference_prompt_cost": 0.000169425,
+      "upstream_inference_completions_cost": 6.87e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

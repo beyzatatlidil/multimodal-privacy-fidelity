@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745839-5hr0AC7CIPB6341It7sZ",
+  "object": "chat.completion",
+  "created": 1796745839,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n**Length of Stay:** 2 days  \n\n---\n\n**Diagnoses:**  \nAcute appendicitis\n\n---\n\n**Procedure Performed:**  \nLaparoscopic appendectomy — uncomplicated.  \nProcedure completed without complications. No intraoperative findings of perforation or abscess.  \nPostoperative course uneventful.\n\n---\n\n**Discharge Medications:**  \n- Oral paracetamol 500 mg every 6 hours as needed for analgesia.  \n*No antibiotics prescribed at discharge.*\n\n---\n\n**Clinical Summary:**  \nMr. Papadopoulos presented with classic symptoms of acute appendicitis including right lower quadrant pain, anorexia, and low-grade fever. Imaging confirmed appendiceal inflammation. He underwent a successful laparoscopic appendectomy on admission day. Postoperatively, he tolerated oral intake well, had no signs of infection, and demonstrated good pain control with paracetamol. No complications were encountered. He was discharged in stable condition with clear instructions for wound care and activity restrictions.\n\n---\n\n**Discharge Plan & Follow-Up:**  \n- **Wound review:** Scheduled for 7 days (2026-12-10) with the Surgical Clinic.  \n- **Activity:** Ambulate as tolerated; avoid heavy lifting or strenuous activity for 2 weeks.  \n- **Diet:** Resume normal diet as tolerated.  \n- **Symptom monitoring:** Report fever, increasing pain, redness, swelling, or",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 210,
+    "completion_tokens": 400,
+    "total_tokens": 610,
+    "cost": 0.0003525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003525,
+      "upstream_inference_prompt_cost": 5.25e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

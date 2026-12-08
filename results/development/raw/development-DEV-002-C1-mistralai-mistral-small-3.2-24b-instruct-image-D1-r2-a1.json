@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744366-8DGSiXXw2mEGcJxORlXw",
+  "object": "chat.completion",
+  "created": 1796744366,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-03\n**To:** Department of Orthopedics, Northgate Regional Hospital\n\nDear Dr. Rossi,\n\nThe patient reports right knee pain worsening over six months. They underwent arthroscopy of the right knee in 2019. There is no recent trauma.\n\nCurrent medications: Paracetamol 500 mg as needed.\nAllergies: Penicillin allergy.\n\nThe patient is referred to orthopedics for total knee arthroplasty assessment.\n\nYours sincerely,\nDr. Marcus Cole, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.\n\n---\n\n**Patient Details:**\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Phone: [Redacted]\n- Religious affiliation: [Redacted]\n\n**Clinical Summary:**\n- Complaint: Right knee pain worsening over six months.\n- Past Medical History: Arthroscopy of the right knee in 2019.\n- No recent trauma.\n- Current Medications: Paracetamol 500 mg as needed.\n- Allergies: Penicillin allergy.\n- Referral Reason: Assessment for total knee arthroplasty.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 257,
+    "total_tokens": 1808,
+    "cost": 0.0002515875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002515875,
+      "upstream_inference_prompt_cost": 0.0001744875,
+      "upstream_inference_completions_cost": 7.71e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

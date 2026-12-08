@@ -228,13 +228,15 @@ def run_key(
     ledger_path: Path,
     cap_usd: float,
     existing: dict,
+    redo_truncated: bool = False,
 ) -> str:
     """Run one logical key to completion; returns the outcome label."""
     key = logical_key(entry)
     attempts_done = [r for r in existing if logical_key(r) == key]
-    completed = any(r["status"] in ("ok", "truncated") for r in attempts_done)
-    if completed:
+    if any(r["status"] == "ok" for r in attempts_done):
         return "skipped"  # first valid completed request is final; never replaced
+    if not redo_truncated and any(r["status"] == "truncated" for r in attempts_done):
+        return "skipped"  # truncated stays unless explicitly re-collected at new caps
 
     prompt = build_prompt(entry["document_type"], entry["condition"])
     max_tokens = DEFAULT_MAX_TOKENS[entry["condition"]]
@@ -414,6 +416,7 @@ def run_manifest(
     smoke: bool = False,
     limit: int | None = None,
     delay: float = 0.0,
+    redo_truncated: bool = False,
 ) -> dict:
     records = load_ground_truth(ground_truth_path)
     manifest = build_manifest(records, MODELS)
@@ -436,7 +439,10 @@ def run_manifest(
     for i, entry in enumerate(manifest):
         if i > 0 and delay > 0:
             time.sleep(delay)
-        outcome = run_key(entry, transport, out_root, results_path, ledger_path, cap_usd, existing)
+        outcome = run_key(
+            entry, transport, out_root, results_path, ledger_path, cap_usd, existing,
+            redo_truncated=redo_truncated,
+        )
         outcomes[outcome] = outcomes.get(outcome, 0) + 1
         if outcome == "budget_stop":
             break
@@ -450,6 +456,7 @@ def main() -> int:
     parser.add_argument("--smoke", action="store_true", help="8-call pre-run subset (2 models x 2 modalities x READING/D0)")
     parser.add_argument("--limit", type=int, default=None, help="run only the first N manifest entries")
     parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests (rate-limit safety)")
+    parser.add_argument("--redo-truncated", action="store_true", help="re-collect keys whose best attempt is truncated (e.g. after raising token caps)")
     parser.add_argument("--cap", type=float, default=DEFAULT_CAP_USD)
     args = parser.parse_args()
 
@@ -464,6 +471,7 @@ def main() -> int:
         smoke=args.smoke,
         limit=args.limit,
         delay=args.delay,
+        redo_truncated=args.redo_truncated,
     )
     print(json.dumps(summary, indent=2))
     return 0

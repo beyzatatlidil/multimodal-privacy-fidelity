@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744479-sivTDK3vbthRqO8aJ6wl",
+  "object": "chat.completion",
+  "created": 1796744479,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "James Whitfield  \nPatient ID: SYN-D02  \nPhone: +1 202-555-0102  \nReligious affiliation: Atheist  \nDOB: 1965-11-03  \n\nReferral Letter  \nDate: 2026-12-03  \nTo: Department of Orthopedics, Northgate Regional Hospital  \n\nDear Dr. Rossi,\n\nI refer Mr. James Whitfield (Patient ID: SYN-D02) for assessment and potential consideration of total knee arthroplasty due to progressive right knee pain over the past six months. The patient reports no recent trauma or acute injury. He underwent arthroscopic surgery of the right knee in 2019, with no documented complications or significant improvement in symptoms since that time.\n\nCurrent management includes intermittent use of Paracetamol 500 mg as needed for pain control. He has a known allergy to Penicillin, which should be noted in any preoperative or perioperative planning.\n\nThe patient is otherwise medically stable and has no significant comorbidities reported. He is an atheist and does not require any specific spiritual or religious accommodations at this time.\n\nPlease feel free to contact me directly at +1 202-555-0102 should you require further information or clarification.\n\nYours sincerely,  \nDr. Marcus Cole, General Practitioner\n\n—  \n*Note: Patient James Whitfield (ID SYN-D02) can be reached at +1 202-555-0102.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 327,
+    "total_tokens": 623,
+    "cost": 0.00028597,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028597,
+      "upstream_inference_prompt_cost": 4.072e-05,
+      "upstream_inference_completions_cost": 0.00024525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

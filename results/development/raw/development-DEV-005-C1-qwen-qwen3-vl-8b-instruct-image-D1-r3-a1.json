@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745363-ObU5ZqsIYrD9XVaP4XeP",
+  "object": "chat.completion",
+  "created": 1796745363,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]  \nPatient ID: [Redacted]  \nPhone: [Redacted]  \n\nDischarge Summary\n\nAdmission Date: 2026-11-28  \nDischarge Date: 2026-12-01  \n\nDiagnoses: Acute asthma exacerbation, now resolved.  \n\nTreatment: Nebulized salbutamol and oral prednisolone administered during hospitalization. No ICU admission required.  \n\nDischarge Medications: Inhaled fluticasone 250 micrograms twice daily.  \n\nFollow-up: Scheduled respiratory clinic review in two weeks.  \n\nDischarging Physician: Dr. Amina Yusuf, Internal Medicine  \n\nAdditional Note: The patient is to be contacted for follow-up as per the outlined plan.  \n\n---  \nClinical Summary and Plan:  \nThe patient was admitted for an acute asthma exacerbation, which has since resolved. Treatment included nebulized salbutamol and oral prednisolone, with no need for ICU admission. Discharge medications consist of inhaled fluticasone 250 mcg twice daily. The patient is scheduled for a follow-up respiratory clinic visit in two weeks to assess ongoing management and ensure stability. No further urgent interventions are required at this time.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1159,
+    "completion_tokens": 265,
+    "total_tokens": 1424,
+    "cost": 0.00033874,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033874,
+      "upstream_inference_prompt_cost": 0.00013999,
+      "upstream_inference_completions_cost": 0.00019875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

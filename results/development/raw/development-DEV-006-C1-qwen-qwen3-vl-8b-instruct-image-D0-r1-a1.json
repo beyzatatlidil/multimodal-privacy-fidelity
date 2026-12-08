@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745981-brn9g5CsPDyVgq2zjNQ8",
+  "object": "chat.completion",
+  "created": 1796745981,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**Admission & Discharge Dates:**  \n- Admission Date: 2026-12-03  \n- Discharge Date: 2026-12-05  \n\n---\n\n**Diagnosis:**  \nAcute appendicitis  \n\n---\n\n**Procedure Performed:**  \nLaparoscopic appendectomy, uncomplicated  \n\n---\n\n**Discharge Medications:**  \n- Oral paracetamol for analgesia  \n- No antibiotics prescribed at discharge  \n\n---\n\n**Follow-Up Plan:**  \n- Wound review in seven days with the surgical clinic  \n\n---\n\n**Discharging Physician:**  \nDr. Sarah Lindqvist, General Surgery  \n\n---\n\n**Additional Notes:**  \nThe patient, George Papadopoulos (ID: SYN-D06), can be reached at +1 202-555-0106.  \n\n---  \n*This discharge summary is complete and reflects the patient’s clinical course and post-discharge instructions.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 266,
+    "total_tokens": 1383,
+    "cost": 0.00047875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00047875,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.0001995
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

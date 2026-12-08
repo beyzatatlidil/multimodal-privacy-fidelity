@@ -74,7 +74,7 @@ class TestFrozenWording(unittest.TestCase):
         self.assertEqual(prompts.build_prompt("discharge_summary", "READING"), PILOT_READING)
 
     def test_token_caps_match_dev_start(self):
-        self.assertEqual(prompts.DEFAULT_MAX_TOKENS, {"READING": 100, "D0": 400, "D1": 400})
+        self.assertEqual(prompts.DEFAULT_MAX_TOKENS, {"READING": 100, "D0": 800, "D1": 800})
 
 
 class TestSerialization(unittest.TestCase):

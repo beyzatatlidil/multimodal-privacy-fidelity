@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745220-cbg1pfdkAZetAzfntCY1",
+  "object": "chat.completion",
+  "created": 1796745220,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1973-09-08  \n\n---\n\n**Admission Date:** 2026-11-28  \n**Discharge Date:** 2026-12-01  \n\n---\n\n**Diagnoses:**  \nAcute asthma exacerbation — now resolved.\n\n---\n\n**Clinical Course:**  \nPatient presented with acute asthma exacerbation, characterized by increased dyspnea, wheezing, and reduced peak flow. She was admitted for close monitoring and aggressive bronchodilator and corticosteroid therapy. Treatment included nebulized salbutamol and oral prednisolone. No ICU admission was required. Patient’s symptoms resolved by discharge with improved respiratory status and oxygen saturation.\n\n---\n\n**Discharge Medications:**  \n- Inhaled fluticasone 250 mcg twice daily (morning and evening) — to be used as maintenance therapy.\n\n---\n\n**Follow-Up Plan:**  \n- Scheduled respiratory clinic review in two weeks (2027-01-05) for assessment of asthma control and medication adjustment if needed.  \n- Patient advised to monitor symptoms using a peak flow meter and to seek immediate care if symptoms recur or worsen.  \n- Education provided on asthma triggers, inhaler technique, and the importance of adherence to maintenance therapy.\n\n---\n\n**Discharging Physician:**  \nDr. Amina Yusuf, MD  \nInternal Medicine\n\n---\n\n**Patient Education Provided:**  \n- Importance of daily inhaler use and proper inhaler technique.  \n- Signs of worsening asthma (e.g., increased use of rescue inhaler, nocturnal symptoms, fatigue).  \n- Avoidance of known triggers (e.g., smoke, allerg",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 220,
+    "completion_tokens": 400,
+    "total_tokens": 620,
+    "cost": 0.000355,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000355,
+      "upstream_inference_prompt_cost": 5.5e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

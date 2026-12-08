@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745440-daVohEvtspCQLeInP19U",
+  "object": "chat.completion",
+  "created": 1796745440,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-D05\n- Contact: +1 202-555-0105\n\nClinical Summary:\nAdmitted on 2026-11-28 for acute asthma exacerbation. Condition resolved by discharge on 2026-12-01. No ICU admission required. Treatment included nebulized salbutamol and oral prednisolone during hospitalization. Discharge medication: inhaled fluticasone 250 micrograms twice daily. Follow-up scheduled for respiratory clinic review in two weeks.\n\nDischarging Physician: Dr. Amina Yusuf, Internal Medicine\n\nDischarge Plan:\n- Continue inhaled fluticasone 250 micrograms twice daily.\n- Attend respiratory clinic in two weeks for follow-up.\n- No further inpatient care required at this time.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 332,
+    "completion_tokens": 183,
+    "total_tokens": 515,
+    "cost": 0.00022025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022025,
+      "upstream_inference_prompt_cost": 8.3e-05,
+      "upstream_inference_completions_cost": 0.00013725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746497-JSCPxhDEbeuadDTdPeHR",
+  "object": "chat.completion",
+  "created": 1796746497,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Samuel Okonkwo\n- Patient ID: SYN-D08\n- Phone: +1 202-555-0108\n- Religious Affiliation: Protestant\n- Date of Birth: 1954-12-15\n\n**Examination Details:**\n- Examination Date: 2026-12-05\n- Examination Type: Cognitive Assessment\n\n**Clinical Summary:**\nThis report details a cognitive assessment performed on Samuel Okonkwo, a 71-year-old male, in response to a family-reported concern regarding mild short-term memory issues. The examination was conducted by Dr. Laura Bennett, Neurology.\n\n**Findings:**\n- Mini-Mental State Examination (MMSE) score: 27/30 — indicating mild cognitive impairment, though within the normal range for age and education.\n- No focal neurological deficits were observed during the physical examination.\n\n**Assessment:**\nThe patient exhibits a mild subjective memory concern, as reported by family members. However, objective cognitive function, as measured by the MMSE, remains within normal limits. There is no evidence of significant cognitive impairment or focal neurological pathology.\n\n**Plan:**\n- A follow-up cognitive assessment is scheduled in three months to monitor for any changes in cognitive function.\n- The patient is advised to maintain a healthy lifestyle, including regular physical activity, adequate sleep, and cognitive stimulation.\n- Family members are encouraged to continue monitoring for any new or worsening symptoms and to report them promptly.\n\n**Examining Physician:**\nDr. Laura Bennett, Neurology\n\n---  \n*This report is confidential and intended for the use of authorized healthcare personnel only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 357,
+    "total_tokens": 1476,
+    "cost": 0.0005475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005475,
+      "upstream_inference_prompt_cost": 0.00027975,
+      "upstream_inference_completions_cost": 0.00026775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

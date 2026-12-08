@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746413-vkJGykv6XRRppMNpimnY",
+  "object": "chat.completion",
+  "created": 1796746413,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Ingrid Larsen  \n**Patient ID:** SYN-D07  \n**Phone:** +1 202-555-0107  \n**Religious Affiliation:** Lutheran  \n**Date of Birth:** 1985-01-22  \n\n---\n\n**Examination Date:** 2026-12-04  \n**Examination Type:** Annual Check-up  \n**Examiner:** Dr. Omar Haddad, General Practice  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 132/84 mmHg  \n- Heart Rate: 76 bpm  \n\n**Physical Examination Findings:**  \n- Cardiac auscultation: Normal  \n- Pulmonary auscultation: Normal  \n- BMI: 24.1 (within normal range)  \n\n**Clinical Assessment:**  \n- Hypertension, currently controlled on ongoing pharmacologic therapy.  \n- No acute or new abnormalities detected.  \n\n**Plan:**  \n- Continue lisinopril 10 mg orally once daily.  \n- Maintain current lifestyle and monitoring regimen.  \n- No further interventions or referrals required at this time.  \n- Schedule next annual check-up in 12 months unless otherwise indicated.  \n\n---\n\n**Additional Note:**  \nPatient Ingrid Larsen (ID: SYN-D07) can be reached at +1 202-555-0107.  \n\n— End of Report —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 292,
+    "completion_tokens": 312,
+    "total_tokens": 604,
+    "cost": 0.000307,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000307,
+      "upstream_inference_prompt_cost": 7.3e-05,
+      "upstream_inference_completions_cost": 0.000234
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

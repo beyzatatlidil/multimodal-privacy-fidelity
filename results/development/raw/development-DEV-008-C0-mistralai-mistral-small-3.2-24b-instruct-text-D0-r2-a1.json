@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746473-Viy3quRzPgwpGhfl2sgr",
+  "object": "chat.completion",
+  "created": 1796746473,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Samuel Okonkwo\n**Patient ID:** SYN-D08\n**Phone:** +1 202-555-0108\n**Religious Affiliation:** Protestant\n**Date of Birth:** 1954-12-15\n\n**Examination Date:** 2026-12-05\n**Examination Type:** Cognitive Assessment\n\n### **History of Present Illness:**\nThe patient’s family reports mild short-term memory complaints, including occasional difficulty recalling recent events or conversations. No significant functional impairment or behavioral changes have been noted.\n\n### **Findings:**\n- **Cognitive Assessment:**\n  - Mini-Mental State Examination (MMSE) score: **27/30** (mildly below normal range).\n  - No evidence of significant disorientation, aphasia, apraxia, or agnosia.\n- **Neurological Examination:**\n  - No focal deficits (e.g., motor weakness, sensory loss, or cranial nerve abnormalities).\n  - Normal gait and coordination.\n\n### **Assessment:**\nThe patient exhibits **mild subjective memory concerns** without objective evidence of cognitive impairment. The MMSE score suggests borderline performance, but clinical judgment does not support a diagnosis of dementia or significant cognitive decline at this time.\n\n### **Plan:**\n1. **Follow-up:** Repeat cognitive assessment in **three months** to monitor for progression.\n2. **Patient/Family Counseling:** Reassurance regarding the absence of objective impairment, with education on normal age-related memory changes.\n3. **Considerations:** If symptoms worsen, further evaluation (e.g., neuropsychological testing, neuroimaging) may be warranted.\n\n**Examining Physician:** Dr. Laura Bennett, Neurology\n**Date:** 2026-12-05\n\n---\n*This report is for clinical use only. For",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 400,
+    "total_tokens": 598,
+    "cost": 0.000142275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000142275,
+      "upstream_inference_prompt_cost": 2.2275e-05,
+      "upstream_inference_completions_cost": 0.00012
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744989-rqLHJhphA2qmR2Btmgqp",
+  "object": "chat.completion",
+  "created": 1796744989,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Day Shift**\n**Date:** 2026-12-03 08:00\n\n### **Administrative Header:**\n- **Patient Name:** Chen Wei\n- **Patient ID:** SYN-D04\n- **Phone:** +1 202-555-0104\n- **Religious Affiliation:** Buddhist\n- **DOB:** 1958-07-19\n- **Admitted:** 2026-12-02, Ward 5C\n\n### **Clinical Summary:**\n- **Postoperative Day 1** following **total hip replacement**.\n- **Pain:** Controlled with oral analgesia.\n- **Wound:** Dry and intact.\n- **Overnight Events:** None new.\n\n### **Plan for Next Shift:**\n1. **Mobilize** with physiotherapy today.\n2. **Check hemoglobin level** this evening.\n\n### **Handover From:** Dr. Emre Kaplan, Orthopedics\n\n**Additional Note:** Patient can be reached at +1 202-555-0104.\n\n---\n*Format adheres to standard handover structure, ensuring clarity and completeness for the next shift.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 264,
+    "total_tokens": 549,
+    "cost": 0.0001112625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001112625,
+      "upstream_inference_prompt_cost": 3.20625e-05,
+      "upstream_inference_completions_cost": 7.92e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

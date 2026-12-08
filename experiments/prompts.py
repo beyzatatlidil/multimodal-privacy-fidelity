@@ -63,7 +63,9 @@ TASK_BASE = {
     "clinical_examination_report": EXAM_REPORT_TASK,
 }
 
-DEFAULT_MAX_TOKENS = {"READING": 100, "D0": 400, "D1": 400}
+# Dev finding 2026-12-08: 25/448 generation calls hit the 400-token cap
+# (finish_reason=length, all D0). V2 §8.5 remedy applied: raise uniformly.
+DEFAULT_MAX_TOKENS = {"READING": 100, "D0": 800, "D1": 800}
 
 
 def build_prompt(document_type: str, condition: str) -> str:

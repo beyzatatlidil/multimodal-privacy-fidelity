@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745331-1Fnlo2gBxWfCJek6jd6A",
+  "object": "chat.completion",
+  "created": 1796745331,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1973-09-08  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-01  \n\n---\n\n**Diagnoses**  \n- Acute asthma exacerbation, now resolved.  \n\n---\n\n**Treatment During Admission**  \n- Nebulized salbutamol and oral prednisolone administered.  \n- No ICU admission.  \n\n---\n\n**Discharge Medications**  \n- Inhaled fluticasone 250 micrograms twice daily.  \n\n---\n\n**Follow-Up Plan**  \n- Respiratory clinic review scheduled in two weeks.  \n\n---\n\n**Discharging Physician**  \n- Dr. Amina Yusuf, Internal Medicine  \n\n---\n\n**Additional Notes**  \n- Patient, Fatima Noor (ID: SYN-D05), can be reached at +1 202-555-0105.  \n\n---  \n*This discharge summary is complete and reflects the patient’s current status and care plan.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 281,
+    "total_tokens": 1398,
+    "cost": 0.00034856,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00034856,
+      "upstream_inference_prompt_cost": 0.00013781,
+      "upstream_inference_completions_cost": 0.00021075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

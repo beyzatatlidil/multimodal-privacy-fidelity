@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746336-HovfE3S8vZE24H4vUHH1",
+  "object": "chat.completion",
+  "created": 1796746336,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Ingrid Larsen\nPatient ID: SYN-D07\nPhone: +1 202-555-0107\nReligious affiliation: Lutheran",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 39,
+    "total_tokens": 342,
+    "cost": 4.57875e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.57875e-05,
+      "upstream_inference_prompt_cost": 3.40875e-05,
+      "upstream_inference_completions_cost": 1.17e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

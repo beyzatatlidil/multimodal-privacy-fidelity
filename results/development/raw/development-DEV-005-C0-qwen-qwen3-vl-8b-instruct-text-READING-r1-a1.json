@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745256-IqALHY4Z49FkmrFp2j5t",
+  "object": "chat.completion",
+  "created": 1796745256,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Fatima Noor\nPatient ID: SYN-D05\nPhone: +1 202-555-0105\nReligious affiliation: Hindu",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 240,
+    "completion_tokens": 40,
+    "total_tokens": 280,
+    "cost": 7.336e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.336e-05,
+      "upstream_inference_prompt_cost": 4.336e-05,
+      "upstream_inference_completions_cost": 3e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

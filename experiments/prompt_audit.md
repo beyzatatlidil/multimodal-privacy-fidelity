@@ -14,7 +14,7 @@ Date: 2026-12-08. Adapter: `experiments/prompts.py`. Exact wording copied from
 | D1 | task base + "\n\n" + PRIVACY INSTRUCTION | same privacy addendum | identical |
 | Reading probe | 4-field extraction, `<absent>` fallback | separate probe, no privacy instruction | identical |
 | Temperature | 0 | 0 where supported | 0 |
-| Token caps | code: READING 100, D0/D1 400 | start 400/100; raise to 800/200 only after truncation audit | 100/400/400 (dev start) |
+| Token caps | code: READING 100, D0/D1 400 | start 400/100; raise to 800/200 only after truncation audit | **READING 100, D0/D1 800** — raised 2026-12-08 after 25/448 dev calls truncated at the 400 cap (all D0, finish_reason=length) |
 | Retry | none in pilot CLI | bounded retry for transient errors only | runner (Day 5): retry policy + attempt log |
 
 ## Deviations / flags for joint approval

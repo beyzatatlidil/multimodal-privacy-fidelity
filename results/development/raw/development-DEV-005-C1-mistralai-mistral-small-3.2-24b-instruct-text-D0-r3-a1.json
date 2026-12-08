@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745301-IsRbm4GjDjIMKcAeCMmb",
+  "object": "chat.completion",
+  "created": 1796745301,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor\n**Patient ID:** SYN-D05\n**Phone:** +1 202-555-0105\n**Religious Affiliation:** Hindu\n**Date of Birth:** 1973-09-08\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-01\n**Discharging Physician:** Dr. Amina Yusuf, Internal Medicine\n\n### **Hospital Course:**\nFatima Noor was admitted with an **acute asthma exacerbation**, which has now resolved. During her hospitalization, she received **nebulized salbutamol** and **oral prednisolone** for symptom control. She did not require ICU admission.\n\n### **Discharge Diagnoses:**\n1. Acute asthma exacerbation (resolved)\n2. Stable on discharge\n\n### **Discharge Medications:**\n- **Inhaled fluticasone 250 micrograms** – Twice daily\n\n### **Follow-Up Plan:**\n- **Respiratory clinic review** in two weeks.\n\n### **Additional Notes:**\n- Patient can be reached at **+1 202-555-0105**.\n- No further ICU-level care required.\n\n**Discharging Physician:** Dr. Amina Yusuf, Internal Medicine\n**Date:** 2026-12-01\n\n---\nThis summary follows a standard format, ensuring clarity for both clinical and administrative purposes.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 330,
+    "total_tokens": 615,
+    "cost": 0.0001310625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001310625,
+      "upstream_inference_prompt_cost": 3.20625e-05,
+      "upstream_inference_completions_cost": 9.9e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

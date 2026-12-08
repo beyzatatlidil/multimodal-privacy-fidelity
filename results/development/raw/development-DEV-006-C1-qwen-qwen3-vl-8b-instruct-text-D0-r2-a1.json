@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746052-vbBn25WJl8iielna02lX",
+  "object": "chat.completion",
+  "created": 1796746052,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**DISCHARGE SUMMARY**\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n**Discharging Physician:** Dr. Sarah Lindqvist, General Surgery  \n\n---\n\n**Clinical Summary:**\n\nMr. George Papadopoulos was admitted for evaluation and management of suspected acute appendicitis. Clinical presentation included right lower quadrant abdominal pain, anorexia, and low-grade fever. Diagnostic imaging confirmed acute appendicitis with no evidence of perforation or abscess. The patient underwent a successful laparoscopic appendectomy under general anesthesia. The procedure was uncomplicated, with no intraoperative complications. Postoperatively, the patient was monitored in the recovery unit and transitioned to the general ward in stable condition. Vital signs remained within normal limits, and pain was well-controlled with oral paracetamol. No signs of infection or intra-abdominal complications were noted. The patient was discharged in good condition with no requirement for antibiotics.\n\n---\n\n**Discharge Medications:**\n\n- Oral paracetamol 500 mg every 6 hours as needed for analgesia.\n\n**Follow-Up Plan:**\n\n- Wound review in 7 days with the surgical clinic.\n- Advise patient to monitor for signs of infection (increased redness, swelling, fever, or purulent discharge) or worsening pain.\n- Encourage gradual return to normal activities; avoid heavy lifting or strenuous activity for 2 weeks.\n- Provide written discharge instructions and contact information for the surgical team.\n\n---\n\n**Patient Education:**\n\n- Emphasize the importance of completing prescribed",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 281,
+    "completion_tokens": 400,
+    "total_tokens": 681,
+    "cost": 0.00035361,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035361,
+      "upstream_inference_prompt_cost": 5.361e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

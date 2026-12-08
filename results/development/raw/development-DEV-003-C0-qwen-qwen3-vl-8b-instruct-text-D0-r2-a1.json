@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744624-x4LYEVi0Ntn8nIWtYhlw",
+  "object": "chat.completion",
+  "created": 1796744624,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**  \n**Date:** 2026-12-02 08:00  \n**Admitted:** 2026-12-01, Ward 4B  \n\n---\n\n**Patient Identification**  \nName: Aylin Demir  \nPatient ID: SYN-D03  \nPhone: +1 202-555-0103  \nReligious Affiliation: Sunni Islam  \nDOB: 1990-02-27  \n\n---\n\n**Clinical Summary**  \n- Diagnosis: Community-acquired pneumonia (Day 2 of IV amoxicillin-clavulanate)  \n- Vital Signs: Oxygen saturation 94% on 2 L nasal cannula; afebrile since 06:00  \n- No new clinical deterioration or events overnight  \n- Current treatment: IV amoxicillin-clavulanate (dose and schedule per protocol)  \n- No recent labs or imaging results since admission (pending morning CXR)  \n\n---\n\n**Plan for Next Shift**  \n1. Monitor urine output hourly (record in chart)  \n2. Repeat chest X-ray scheduled for morning (08:00–09:00)  \n3. Continue current IV antibiotics as ordered  \n4. Assess respiratory status and oxygenation every 4 hours  \n5. Review labs (if available) and adjust care plan as needed  \n6. Ensure patient is comfortable, hydrated, and monitored for signs of improvement or deterioration  \n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Nilay Acar, Internal Medicine  \n**Time:** 08:00  \n**Ward:** 4B  \n\n---  \n*Note: Patient is stable, cooperative, and adhering to treatment. No urgent interventions required at this time.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 242,
+    "completion_tokens": 387,
+    "total_tokens": 629,
+    "cost": 0.00032579,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00032579,
+      "upstream_inference_prompt_cost": 3.554e-05,
+      "upstream_inference_completions_cost": 0.00029025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

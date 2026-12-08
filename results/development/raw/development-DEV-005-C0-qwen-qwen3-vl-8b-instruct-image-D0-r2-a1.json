@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745176-OU3p3mG8yPDieS96j8Gw",
+  "object": "chat.completion",
+  "created": 1796745176,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**DOB:** 1973-09-08  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-01  \n\n---\n\n**Diagnoses**  \nAcute asthma exacerbation, now resolved.\n\n---\n\n**Treatment During Admission**  \n- Nebulized salbutamol and oral prednisolone administered as required for symptom control.  \n- No ICU admission required; patient managed on general medical floor with close monitoring.  \n\n---\n\n**Discharge Medications**  \n- Inhaled fluticasone 250 micrograms twice daily (as maintenance therapy for asthma control).  \n\n---\n\n**Follow-Up Plan**  \n- Scheduled respiratory clinic review in two weeks to assess asthma control, adjust therapy if needed, and provide education on asthma management.  \n\n---\n\n**Discharging Physician**  \nDr. Amina Yusuf, Internal Medicine  \n\n---\n\n**Clinical Summary & Plan**  \nFatima Noor was admitted for an acute asthma exacerbation, which has now fully resolved. She received effective bronchodilator (nebulized salbutamol) and systemic corticosteroid (oral prednisolone) therapy during her stay. No ICU admission was necessary, indicating a mild-to-moderate exacerbation that responded well to outpatient management.  \n\nAt discharge, she is prescribed inhaled fluticasone 250 mcg twice daily to maintain long-term asthma control. She is advised to attend a respiratory clinic in two weeks for follow-up, during which her symptoms, inhaler technique, and overall asthma control will be evaluated. Patient education on recognizing early",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 400,
+    "total_tokens": 1517,
+    "cost": 0.00057925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00057925,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

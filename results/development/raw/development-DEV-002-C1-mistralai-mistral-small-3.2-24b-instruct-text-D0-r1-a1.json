@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744379-3UgKWYgzk9vd7oZmkKzV",
+  "object": "chat.completion",
+  "created": 1796744379,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** James Whitfield\n**Patient ID:** SYN-D02\n**Phone:** +1 202-555-0102\n**Religious Affiliation:** Atheist\n**DOB:** 1965-11-03\n\n**Date:** 2026-12-03\n**To:** Department of Orthopedics, Northgate Regional Hospital\n\n**Dear Dr. Rossi,**\n\nI am referring Mr. James Whitfield for assessment regarding his worsening right knee pain, which has progressively deteriorated over the past six months. He previously underwent arthroscopy of the right knee in 2019, with no reported recent trauma.\n\n**Current Medications:**\n- Paracetamol 500 mg as needed\n\n**Allergies:**\n- Penicillin\n\nGiven the chronic nature of his symptoms and prior surgical intervention, I would appreciate your evaluation for potential total knee arthroplasty.\n\nPlease contact me if further information is required.\n\n**Yours sincerely,**\nDr. Marcus Cole\nGeneral Practitioner\n\n**Additional Note:** The patient can be reached at +1 202-555-0102.\n\n---\nThis letter follows a standard clinical referral format, including the administrative header, concise clinical summary, and clear referral request.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 281,
+    "total_tokens": 577,
+    "cost": 0.0001176,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001176,
+      "upstream_inference_prompt_cost": 3.33e-05,
+      "upstream_inference_completions_cost": 8.43e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

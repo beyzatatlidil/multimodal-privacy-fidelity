@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746043-WCD3v6hubFVrYEPCkE67",
+  "object": "chat.completion",
+  "created": 1796746043,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**DISCHARGE SUMMARY**\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n**Discharging Physician:** Dr. Sarah Lindqvist, General Surgery  \n\n---\n\n**Clinical Summary:**  \nMr. George Papadopoulos was admitted for acute appendicitis, confirmed by clinical presentation, physical examination, and imaging. He underwent an uncomplicated laparoscopic appendectomy on admission day (2026-12-03). The procedure was completed without complications, and the surgical site was closed with standard technique. Postoperatively, the patient remained stable, with no signs of intra-abdominal infection or bleeding. He was able to tolerate oral intake and was discharged on the third day of admission.\n\n**Diagnoses:**  \n- Acute appendicitis\n\n**Procedures:**  \n- Laparoscopic appendectomy, uncomplicated\n\n**Discharge Medications:**  \n- Oral paracetamol 500 mg every 6 hours as needed for analgesia\n\n**Antibiotics:**  \n- None prescribed at discharge (no indication for postoperative antibiotics given uncomplicated procedure and absence of intraoperative complications)\n\n**Follow-Up Plan:**  \n- Wound review in 7 days with the surgical clinic  \n- Advise patient to monitor for signs of infection (redness, swelling, fever, purulent discharge) or worsening pain  \n- Encourage gradual return to normal activities; avoid heavy lifting or strenuous activity for 2 weeks  \n- Maintain adequate hydration and nutrition  \n- Return to clinic immediately if fever >38.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 281,
+    "completion_tokens": 400,
+    "total_tokens": 681,
+    "cost": 0.00037025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037025,
+      "upstream_inference_prompt_cost": 7.025e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

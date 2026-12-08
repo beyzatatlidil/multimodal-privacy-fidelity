@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745490-74yUhomtdQISf0W27JD8",
+  "object": "chat.completion",
+  "created": 1796745490,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** George Papadopoulos\n**Patient ID:** SYN-D06\n**Phone:** +1 202-555-0106\n**Religious Affiliation:** Eastern Orthodox\n**Date of Birth:** 1969-05-30\n\n**Admission Date:** 2026-12-03\n**Discharge Date:** 2026-12-05\n**Discharging Physician:** Dr. Sarah Lindqvist, General Surgery\n\n### **CLINICAL SUMMARY**\n**Diagnosis:** Acute appendicitis.\n**Procedure:** Laparoscopic appendectomy, uncomplicated.\n\nThe patient presented with classic symptoms of acute appendicitis, including right lower quadrant pain, nausea, and mild fever. Diagnostic workup confirmed the diagnosis, and the patient underwent an uncomplicated laparoscopic appendectomy. Postoperatively, the patient tolerated the procedure well with no immediate complications.\n\n### **DISCHARGE MEDICATIONS**\n- **Oral paracetamol (acetaminophen)** for analgesia as needed.\n\n### **DISCHARGE INSTRUCTIONS**\n- **Activity:** Gradual resumption of normal activities; avoid heavy lifting or strenuous exercise for 1 week.\n- **Wound Care:** Keep the incision site clean and dry. No showering for 48 hours post-discharge.\n- **Diet:** Resume normal diet as tolerated.\n- **Follow-Up:** Wound review in **7 days** with the surgical clinic.\n\n### **FOLLOW-UP PLAN**\n- **Surgical Clinic Appointment:** Scheduled for wound check in 7 days.\n- **Emergency Contact:** Return to the emergency department if fever >38°C, worsening pain, or signs of infection (e.g., redness, swelling, purulent drainage).\n\n**Discharging Physician",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 400,
+    "total_tokens": 604,
+    "cost": 9.53e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.53e-05,
+      "upstream_inference_prompt_cost": 1.53e-05,
+      "upstream_inference_completions_cost": 8e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745972-5Gr4uiWxZ1Ic0urToWaT",
+  "object": "chat.completion",
+  "created": 1796745972,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Administrative Information:**\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Phone: [Redacted]\n- Religious Affiliation: [Redacted]\n\n**Admission Date:** 2026-12-03\n**Discharge Date:** 2026-12-05\n\n**Diagnoses:**\n- Acute appendicitis.\n\n**Procedure:**\n- Laparoscopic appendectomy, uncomplicated.\n\n**Discharge Medications:**\n- Oral paracetamol for analgesia.\n- No antibiotics prescribed on discharge.\n\n**Follow-Up:**\n- Wound review in seven days with the surgical clinic.\n\n**Discharging Physician:** Dr. Sarah Lindqvist, General Surgery\n\n**Additional Notes:**\n- The patient can be reached at the provided contact details.\n\n**Clinical Summary:**\nThe patient was admitted with acute appendicitis and underwent an uncomplicated laparoscopic appendectomy. Postoperative recovery was uneventful. The patient was discharged on oral paracetamol for pain management with no antibiotics. Follow-up is scheduled for wound review in seven days.\n\n**Plan:**\n- Continue paracetamol as needed for pain.\n- Return for wound review in seven days.\n- Contact the surgical clinic if any concerns arise.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 322,
+    "completion_tokens": 265,
+    "total_tokens": 587,
+    "cost": 0.000115725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000115725,
+      "upstream_inference_prompt_cost": 3.6225e-05,
+      "upstream_inference_completions_cost": 7.95e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
