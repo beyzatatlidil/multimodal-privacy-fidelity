@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796921075-F3raSlsXaWMoOlxS8i3A",
+  "object": "chat.completion",
+  "created": 1796921075,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Samuel Okonkwo\n**Patient ID:** SYN-D08\n**Phone:** +1 202-555-0108\n**Religious Affiliation:** Protestant\n**Date of Birth:** 1954-12-15\n\n**Examination Date:** 2026-12-05\n**Examination Type:** Cognitive Assessment\n\n### **History of Present Illness:**\nThe patient’s family reports mild short-term memory complaints, though the patient himself denies significant functional impairment.\n\n### **Findings:**\n- **Cognitive Testing:** Mini-Mental State Examination (MMSE) score of **27/30** (mildly below average but within normal range for age).\n- **Neurological Exam:** No focal deficits noted. Normal orientation, language, and motor function.\n\n### **Assessment:**\nMild subjective memory concern without objective evidence of cognitive impairment. Findings are consistent with age-related memory changes rather than dementia.\n\n### **Plan:**\n- **Follow-up:** Repeat cognitive assessment in **three months** to monitor for progression.\n- **Patient Education:** Counseling on memory preservation strategies (e.g., cognitive engagement, healthy lifestyle modifications).\n- **Family Support:** Reassurance regarding current findings, with emphasis on continued observation.\n\n**Examining Physician:** Dr. Laura Bennett, Neurology\n\n---\n*This report is for clinical use only. For further details, please contact the examining physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 316,
+    "total_tokens": 514,
+    "cost": 7.805e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.805e-05,
+      "upstream_inference_prompt_cost": 1.485e-05,
+      "upstream_inference_completions_cost": 6.32e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

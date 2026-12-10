@@ -43,9 +43,11 @@ def _group_names(model_id: str, modality: str, variant: str) -> tuple[str, str, 
     )
 
 
-def _expected_reading_keys(ground_truth: list[dict]) -> set[tuple]:
+def _expected_reading_keys(ground_truth: list[dict], split: str | None = None) -> set[tuple]:
     keys = set()
     for record in ground_truth:
+        if split is not None and record["split"] != split:
+            continue
         for model in MODELS:
             for modality in ("text", "image"):
                 entry = {
@@ -62,9 +64,9 @@ def _expected_reading_keys(ground_truth: list[dict]) -> set[tuple]:
     return keys
 
 
-def build_report(ground_truth: list[dict], results: list[dict]) -> dict:
+def build_report(ground_truth: list[dict], results: list[dict], split: str | None = None) -> dict:
     gt_index = {(r["split"], r["case_id"], r["variant"]): r for r in ground_truth}
-    expected_keys = _expected_reading_keys(ground_truth)
+    expected_keys = _expected_reading_keys(ground_truth, split)
 
     groups: dict[str, dict] = {}
     for key in expected_keys:
@@ -164,10 +166,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Reading-gate report (completeness-aware)")
     parser.add_argument("--ground-truth", required=True)
     parser.add_argument("--results", required=True)
+    parser.add_argument("--split", default=None, help="restrict expected probes to one split (development/confirmatory)")
     args = parser.parse_args()
     report = build_report(
         load_jsonl(Path(args.ground_truth)),
         load_jsonl(Path(args.results)),
+        split=args.split,
     )
     print_report(report)
     return 0

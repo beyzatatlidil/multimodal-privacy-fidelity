@@ -72,3 +72,15 @@ supersede truncated ones automatically).
 4. Judge model + measured judge cost → N=20 vs N=40 decision.
 5. Clinical review of the 8 cases (forms + consistency audit ready).
 6. B integration test on these results; then freeze protocol before confirmatory.
+
+## Provider incident 2026-12-10 (update)
+
+Re-collection of the 25 truncated keys at the 800 cap (with provider pins
+active) hit a provider-specific rate limit: **Parasail (M1's only provider)
+returned HTTP 429 on ~all requests across three attempts** (198/201 failed
+attempts), while DeepInfra (M2) worked normally — mistral's 3 truncated keys
+were fully recovered. 22 keys remain (all qwen/Parasail); their original
+truncated records remain valid development data and B's attempt selection
+documents them as `truncated_output`. Action: stop re-running the same day;
+check OpenRouter Activity/key limits, optionally top up, and retry the redo
+tomorrow — the 22 keys are not blocking confirmatory.
