@@ -54,7 +54,7 @@ MODELS = [
 ]
 
 MAX_ATTEMPTS = 3  # 1 initial + 2 transient retries
-BACKOFF_SECONDS = [2, 5]
+BACKOFF_SECONDS = [5, 15]  # generous: pinned providers have no fallback
 
 # Robustness block (V2 §8.7): fixed stratified subset of eight confirmatory
 # cases (two per type), C1 only, degraded image vs the already-collected clean
@@ -248,6 +248,16 @@ def _append_ledger(ledger_path: Path, entry: dict) -> None:
         fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
 
+def _log_error_attempt(ledger_path: Path, run_id: str, attempt: int, category: str, message: str) -> None:
+    """Diagnostics: every failed attempt is visible in the budget ledger."""
+    _append_ledger(
+        ledger_path,
+        {"timestamp_utc": utc_now(), "event": "error_attempt", "run_id": run_id,
+         "attempt": attempt, "error_category": category, "message": message,
+         "cost_usd": None},
+    )
+
+
 def utc_now() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
@@ -351,16 +361,19 @@ def run_key(
             )
         except AuthError as exc:
             error_category = "auth"
+            _log_error_attempt(ledger_path, run_id, attempt, error_category, str(exc))
             record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
             return "auth_error"
         except TransientError as exc:
             error_category = "transient"
+            _log_error_attempt(ledger_path, run_id, attempt, error_category, str(exc))
             record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
             continue
         except TransportError as exc:
             error_category = "transport"
+            _log_error_attempt(ledger_path, run_id, attempt, error_category, str(exc))
             record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
             return "transport_error"
