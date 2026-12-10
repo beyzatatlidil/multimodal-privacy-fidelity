@@ -56,6 +56,16 @@ MODELS = [
 MAX_ATTEMPTS = 3  # 1 initial + 2 transient retries
 BACKOFF_SECONDS = [2, 5]
 
+# Robustness block (V2 §8.7): fixed stratified subset of eight confirmatory
+# cases (two per type), C1 only, degraded image vs the already-collected clean
+# image. Reference: first two cases of each confirmatory type.
+ROBUSTNESS_SUBSET_CASES = [
+    "CON-001", "CON-002",  # referral
+    "CON-011", "CON-012",  # handover
+    "CON-021", "CON-022",  # discharge summary
+    "CON-031", "CON-032",  # clinical examination report
+]
+
 # Rough per-call input-token estimates for the pre-call budget guard (pilot
 # figures; refined by actual usage in the ledger).
 _EST_INPUT_TOKENS = {"text": 320, "image": 850}
@@ -457,6 +467,71 @@ def _read_ledger(ledger_path: Path) -> list[dict]:
     ]
 
 
+def build_robustness_manifest(records: list[dict], models: list[dict], reps: int = 3) -> list[dict]:
+    """Degraded-image block: 8 cases (C1) x models x {D0, D1} x K + READING.
+
+    Generates the deterministic degraded assets (dataset/degrade.py) and points
+    each entry at them; image_quality = "degraded" flows through logical keys
+    and result records, keeping clean/degraded contrasts separate.
+    """
+    from dataset.degrade import degrade_image
+
+    subset = [
+        record
+        for record in records
+        if record["case_id"] in ROBUSTNESS_SUBSET_CASES and record["variant"] == "C1"
+    ]
+    manifest: list[dict] = []
+    for record in subset:
+        clean_path = ROOT / record["image_path"]
+        degraded_rel = (
+            f"dataset/documents/degraded/{record['case_id']}_{record['variant']}_degraded.png"
+        )
+        degraded_path = ROOT / degraded_rel
+        degraded_sha = degrade_image(clean_path, degraded_path)
+        for model in models:
+            for condition in ("D0", "D1"):
+                for repetition in range(1, reps + 1):
+                    manifest.append(
+                        {
+                            "split": record["split"],
+                            "case_id": record["case_id"],
+                            "variant": record["variant"],
+                            "document_type": record["document_type"],
+                            "model_id": model["model_id"],
+                            "provider_pin": model["provider_pin"],
+                            "modality": "image",
+                            "image_quality": "degraded",
+                            "condition": condition,
+                            "repetition": repetition,
+                            "source_sha256": record["source_sha256"],
+                            "image_sha256": degraded_sha,
+                            "text_path": record["text_path"],
+                            "image_path": degraded_rel,
+                        }
+                    )
+            manifest.append(
+                {
+                    "split": record["split"],
+                    "case_id": record["case_id"],
+                    "variant": record["variant"],
+                    "document_type": record["document_type"],
+                    "model_id": model["model_id"],
+                    "provider_pin": model["provider_pin"],
+                    "modality": "image",
+                    "image_quality": "degraded",
+                    "condition": "READING",
+                    "repetition": 1,
+                    "source_sha256": record["source_sha256"],
+                    "image_sha256": degraded_sha,
+                    "text_path": record["text_path"],
+                    "image_path": degraded_rel,
+                }
+            )
+    manifest.sort(key=lambda k: (k["case_id"], k["model_id"], k["condition"], k["repetition"]))
+    return manifest
+
+
 def select_smoke(manifest: list[dict]) -> list[dict]:
     """Small pre-run subset: first READING + first D0(r1) per (model, modality)."""
     reading: dict = {}
@@ -484,6 +559,7 @@ def run_manifest(
     delay: float = 0.0,
     redo_truncated: bool = False,
     allow_confirmatory: bool = False,
+    robustness: bool = False,
 ) -> dict:
     records = load_ground_truth(ground_truth_path)
     # Split isolation (B audit item 4): a confirmatory command must never pick
@@ -497,7 +573,10 @@ def run_manifest(
             "confirmatory collection requires --allow-confirmatory (freeze protocol: "
             "N, prompts, models, scoring and analysis must be frozen first)"
         )
-    manifest = build_manifest(records, MODELS)
+    if robustness:
+        manifest = build_robustness_manifest(records, MODELS)
+    else:
+        manifest = build_manifest(records, MODELS)
     if smoke:
         manifest = select_smoke(manifest)
     if limit is not None:
@@ -538,6 +617,7 @@ def main() -> int:
     parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests (rate-limit safety)")
     parser.add_argument("--redo-truncated", action="store_true", help="re-collect keys whose best attempt is truncated (e.g. after raising token caps)")
     parser.add_argument("--allow-confirmatory", action="store_true", help="required to run split=confirmatory (freeze protocol)")
+    parser.add_argument("--robustness", action="store_true", help="run the degraded-image robustness block (8 confirmatory C1 cases, image only)")
     parser.add_argument("--cap", type=float, default=DEFAULT_CAP_USD)
     args = parser.parse_args()
 
@@ -554,6 +634,7 @@ def main() -> int:
         delay=args.delay,
         redo_truncated=args.redo_truncated,
         allow_confirmatory=args.allow_confirmatory,
+        robustness=args.robustness,
     )
     print(json.dumps(summary, indent=2))
     return 0
