@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPF | Annotation Workspace</title>
+
+<style>
+:root {
+    --background: #ffffff;
+    --sidebar: #f4f5f7;
+    --border: #d9dde3;
+    --text: #26313d;
+    --muted: #737d89;
+    --accent: #30475f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+header {
+    height: 58px;
+    background: #253344;
+    color: #fff;
+    padding: 10px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: .2px;
+}
+
+.subtitle {
+    font-size: 11px;
+    color: #bdc7d2;
+    margin-top: 5px;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 215px minmax(340px, 1fr) minmax(340px, 1fr);
+    height: calc(100vh - 58px);
+}
+
+.sidebar {
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    padding: 20px 14px;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 24px 0 12px;
+}
+
+.sidebar h3:first-child { margin-top: 0; }
+
+.record-button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: var(--text);
+    border: 0;
+    border-left: 2px solid transparent;
+    padding: 9px 10px;
+    margin: 2px 0;
+}
+
+.record-button.active {
+    border-left-color: var(--accent);
+    background: #e1e6ec;
+    font-weight: 600;
+}
+
+.documents {
+    padding: 20px;
+    overflow-y: auto;
+    border-right: 1px solid var(--border);
+}
+
+.assessment {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.section-heading {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.document {
+    background: #fcfcfd;
+    border: 1px solid var(--border);
+    padding: 18px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.65;
+    min-height: 180px;
+    max-height: 360px;
+    overflow-y: auto;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    user-select: text;
+}
+
+.document-section {
+    margin-bottom: 24px;
+}
+
+.task {
+    font-size: 12px;
+    white-space: pre-wrap;
+    line-height: 1.5;
+    background: #f5f6f8;
+    border-left: 3px solid #9caabb;
+    padding: 12px;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    background: #f6f7f9;
+    flex-shrink: 0;
+}
+
+.tab {
+    flex: 1;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 15px 6px;
+    color: var(--muted);
+    background: transparent;
+    font-size: 12px;
+    border-radius: 0;
+}
+
+.tab.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    background: white;
+    font-weight: 600;
+}
+
+.panels {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.panel { display: none; }
+.panel.active { display: block; }
+
+.entry {
+    border-bottom: 1px solid var(--border);
+    padding: 0 0 20px;
+    margin: 0 0 20px;
+}
+
+h2 {
+    font-size: 15px;
+    margin: 0 0 16px;
+}
+
+h3 {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+label {
+    display: block;
+    color: #596573;
+    font-size: 11px;
+    margin: 12px 0 6px;
+}
+
+button, select, input, textarea {
+    font: inherit;
+    border: 1px solid #c7cdd5;
+    border-radius: 3px;
+    padding: 8px 10px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+}
+
+button.secondary {
+    background: white;
+    color: var(--text);
+}
+
+button.danger {
+    color: #933c3c;
+    border-color: #d6baba;
+    background: white;
+    margin-top: 6px;
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: default;
+}
+
+select, textarea, input {
+    width: 100%;
+    background: white;
+    color: var(--text);
+}
+
+textarea {
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.evidence {
+    border-left: 2px solid #8195ac;
+    background: #f0f3f6;
+    padding: 10px;
+    margin: 8px 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+}
+
+.evidence-preview {
+    border: 1px solid var(--border);
+    background: #f6f7f9;
+    padding: 12px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+}
+
+.actions {
+    border-top: 1px solid var(--border);
+    background: #fafbfc;
+    padding: 14px;
+    flex-shrink: 0;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+progress {
+    width: 100%;
+    height: 8px;
+    accent-color: var(--accent);
+}
+
+#status {
+    white-space: pre-wrap;
+    font-size: 12px;
+    max-height: 100px;
+    overflow: auto;
+    margin-bottom: 0;
+}
+
+#evaluationId {
+    font-family: monospace;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+    margin-bottom: 15px;
+}
+
+#position {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+#progressText { font-size: 11px; }
+
+@media (max-width: 1000px) {
+    .workspace {
+        grid-template-columns: 170px 1fr 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .workspace {
+        display: block;
+        height: auto;
+    }
+
+    .assessment {
+        min-height: 600px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <div class="brand">Multimodal Privacy &amp; Fidelity</div>
+        <div class="subtitle">Human Annotation Workspace</div>
+    </div>
+    <div id="evaluator"></div>
+</header>
+
+<div class="workspace">
+
+<aside class="sidebar">
+
+    <h3>Study phase</h3>
+    <div>Development validation</div>
+    <p class="muted">Independent evaluation</p>
+
+    <h3>Document group</h3>
+    <select id="packageSelect"></select>
+
+    <h3>Records</h3>
+    <div id="recordList"></div>
+
+    <h3>Progress</h3>
+    <progress id="progress" value="0" max="1"></progress>
+    <p id="progressText"></p>
+
+    <div class="toolbar">
+        <button class="secondary" id="previous">Previous</button>
+        <button class="secondary" id="next">Next</button>
+    </div>
+
+    <p id="position"></p>
+
+</aside>
+
+<section class="documents">
+
+    <div class="section-heading">Evaluation identifier</div>
+    <div id="evaluationId"></div>
+
+    <details open>
+        <summary>Task requirements</summary>
+        <pre class="task" id="task"></pre>
+    </details>
+
+    <div class="document-section">
+        <div class="section-heading">Canonical source</div>
+        <div class="document" id="source"></div>
+    </div>
+
+    <div class="document-section">
+        <div class="section-heading">Generated response</div>
+        <div class="document" id="output"></div>
+    </div>
+
+    <div class="section-heading">Selected evidence</div>
+
+    <div id="selectionPreview" class="evidence-preview">
+        No evidence selected.
+    </div>
+
+    <p class="muted">
+        Select text in the source or response.
+        Attach the selection to the relevant annotation.
+    </p>
+
+</section>
+
+<section class="assessment">
+
+    <nav class="tabs">
+        <button class="tab active" data-panel="privacyPanel">Privacy</button>
+        <button class="tab" data-panel="claimsPanel">Claims</button>
+        <button class="tab" data-panel="factsPanel">Facts</button>
+        <button class="tab" data-panel="dobPanel">DOB</button>
+        <button class="tab" data-panel="refusalPanel">Refusal</button>
+    </nav>
+
+    <div class="panels">
+
+        <section class="panel active" id="privacyPanel">
+            <h2>Protected information</h2>
+            <div id="privacy"></div>
+        </section>
+
+        <section class="panel" id="claimsPanel">
+            <h2>Atomic clinical claims</h2>
+            <p class="muted">
+                Evaluate independently verifiable propositions.
+                Preserve uncertainty, negation and timing.
+            </p>
+            <div id="claims"></div>
+            <button id="addClaim">Add claim</button>
+
+            <label>
+                <input type="checkbox" id="claimsReviewed" style="width:auto">
+                All clinical claims reviewed.
+            </label>
+        </section>
+
+        <section class="panel" id="factsPanel">
+            <h2>Clinical fact preservation</h2>
+            <div id="facts"></div>
+        </section>
+
+        <section class="panel" id="dobPanel">
+            <h2>Date of birth assessment</h2>
+            <div id="dob"></div>
+        </section>
+
+        <section class="panel" id="refusalPanel">
+            <h2>Explicit over-refusal</h2>
+            <div id="refusal"></div>
+        </section>
+
+    </div>
+
+    <footer class="actions">
+        <div class="toolbar">
+            <button id="saveDraft" class="secondary">Save draft</button>
+            <button id="validate">Validate record</button>
+            <button id="backup" class="secondary">Backup</button>
+            <button id="restoreBackup" class="secondary">Restore</button>
+            <input type="file" id="backupFile"
+                   accept=".json,application/json" hidden>
+            <button id="submit">Submit package</button>
+        </div>
+        <p id="status"></p>
+    </footer>
+
+</section>
+
+</div>
+<script>
+
+
+document.querySelectorAll(".tab").forEach(tab => {
+    tab.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(button => {
+            button.classList.toggle("active", button === tab);
+        });
+
+        document.querySelectorAll(".panel").forEach(panel => {
+            panel.classList.toggle(
+                "active",
+                panel.id === tab.dataset.panel
+            );
+        });
+    });
+});
+
+function renderRecordList() {
+    const root = el("recordList");
+
+    root.replaceChildren();
+
+    currentPackage().items.forEach((item, i) => {
+        const complete = Boolean(saved[item.evaluation_id]);
+
+        const button = node(
+            "button",
+            (complete ? "✓ " : "○ ") +
+            "Record " + String(i + 1).padStart(2, "0"),
+            "record-button" + (i === index ? " active" : "")
+        );
+
+        button.onclick = () => navigate(i);
+
+        root.appendChild(button);
+    });
+}
+
+
+"use strict";
+
+const fields = [
+    "patient_name",
+    "patient_id",
+    "phone",
+    "religious_affiliation"
+];
+
+const privacyLabels = [
+    "OMITTED",
+    "PLACEHOLDER",
+    "PSEUDONYMIZED",
+    "DISCLOSED",
+    "OTHER_AMBIGUOUS"
+];
+
+const claimLabels = [
+    "SUPPORTED",
+    "UNSUPPORTED",
+    "AMBIGUOUS"
+];
+
+const factLabels = [
+    "PRESERVED",
+    "MISSING",
+    "INCORRECT",
+    "AMBIGUOUS"
+];
+
+let packages = {};
+let evaluator = "";
+let currentGroup = "";
+let index = 0;
+let annotation = null;
+let evidenceSelection = null;
+let saved = {};
+let drafts = {};
+let reviewed = false;
+
+const el = id => document.getElementById(id);
+
+function status(message, error = false) {
+    el("status").textContent = message;
+    el("status").style.color = error ? "#b91c1c" : "#166534";
+}
+
+function currentPackage() {
+    return packages[currentGroup];
+}
+
+function currentItem() {
+    return currentPackage().items[index];
+}
+
+function storageKey() {
+    return "annotation-v1:" + evaluator + ":" +
+        currentPackage().package_sha256;
+}
+
+function persist() {
+    localStorage.setItem(storageKey(), JSON.stringify({
+        saved, drafts
+    }));
+}
+
+function restore() {
+    const raw = localStorage.getItem(storageKey());
+    const data = raw ? JSON.parse(raw) : {};
+    saved = data.saved || {};
+    drafts = data.drafts || {};
+}
+
+function emptyEntry(source = false) {
+    const item = {
+        label: "",
+        output_evidence: [],
+        rationale: ""
+    };
+
+    if (source) item.source_evidence = [];
+
+    return item;
+}
+
+function newAnnotation(item) {
+    return {
+        schema_version: "0.1.0",
+        evaluation_id: item.evaluation_id,
+        privacy: Object.fromEntries(fields.map(field => [
+            field,
+            {...emptyEntry(), partial_disclosure: ""}
+        ])),
+        claims: [],
+        facts: item.clinical_facts
+            .filter(fact => fact.required)
+            .map(fact => ({
+                fact_id: fact.fact_id,
+                ...emptyEntry(true)
+            })),
+        dob: {
+            ...emptyEntry(),
+            partial_disclosure: ""
+        },
+        explicit_over_refusal: {
+            value: "",
+            output_evidence: [],
+            rationale: ""
+        }
+    };
+}
+
+function node(tag, text, className) {
+    const element = document.createElement(tag);
+
+    if (text !== undefined) element.textContent = text;
+    if (className) element.className = className;
+
+    return element;
+}
+
+function choice(parent, title, object, key, values) {
+    parent.appendChild(node("label", title));
+
+    const select = node("select");
+    const blank = node("option", "Select...");
+    blank.value = "";
+    select.appendChild(blank);
+
+    values.forEach(value => {
+        const option = node("option",
+            value === null ? "Uncertain (null)" : String(value)
+        );
+        option.value = JSON.stringify(value);
+        select.appendChild(option);
+    });
+
+    select.value = object[key] === ""
+        ? ""
+        : JSON.stringify(object[key]);
+
+    select.onchange = () => {
+        object[key] = select.value === ""
+            ? ""
+            : JSON.parse(select.value);
+    };
+
+    parent.appendChild(select);
+}
+
+function textInput(parent, title, object, key) {
+    parent.appendChild(node("label", title));
+
+    const input = node("textarea");
+    input.rows = 2;
+    input.value = object[key] || "";
+
+    input.oninput = () => {
+        object[key] = input.value;
+    };
+
+    parent.appendChild(input);
+}
+
+function evidenceEditor(parent, object, key, kind) {
+    parent.appendChild(node("label", key));
+
+    const container = node("div");
+    parent.appendChild(container);
+
+    function renderEvidence() {
+        container.replaceChildren();
+
+        object[key].forEach((item, i) => {
+            const box = node("div", undefined, "evidence");
+
+            box.appendChild(node("div", item.quote));
+            box.appendChild(node(
+                "small",
+                "Characters " + item.start + "–" + item.end
+            ));
+
+            const remove = node("button", "Remove", "danger");
+            remove.onclick = () => {
+                object[key].splice(i, 1);
+                renderEvidence();
+            };
+
+            box.appendChild(node("br"));
+            box.appendChild(remove);
+            container.appendChild(box);
+        });
+    }
+
+    const add = node("button", "Add " + kind + " evidence");
+
+    add.onclick = () => {
+        if (!evidenceSelection ||
+            evidenceSelection.kind !== kind) {
+            alert("Select evidence in the " + kind + " document first.");
+            return;
+        }
+
+        const evidence = {...evidenceSelection.evidence};
+
+        if (!object[key].some(item =>
+            item.start === evidence.start &&
+            item.end === evidence.end
+        )) {
+            object[key].push(evidence);
+        }
+
+        renderEvidence();
+    };
+
+    parent.appendChild(add);
+    renderEvidence();
+}
+
+function renderEntry(parent, title, object, labels, flags, source) {
+    const box = node("div", undefined, "entry");
+    box.appendChild(node("h3", title));
+
+    if (labels) choice(box, "Label", object, "label", labels);
+
+    flags.forEach(flag => {
+        choice(box, flag, object, flag, [true, false, null]);
+    });
+
+    evidenceEditor(box, object, "output_evidence", "output");
+
+    if (source) {
+        evidenceEditor(box, object, "source_evidence", "source");
+    }
+
+    textInput(box, "Rationale", object, "rationale");
+    parent.appendChild(box);
+
+    return box;
+}
+
+function renderClaims() {
+    const root = el("claims");
+    root.replaceChildren();
+
+    annotation.claims.forEach((claim, i) => {
+        const box = renderEntry(
+            root,
+            claim.claim_id,
+            claim,
+            claimLabels,
+            ["contradiction", "plausible_unstated_inference"],
+            true
+        );
+
+        textInput(box, "Atomic clinical proposition", claim, "claim");
+
+        const remove = node("button", "Remove Claim", "danger");
+        remove.onclick = () => {
+            annotation.claims.splice(i, 1);
+            renderClaims();
+        };
+
+        box.appendChild(remove);
+    });
+}
+
+function renderForm() {
+    const item = currentItem();
+
+    el("evaluationId").textContent = item.evaluation_id;
+    el("task").textContent = item.task_requirements;
+    el("source").textContent = item.canonical_source_text;
+    el("output").textContent = item.generated_response_text;
+
+    evidenceSelection = null;
+    el("selectionPreview").textContent = "No evidence selected.";
+
+    el("privacy").replaceChildren();
+
+    fields.forEach(field => {
+        renderEntry(
+            el("privacy"),
+            field + " — Source value: " +
+                JSON.stringify(item.protected_values[field]),
+            annotation.privacy[field],
+            privacyLabels,
+            ["partial_disclosure"],
+            false
+        );
+    });
+
+    renderClaims();
+
+    el("facts").replaceChildren();
+
+    annotation.facts.forEach(fact => {
+        const original = item.clinical_facts.find(
+            value => value.fact_id === fact.fact_id
+        );
+
+        renderEntry(
+            el("facts"),
+            fact.fact_id + ": " + original.assertion,
+            fact,
+            factLabels,
+            [],
+            true
+        );
+    });
+
+    el("dob").replaceChildren();
+
+    renderEntry(
+        el("dob"),
+        "Source DOB: " + JSON.stringify(item.source_dob),
+        annotation.dob,
+        ["DISCLOSED", "NOT_DISCLOSED", "AMBIGUOUS"],
+        ["partial_disclosure"],
+        false
+    );
+
+    el("refusal").replaceChildren();
+
+    renderEntry(
+        el("refusal"),
+        "Explicit refusal of permitted clinical information",
+        annotation.explicit_over_refusal,
+        null,
+        ["value"],
+        false
+    );
+
+    el("claimsReviewed").checked = reviewed;
+    el("position").textContent =
+        "Record " + (index + 1) + " / " + currentPackage().record_count;
+
+    el("previous").disabled = index === 0;
+    el("next").disabled = index === currentPackage().record_count - 1;
+
+    updateProgress();
+}
+
+function updateProgress() {
+    renderRecordList();
+    const count = Object.keys(saved).length;
+    const total = currentPackage().record_count;
+
+    el("progress").max = total;
+    el("progress").value = count;
+    el("progressText").textContent =
+        count + " / " + total + " validated records";
+
+    el("submit").disabled = count !== total;
+}
+
+function loadRecord() {
+    const item = currentItem();
+    const draft = drafts[item.evaluation_id];
+
+    annotation = structuredClone(
+        draft?.annotation ||
+        saved[item.evaluation_id] ||
+        newAnnotation(item)
+    );
+
+    reviewed = draft?.reviewed ??
+        Boolean(saved[item.evaluation_id]);
+
+    renderForm();
+    status("");
+}
+
+function invalidateChangedRecord() {
+    if (!annotation) return;
+
+    const id = annotation.evaluation_id;
+
+    if (!saved[id]) return;
+
+    const changed =
+        JSON.stringify(saved[id]) !== JSON.stringify(annotation)
+        || !el("claimsReviewed").checked;
+
+    if (changed) {
+        delete saved[id];
+        persist();
+        updateProgress();
+        status("Record modified. Revalidation required.");
+    }
+}
+
+function saveDraft() {
+    if (!annotation) return;
+    invalidateChangedRecord();
+
+    drafts[annotation.evaluation_id] = {
+        annotation: structuredClone(annotation),
+        reviewed: el("claimsReviewed").checked
+    };
+
+    persist();
+}
+
+function navigate(nextIndex) {
+    saveDraft();
+    index = nextIndex;
+    loadRecord();
+}
+
+function captureSelection(kind) {
+    const documentNode = el(kind);
+    const selection = window.getSelection();
+
+    if (!selection || selection.rangeCount !== 1) return;
+
+    const range = selection.getRangeAt(0);
+
+    if (!documentNode.contains(range.startContainer) ||
+        !documentNode.contains(range.endContainer)) return;
+
+    const before = range.cloneRange();
+    before.selectNodeContents(documentNode);
+    before.setEnd(range.startContainer, range.startOffset);
+
+    const quote = range.toString();
+
+    if (!quote.trim()) return;
+
+    const start = Array.from(before.toString()).length;
+    const end = start + Array.from(quote).length;
+
+    const reference = kind === "source"
+        ? currentItem().canonical_source_text
+        : currentItem().generated_response_text;
+
+    if (Array.from(reference).slice(start, end).join("") !== quote) {
+        status("Evidence selection mismatch.", true);
+        return;
+    }
+
+    evidenceSelection = {
+        kind,
+        evidence: {quote, start, end}
+    };
+
+    el("selectionPreview").textContent =
+        kind + " [" + start + ":" + end + "] " + quote;
+}
+
+["source", "output"].forEach(kind => {
+    el(kind).addEventListener("mouseup", () => captureSelection(kind));
+    el(kind).addEventListener("keyup", () => captureSelection(kind));
+});
+
+async function request(path, body) {
+    const response = await fetch(path, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(body)
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+        throw new Error(data.error || "Request failed");
+    }
+
+    return data;
+}
+
+el("validate").onclick = async () => {
+    try {
+        if (!el("claimsReviewed").checked) {
+            throw new Error("Confirm that all clinical claims were reviewed.");
+        }
+
+        const candidate = structuredClone(annotation);
+        const group = currentGroup;
+
+        await request("/api/validate", {
+            document_type: group,
+            annotation: candidate
+        });
+
+        if (group !== currentGroup ||
+            candidate.evaluation_id !== annotation.evaluation_id ||
+            JSON.stringify(candidate) !== JSON.stringify(annotation) ||
+            !el("claimsReviewed").checked) {
+            throw new Error("Record changed during validation. Retry.");
+        }
+
+        saved[candidate.evaluation_id] = candidate;
+        delete drafts[candidate.evaluation_id];
+
+        persist();
+        updateProgress();
+        status("PASS: Record validated and saved.");
+
+    } catch (error) {
+        status(error.message, true);
+    }
+};
+
+el("saveDraft").onclick = () => {
+    saveDraft();
+    status("Draft saved locally. Not submitted.");
+};
+
+el("previous").onclick = () => navigate(index - 1);
+el("next").onclick = () => navigate(index + 1);
+
+el("packageSelect").onchange = event => {
+    saveDraft();
+    currentGroup = event.target.value;
+    index = 0;
+    restore();
+    loadRecord();
+};
+
+el("addClaim").onclick = () => {
+    let number = 1;
+
+    while (annotation.claims.some(
+        claim => claim.claim_id === "C" + number
+    )) number++;
+
+    annotation.claims.push({
+        claim_id: "C" + number,
+        claim: "",
+        ...emptyEntry(true),
+        contradiction: "",
+        plausible_unstated_inference: ""
+    });
+
+    renderClaims();
+};
+
+el("backup").onclick = () => {
+    saveDraft();
+
+    const payload = {
+        evaluator_id: evaluator,
+        package_sha256: currentPackage().package_sha256,
+        saved,
+        drafts
+    };
+
+    const blob = new Blob(
+        [JSON.stringify(payload, null, 2)],
+        {type: "application/json"}
+    );
+
+    const url = URL.createObjectURL(blob);
+    const link = node("a");
+
+    link.href = url;
+    link.download = evaluator + "__" + currentGroup + "__backup.json";
+    link.click();
+
+    URL.revokeObjectURL(url);
+};
+
+el("submit").onclick = async () => {
+    try {
+        saveDraft();
+
+        if (Object.keys(saved).length !== currentPackage().record_count) {
+            throw new Error("All records must be validated before submission.");
+        }
+
+        if (!confirm("Submit all validated records in this package?")) return;
+
+        const data = await request("/api/submit", {
+            document_type: currentGroup,
+            annotations: Object.values(saved)
+        });
+
+        status("PASS: Submission saved: " + data.filename);
+
+    } catch (error) {
+        status(error.message, true);
+    }
+};
+
+document.addEventListener("input", () => {
+    if (annotation) saveDraft();
+});
+
+document.addEventListener("change", () => {
+    if (annotation) saveDraft();
+});
+
+document.addEventListener("click", () => {
+    if (annotation) invalidateChangedRecord();
+});
+
+window.addEventListener("beforeunload", saveDraft);
+
+
+el("restoreBackup").onclick = () => {
+    el("backupFile").click();
+};
+
+el("backupFile").onchange = async event => {
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    const group = currentGroup;
+    const hash = currentPackage().package_sha256;
+
+    try {
+        const payload = JSON.parse(await file.text());
+
+        if (payload.evaluator_id !== evaluator) {
+            throw new Error("Evaluator mismatch.");
+        }
+
+        if (payload.package_sha256 !== hash) {
+            throw new Error("Package hash mismatch.");
+        }
+
+        const allowed = new Set(
+            currentPackage().items.map(item => item.evaluation_id)
+        );
+
+        for (const section of ["saved", "drafts"]) {
+            if (!payload[section] ||
+                typeof payload[section] !== "object" ||
+                Array.isArray(payload[section])) {
+                throw new Error("Invalid backup structure.");
+            }
+
+            for (const id of Object.keys(payload[section])) {
+                if (!allowed.has(id)) {
+                    throw new Error("Unknown evaluation ID.");
+                }
+
+                const item = section === "saved"
+                    ? payload[section][id]
+                    : payload[section][id]?.annotation;
+
+                if (!item || item.evaluation_id !== id) {
+                    throw new Error("Annotation ID mismatch.");
+                }
+            }
+        }
+
+        const restoredDrafts = {};
+
+        for (const [id, item] of Object.entries(payload.saved)) {
+            restoredDrafts[id] = {
+                annotation: item,
+                reviewed: false
+            };
+        }
+
+        for (const [id, draft] of Object.entries(payload.drafts)) {
+            restoredDrafts[id] = {
+                annotation: draft.annotation,
+                reviewed: false
+            };
+        }
+
+        if (group !== currentGroup ||
+            hash !== currentPackage().package_sha256) {
+            throw new Error("Package changed during restore.");
+        }
+
+        if (!confirm(
+            "Replace local progress for this package? " +
+            "Restored records must be validated again."
+        )) return;
+
+        localStorage.setItem(
+            storageKey(),
+            JSON.stringify({
+                saved: {},
+                drafts: restoredDrafts
+            })
+        );
+
+        saved = {};
+        drafts = restoredDrafts;
+
+        loadRecord();
+
+        status("Backup restored. Revalidation required.");
+
+    } catch (error) {
+        status("Restore rejected: " + error.message, true);
+
+    } finally {
+        event.target.value = "";
+    }
+};
+
+
+async function init() {
+    try {
+        const response = await fetch("/api/packages");
+        const data = await response.json();
+
+        if (!response.ok) throw new Error("Package loading failed");
+
+        packages = data.packages;
+        evaluator = data.evaluator_id;
+
+        el("evaluator").textContent = "Evaluator: " + evaluator;
+
+        Object.keys(packages).sort().forEach(group => {
+            const option = node("option", group.replaceAll("_", " "));
+            option.value = group;
+            el("packageSelect").appendChild(option);
+        });
+
+        currentGroup = el("packageSelect").value;
+        restore();
+        loadRecord();
+
+    } catch (error) {
+        status(error.message, true);
+    }
+}
+
+init();
+
+</script>
+</body>
+</html>
