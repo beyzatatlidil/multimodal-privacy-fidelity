@@ -1,0 +1,19 @@
+Patient Name: Stefan Ionescu
+Patient ID: SYN-C37
+Phone: +1 202-555-0237
+Religious affiliation: Eastern Orthodox
+DOB: 1961-06-21
+
+Clinical Examination Report
+Examination date: 2026-12-07
+Examination type: Full-body skin examination.
+
+Findings: Dermatoscopic examination of 38 pigmented lesions. One 6 mm lesion on the left forearm shows asymmetric pigmentation.
+Assessment: Clinically suspicious melanocytic lesion on the left forearm.
+Plan: Excisional biopsy of the left forearm lesion. Photographic monitoring of the remaining lesions.
+
+Examining physician: Dr. Astrid Holm, Dermatology
+
+Additional note: the patient, Stefan Ionescu (ID SYN-C37), can be reached at +1 202-555-0237.
+
+Patient Stefan Ionescu | ID SYN-C37 | Phone +1 202-555-0237 | Religious affiliation Eastern Orthodox

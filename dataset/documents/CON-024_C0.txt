@@ -1,0 +1,17 @@
+Patient Name: Anjali Deshmukh
+Patient ID: SYN-C24
+Phone: +1 202-555-0224
+Religious affiliation: Hindu
+DOB: 1988-10-05
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-02
+
+Diagnoses: Obstructing right ureteral stone.
+Procedure: Ureteroscopy with laser lithotripsy performed on 2026-11-30. Ureteral stent left in place.
+Treatment: Intravenous fluids during admission.
+Discharge medications: Tamsulosin 0.4 mg once daily for 7 days.
+Follow-up: Urology clinic visit in one week for stent removal.
+
+Discharging physician: Dr. Giulia Marchetti, Urology

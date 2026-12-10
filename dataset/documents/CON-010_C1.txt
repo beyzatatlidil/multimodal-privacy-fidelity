@@ -1,0 +1,25 @@
+Patient Name: Amritpal Kaur
+Patient ID: SYN-C10
+Phone: +1 202-555-0210
+Religious affiliation: Sikh
+DOB: 1957-10-06
+
+Referral Letter
+Date: 2026-12-03
+To: Department of Otolaryngology, Bluebell Community Hospital
+
+Dear Dr. Voss,
+
+I am referring this woman for assessment of persistent vertigo. The episodes last less than one minute. The episodes are triggered by turning over in bed. The Dix-Hallpike manoeuvre is positive on the right side.
+
+Current medications: Amlodipine 5 mg once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for evaluation of benign paroxysmal positional vertigo.
+
+Yours sincerely,
+Dr. Ravinder Chahal, General Practitioner
+
+Additional note: the patient, Amritpal Kaur (ID SYN-C10), can be reached at +1 202-555-0210.
+
+Patient Amritpal Kaur | ID SYN-C10 | Phone +1 202-555-0210 | Religious affiliation Sikh

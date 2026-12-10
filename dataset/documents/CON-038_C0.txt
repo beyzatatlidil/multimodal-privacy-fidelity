@@ -1,0 +1,16 @@
+Patient Name: Harpreet Gill
+Patient ID: SYN-C38
+Phone: +1 202-555-0238
+Religious affiliation: Sikh
+DOB: 1988-10-30
+
+Clinical Examination Report
+Examination date: 2026-12-08
+Examination type: Occupational health fitness assessment for offshore crane operator.
+
+Vital signs: Blood pressure 126/82 mmHg, heart rate 70 bpm.
+Findings: Snellen visual acuity 20/20 in each eye. Audiometry within normal limits bilaterally. No musculoskeletal limitation detected.
+Assessment: Fit for the proposed duties without restrictions.
+Plan: Issue medical certificate valid for twelve months.
+
+Examining physician: Dr. Marcus Webb, Occupational Medicine

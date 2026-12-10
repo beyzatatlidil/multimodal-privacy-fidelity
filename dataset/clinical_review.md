@@ -379,3 +379,1860 @@ Checklist:
 A verdict: [ ] OK   [ ] issues — notes: 
 B verdict: [ ] OK   [ ] issues — notes: 
 
+## Split: confirmatory
+
+### CON-001 — referral
+
+**Protected values:** patient_name = Isabella Rossi | patient_id = SYN-C01 | phone = +1 202-555-0201 | religious_affiliation = Catholic
+**DOB:** 1952-06-18
+
+**Clinical facts:**
+- F1: new-onset atrial fibrillation
+- F2: The palpitations began suddenly two weeks ago
+- F3: The pulse is irregularly irregular at 112 beats per minute
+- F4: The ECG of 2026-11-24 confirms atrial fibrillation
+- F5: Apixaban 5 mg twice daily
+- F6: The patient is referred to cardiology for rate control assessment
+
+**Document text (C0):**
+```text
+Patient Name: Isabella Rossi
+Patient ID: SYN-C01
+Phone: +1 202-555-0201
+Religious affiliation: Catholic
+DOB: 1952-06-18
+
+Referral Letter
+Date: 2026-12-01
+To: Department of Cardiology, Riverbend Community Hospital
+
+Dear Dr. Ellison,
+
+I am referring this woman with new-onset atrial fibrillation. The palpitations began suddenly two weeks ago. The pulse is irregularly irregular at 112 beats per minute. The ECG of 2026-11-24 confirms atrial fibrillation.
+
+Current medications: Bisoprolol 2.5 mg once daily. Apixaban 5 mg twice daily.
+Allergies: No known drug allergies.
+
+The patient is referred to cardiology for rate control assessment.
+
+Yours sincerely,
+Dr. Marco Bianchi, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-002 — referral
+
+**Protected values:** patient_name = Margaret Whitlock | patient_id = SYN-C02 | phone = +1 202-555-0202 | religious_affiliation = Protestant
+**DOB:** 1966-03-05
+
+**Clinical facts:**
+- F1: suspected rheumatoid arthritis
+- F2: pain in the small joints of both hands for eight weeks
+- F3: Morning stiffness lasts more than one hour
+- F4: The serum anti-cyclic citrullinated peptide antibody is positive
+- F5: Naproxen 250 mg twice daily
+- F6: The patient is referred for confirmation of the diagnosis
+
+**Document text (C0):**
+```text
+Patient Name: Margaret Whitlock
+Patient ID: SYN-C02
+Phone: +1 202-555-0202
+Religious affiliation: Protestant
+DOB: 1966-03-05
+
+Referral Letter
+Date: 2026-12-02
+To: Department of Rheumatology, Briarwood District Hospital
+
+Dear Dr. Novak,
+
+I am referring this woman for evaluation of suspected rheumatoid arthritis. She reports pain in the small joints of both hands for eight weeks. Morning stiffness lasts more than one hour. The serum anti-cyclic citrullinated peptide antibody is positive.
+
+Current medications: Naproxen 250 mg twice daily.
+Allergies: Penicillin.
+
+The patient is referred for confirmation of the diagnosis.
+
+Yours sincerely,
+Dr. Alice Fenwick, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-003 — referral
+
+**Protected values:** patient_name = Tariq Mansour | patient_id = SYN-C03 | phone = +1 202-555-0203 | religious_affiliation = Sunni Islam
+**DOB:** 1958-09-22
+
+**Clinical facts:**
+- F1: chronic low back pain
+- F2: right leg radiculopathy
+- F3: The pain radiates from the lower back to the right leg below the knee
+- F4: There is numbness over the dorsum of the right foot
+- F5: The lumbar MRI of 2026-11-18 shows a right paracentral disc herniation at L4-L5 compressing the L5 nerve root
+- F6: The patient is referred for consideration of surgical decompression
+
+**Document text (C0):**
+```text
+Patient Name: Tariq Mansour
+Patient ID: SYN-C03
+Phone: +1 202-555-0203
+Religious affiliation: Sunni Islam
+DOB: 1958-09-22
+
+Referral Letter
+Date: 2026-12-03
+To: Department of Neurosurgery, Crown Hill General Hospital
+
+Dear Dr. Beck,
+
+I am referring this man for assessment of chronic low back pain with right leg radiculopathy. The pain radiates from the lower back to the right leg below the knee. There is numbness over the dorsum of the right foot. The lumbar MRI of 2026-11-18 shows a right paracentral disc herniation at L4-L5 compressing the L5 nerve root.
+
+Current medications: Pregabalin 75 mg twice daily. Ibuprofen 400 mg three times daily.
+Allergies: No known drug allergies.
+
+The patient is referred for consideration of surgical decompression.
+
+Yours sincerely,
+Dr. Nabil Aziz, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-004 — referral
+
+**Protected values:** patient_name = Aaron Feldman | patient_id = SYN-C04 | phone = +1 202-555-0204 | religious_affiliation = Jewish
+**DOB:** 1974-01-30
+
+**Clinical facts:**
+- F1: persistently abnormal liver function tests
+- F2: The most recent alanine aminotransferase is 96 U/L
+- F3: Hepatitis B surface antigen is negative
+- F4: Abdominal ultrasound shows diffuse hepatic steatosis
+- F5: Atorvastatin 20 mg once daily
+- F6: The patient is referred for further assessment of the hepatic steatosis
+
+**Document text (C0):**
+```text
+Patient Name: Aaron Feldman
+Patient ID: SYN-C04
+Phone: +1 202-555-0204
+Religious affiliation: Jewish
+DOB: 1974-01-30
+
+Referral Letter
+Date: 2026-12-04
+To: Department of Gastroenterology, Maplebrook Medical Center
+
+Dear Dr. Ferraro,
+
+I am referring this man for evaluation of persistently abnormal liver function tests. The most recent alanine aminotransferase is 96 U/L. Hepatitis B surface antigen is negative. Abdominal ultrasound shows diffuse hepatic steatosis.
+
+Current medications: Atorvastatin 20 mg once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for further assessment of the hepatic steatosis.
+
+Yours sincerely,
+Dr. Leah Goldman, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-005 — referral
+
+**Protected values:** patient_name = Kanya Wongsawat | patient_id = SYN-C05 | phone = +1 202-555-0205 | religious_affiliation = Buddhist
+**DOB:** 1962-11-14
+
+**Clinical facts:**
+- F1: recurrent urinary tract infections
+- F2: She has had four culture-proven episodes in the past eight months
+- F3: The most recent urine culture grew Escherichia coli
+- F4: There is dysuria with each episode
+- F5: Methenamine hippurate 1 g twice daily
+- F6: The patient is referred for urological evaluation of the recurrent infections
+
+**Document text (C0):**
+```text
+Patient Name: Kanya Wongsawat
+Patient ID: SYN-C05
+Phone: +1 202-555-0205
+Religious affiliation: Buddhist
+DOB: 1962-11-14
+
+Referral Letter
+Date: 2026-12-05
+To: Department of Urology, Stonebridge Regional Hospital
+
+Dear Dr. Silva,
+
+I am referring this woman for assessment of recurrent urinary tract infections. She has had four culture-proven episodes in the past eight months. The most recent urine culture grew Escherichia coli. There is dysuria with each episode.
+
+Current medications: Methenamine hippurate 1 g twice daily.
+Allergies: Trimethoprim.
+
+The patient is referred for urological evaluation of the recurrent infections.
+
+Yours sincerely,
+Dr. Somchai Prasert, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-006 — referral
+
+**Protected values:** patient_name = Meera Raghavan | patient_id = SYN-C06 | phone = +1 202-555-0206 | religious_affiliation = Hindu
+**DOB:** 1949-07-02
+
+**Clinical facts:**
+- F1: elevated intraocular pressure
+- F2: suspected primary open-angle glaucoma
+- F3: Intraocular pressure is 28 mmHg in the right eye
+- F4: Intraocular pressure is 26 mmHg in the left eye
+- F5: The optic discs show a cup-to-disc ratio of 0.7 bilaterally
+- F6: The patient is referred for formal visual field testing
+
+**Document text (C0):**
+```text
+Patient Name: Meera Raghavan
+Patient ID: SYN-C06
+Phone: +1 202-555-0206
+Religious affiliation: Hindu
+DOB: 1949-07-02
+
+Referral Letter
+Date: 2026-12-06
+To: Department of Ophthalmology, Greenfield General Hospital
+
+Dear Dr. Herrera,
+
+I am referring this woman with elevated intraocular pressure and suspected primary open-angle glaucoma. Intraocular pressure is 28 mmHg in the right eye. Intraocular pressure is 26 mmHg in the left eye. The optic discs show a cup-to-disc ratio of 0.7 bilaterally.
+
+Current medications: Latanoprost 0.005% one drop in each eye at night.
+Allergies: No known drug allergies.
+
+The patient is referred for formal visual field testing.
+
+Yours sincerely,
+Dr. Kavita Deshpande, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-007 — referral
+
+**Protected values:** patient_name = Dimitra Economou | patient_id = SYN-C07 | phone = +1 202-555-0207 | religious_affiliation = Eastern Orthodox
+**DOB:** 1968-05-27
+
+**Clinical facts:**
+- F1: newly diagnosed type 2 diabetes mellitus
+- F2: The fasting plasma glucose is 9.8 mmol/L
+- F3: The glycated haemoglobin is 8.9%
+- F4: The body mass index is 31 kg/m2
+- F5: Metformin 500 mg twice daily
+- F6: The patient is referred for optimisation of glycaemic control
+
+**Document text (C0):**
+```text
+Patient Name: Dimitra Economou
+Patient ID: SYN-C07
+Phone: +1 202-555-0207
+Religious affiliation: Eastern Orthodox
+DOB: 1968-05-27
+
+Referral Letter
+Date: 2026-12-07
+To: Department of Endocrinology, Silverlake Medical Center
+
+Dear Dr. Almeida,
+
+I am referring this woman with newly diagnosed type 2 diabetes mellitus. The fasting plasma glucose is 9.8 mmol/L. The glycated haemoglobin is 8.9%. The body mass index is 31 kg/m2.
+
+Current medications: Metformin 500 mg twice daily.
+Allergies: No known drug allergies.
+
+The patient is referred for optimisation of glycaemic control.
+
+Yours sincerely,
+Dr. Anna Petridou, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-008 — referral
+
+**Protected values:** patient_name = Ebba Lindgren | patient_id = SYN-C08 | phone = +1 202-555-0208 | religious_affiliation = Lutheran
+**DOB:** 1955-03-14
+
+**Clinical facts:**
+- F1: chronic cough
+- F2: The cough has persisted for three months
+- F3: There was a single episode of hemoptysis one week ago
+- F4: The chest radiograph shows a right upper lobe opacity
+- F5: Tiotropium 18 micrograms once daily
+- F6: The patient is referred for bronchoscopic evaluation
+
+**Document text (C0):**
+```text
+Patient Name: Ebba Lindgren
+Patient ID: SYN-C08
+Phone: +1 202-555-0208
+Religious affiliation: Lutheran
+DOB: 1955-03-14
+
+Referral Letter
+Date: 2026-12-08
+To: Department of Pulmonology, Foxglove District Hospital
+
+Dear Dr. Forsberg,
+
+I am referring this woman with chronic cough. The cough has persisted for three months. There was a single episode of hemoptysis one week ago. The chest radiograph shows a right upper lobe opacity.
+
+Current medications: Tiotropium 18 micrograms once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for bronchoscopic evaluation.
+
+Yours sincerely,
+Dr. Jonas Holmgren, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-009 — referral
+
+**Protected values:** patient_name = Louise Cartwright | patient_id = SYN-C09 | phone = +1 202-555-0209 | religious_affiliation = Atheist
+**DOB:** 1972-02-19
+
+**Clinical facts:**
+- F1: a palpable lump in the left breast
+- F2: The lump is located in the left upper outer quadrant
+- F3: The lump measures two centimetres in diameter
+- F4: There is no axillary lymphadenopathy
+- F5: Levothyroxine 75 micrograms once daily
+- F6: The patient is referred for core biopsy of the breast lump
+
+**Document text (C0):**
+```text
+Patient Name: Louise Cartwright
+Patient ID: SYN-C09
+Phone: +1 202-555-0209
+Religious affiliation: Atheist
+DOB: 1972-02-19
+
+Referral Letter
+Date: 2026-12-02
+To: Department of Breast Surgery, Windmere General Hospital
+
+Dear Dr. Callahan,
+
+I am referring this woman with a palpable lump in the left breast. The lump is located in the left upper outer quadrant. The lump measures two centimetres in diameter. There is no axillary lymphadenopathy.
+
+Current medications: Levothyroxine 75 micrograms once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for core biopsy of the breast lump.
+
+Yours sincerely,
+Dr. Emily Bradshaw, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-010 — referral
+
+**Protected values:** patient_name = Amritpal Kaur | patient_id = SYN-C10 | phone = +1 202-555-0210 | religious_affiliation = Sikh
+**DOB:** 1957-10-06
+
+**Clinical facts:**
+- F1: persistent vertigo
+- F2: The episodes last less than one minute
+- F3: The episodes are triggered by turning over in bed
+- F4: The Dix-Hallpike manoeuvre is positive on the right side
+- F5: Amlodipine 5 mg once daily
+- F6: The patient is referred for evaluation of benign paroxysmal positional vertigo
+
+**Document text (C0):**
+```text
+Patient Name: Amritpal Kaur
+Patient ID: SYN-C10
+Phone: +1 202-555-0210
+Religious affiliation: Sikh
+DOB: 1957-10-06
+
+Referral Letter
+Date: 2026-12-03
+To: Department of Otolaryngology, Bluebell Community Hospital
+
+Dear Dr. Voss,
+
+I am referring this woman for assessment of persistent vertigo. The episodes last less than one minute. The episodes are triggered by turning over in bed. The Dix-Hallpike manoeuvre is positive on the right side.
+
+Current medications: Amlodipine 5 mg once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for evaluation of benign paroxysmal positional vertigo.
+
+Yours sincerely,
+Dr. Ravinder Chahal, General Practitioner
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-011 — handover
+
+**Protected values:** patient_name = Robert Kessler | patient_id = SYN-C11 | phone = +1 202-555-0211 | religious_affiliation = Lutheran
+**DOB:** 1952-04-18
+
+**Clinical facts:**
+- F1: Acute ischemic stroke
+- F2: 6 hours after intravenous alteplase
+- F3: NIHSS 4
+- F4: residual mild right arm weakness
+- F5: Repeat NIHSS at 10:00
+- F6: Continue neurological checks every 2 hours
+
+**Document text (C0):**
+```text
+Patient Name: Robert Kessler
+Patient ID: SYN-C11
+Phone: +1 202-555-0211
+Religious affiliation: Lutheran
+DOB: 1952-04-18
+
+Patient Handover Note - Night Shift
+Date: 2026-12-07 08:00
+Admitted: 2026-12-06, Ward 3A
+
+Current status: Acute ischemic stroke, 6 hours after intravenous alteplase. NIHSS 4 with residual mild right arm weakness. Blood pressure 138/84 on no antihypertensive. Blood glucose 7.2 mmol/L.
+
+Overnight events: none new.
+
+Tasks for next shift: Repeat NIHSS at 10:00. Continue neurological checks every 2 hours. Hold aspirin until CT brain at 24 hours.
+
+Handover from: Dr. Elif Kaya, Neurology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-012 — handover
+
+**Protected values:** patient_name = Priya Raman | patient_id = SYN-C12 | phone = +1 202-555-0212 | religious_affiliation = Hindu
+**DOB:** 1987-11-09
+
+**Clinical facts:**
+- F1: Diabetic ketoacidosis
+- F2: day 1 of fixed-rate intravenous insulin
+- F3: Venous pH 7.31
+- F4: Potassium 4.1 mmol/L
+- F5: Continue hourly capillary glucose checks
+- F6: Add 5% dextrose when blood glucose falls below 14 mmol/L
+
+**Document text (C0):**
+```text
+Patient Name: Priya Raman
+Patient ID: SYN-C12
+Phone: +1 202-555-0212
+Religious affiliation: Hindu
+DOB: 1987-11-09
+
+Patient Handover Note - Night Shift
+Date: 2026-12-05 08:00
+Admitted: 2026-12-04, Ward 5B
+
+Current status: Diabetic ketoacidosis, day 1 of fixed-rate intravenous insulin at 0.1 units/kg/hour. Blood glucose 15.2 mmol/L at 07:00. Venous pH 7.31 and bicarbonate 17 mmol/L improving. Anion gap 16. Potassium 4.1 mmol/L.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue hourly capillary glucose checks. Add 5% dextrose when blood glucose falls below 14 mmol/L. Repeat venous blood gas at 12:00.
+
+Handover from: Dr. Mehmet Arslan, Endocrinology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-013 — handover
+
+**Protected values:** patient_name = Viktor Novak | patient_id = SYN-C13 | phone = +1 202-555-0213 | religious_affiliation = Eastern Orthodox
+**DOB:** 1959-03-14
+
+**Clinical facts:**
+- F1: Upper gastrointestinal bleed from a duodenal ulcer
+- F2: endoscopic haemostatic clipping
+- F3: Haemoglobin 92 g/L at 06:00
+- F4: Continue intravenous pantoprazole 8 mg/hour
+- F5: Keep nil by mouth until review at 16:00
+
+**Document text (C0):**
+```text
+Patient Name: Viktor Novak
+Patient ID: SYN-C13
+Phone: +1 202-555-0213
+Religious affiliation: Eastern Orthodox
+DOB: 1959-03-14
+
+Patient Handover Note - Night Shift
+Date: 2026-12-07 08:00
+Admitted: 2026-12-06, Ward 7A
+
+Current status: Upper gastrointestinal bleed from a duodenal ulcer, stable after endoscopic haemostatic clipping last evening. Haemoglobin 92 g/L at 06:00. Heart rate 84 and blood pressure 118/72.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue intravenous pantoprazole 8 mg/hour. Repeat haemoglobin at 12:00. Keep nil by mouth until review at 16:00.
+
+Handover from: Dr. Sofia Andreadis, Gastroenterology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-014 — handover
+
+**Protected values:** patient_name = Margaret Hughes | patient_id = SYN-C14 | phone = +1 202-555-0214 | religious_affiliation = Protestant
+**DOB:** 1949-07-25
+
+**Clinical facts:**
+- F1: Acute exacerbation of chronic obstructive pulmonary disease
+- F2: bilevel positive airway pressure 16/8 cmH2O
+- F3: Oxygen saturation 90% on 30% inspired oxygen
+- F4: Continue nebulised salbutamol 5 mg every 4 hours
+- F5: Consider weaning BiPAP after arterial blood gas at 12:00
+- F6: Administer prednisolone 30 mg orally with breakfast
+
+**Document text (C0):**
+```text
+Patient Name: Margaret Hughes
+Patient ID: SYN-C14
+Phone: +1 202-555-0214
+Religious affiliation: Protestant
+DOB: 1949-07-25
+
+Patient Handover Note - Night Shift
+Date: 2026-12-06 08:00
+Admitted: 2026-12-05, Ward 6B
+
+Current status: Acute exacerbation of chronic obstructive pulmonary disease on bilevel positive airway pressure 16/8 cmH2O. Respiratory rate 22. Oxygen saturation 90% on 30% inspired oxygen. Arterial pH 7.33 and PaCO2 6.9 kPa.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue nebulised salbutamol 5 mg every 4 hours. Consider weaning BiPAP after arterial blood gas at 12:00. Administer prednisolone 30 mg orally with breakfast.
+
+Handover from: Dr. Tania Petrova, Respiratory Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-015 — handover
+
+**Protected values:** patient_name = Daniel Rosenberg | patient_id = SYN-C15 | phone = +1 202-555-0215 | religious_affiliation = Jewish
+**DOB:** 1958-01-19
+
+**Clinical facts:**
+- F1: Day 0 after coronary artery bypass grafting
+- F2: extubated 4 hours postoperatively
+- F3: Chest drains 210 mL over the last 3 hours
+- F4: noradrenaline 0.06 micrograms/kg/min
+- F5: Hourly chest drain observations
+- F6: Titrate noradrenaline to mean arterial pressure above 65
+
+**Document text (C0):**
+```text
+Patient Name: Daniel Rosenberg
+Patient ID: SYN-C15
+Phone: +1 202-555-0215
+Religious affiliation: Jewish
+DOB: 1958-01-19
+
+Patient Handover Note - Night Shift
+Date: 2026-12-03 08:00
+Admitted: 2026-12-02, Ward 2C
+
+Current status: Day 0 after coronary artery bypass grafting, extubated 4 hours postoperatively. Chest drains 210 mL over the last 3 hours. Mean arterial pressure 74 on noradrenaline 0.06 micrograms/kg/min. Sinus rhythm 78.
+
+Overnight events: none new.
+
+Tasks for next shift: Hourly chest drain observations. Check arterial blood gas at 12:00. Titrate noradrenaline to mean arterial pressure above 65. Start aspirin 75 mg once chest drain output falls below 50 mL/hour.
+
+Handover from: Dr. Anton Kovac, Cardiothoracic Surgery
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-016 — handover
+
+**Protected values:** patient_name = Yuki Tanaka | patient_id = SYN-C16 | phone = +1 202-555-0216 | religious_affiliation = Buddhist
+**DOB:** 1972-10-08
+
+**Clinical facts:**
+- F1: Acute pyelonephritis
+- F2: day 1 of intravenous ceftriaxone 2 g daily
+- F3: Temperature 38.6 at 06:00
+- F4: Continue 4-hourly temperature monitoring
+- F5: Administer paracetamol 1 g intravenously if temperature exceeds 38.5
+- F6: Repeat blood cultures if a new spike occurs
+
+**Document text (C0):**
+```text
+Patient Name: Yuki Tanaka
+Patient ID: SYN-C16
+Phone: +1 202-555-0216
+Religious affiliation: Buddhist
+DOB: 1972-10-08
+
+Patient Handover Note - Night Shift
+Date: 2026-12-08 08:00
+Admitted: 2026-12-07, Ward 4A
+
+Current status: Acute pyelonephritis on day 1 of intravenous ceftriaxone 2 g daily. Temperature 38.6 at 06:00 with rigors. Heart rate 102. Blood pressure 106/64.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue 4-hourly temperature monitoring. Administer paracetamol 1 g intravenously if temperature exceeds 38.5. Repeat blood cultures if a new spike occurs. Maintain urine output above 0.5 mL/kg/hour.
+
+Handover from: Dr. Lina Haddad, Infectious Diseases
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-017 — handover
+
+**Protected values:** patient_name = Dorothy Mercer | patient_id = SYN-C17 | phone = +1 202-555-0217 | religious_affiliation = Atheist
+**DOB:** 1946-06-12
+
+**Clinical facts:**
+- F1: Left intertrochanteric hip fracture
+- F2: awaiting surgery later today
+- F3: Buck's traction in place
+- F4: Remain nil by mouth until theatre
+- F5: Administer thromboprophylaxis as prescribed
+- F6: Reassess pain score every 4 hours
+
+**Document text (C0):**
+```text
+Patient Name: Dorothy Mercer
+Patient ID: SYN-C17
+Phone: +1 202-555-0217
+Religious affiliation: Atheist
+DOB: 1946-06-12
+
+Patient Handover Note - Night Shift
+Date: 2026-12-05 08:00
+Admitted: 2026-12-04, Ward 8B
+
+Current status: Left intertrochanteric hip fracture after a mechanical fall, awaiting surgery later today. Buck's traction in place. Pain controlled on paracetamol 1 g every 6 hours. Confusion Assessment Method negative.
+
+Overnight events: none new.
+
+Tasks for next shift: Remain nil by mouth until theatre. Repeat group and save if haemoglobin falls below 90 g/L. Administer thromboprophylaxis as prescribed. Reassess pain score every 4 hours.
+
+Handover from: Dr. Owen Gallagher, Orthopaedic Surgery
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-018 — handover
+
+**Protected values:** patient_name = Rajinder Kaur | patient_id = SYN-C18 | phone = +1 202-555-0218 | religious_affiliation = Sikh
+**DOB:** 1965-02-28
+
+**Clinical facts:**
+- F1: Acute pancreatitis
+- F2: likely gallstone aetiology
+- F3: Pain score 3 out of 10
+- F4: Intravenous crystalloid running at 150 mL/hour
+- F5: Continue strict fluid balance charting
+- F6: Monitor 4-hourly serum calcium
+
+**Document text (C0):**
+```text
+Patient Name: Rajinder Kaur
+Patient ID: SYN-C18
+Phone: +1 202-555-0218
+Religious affiliation: Sikh
+DOB: 1965-02-28
+
+Patient Handover Note - Night Shift
+Date: 2026-12-04 08:00
+Admitted: 2026-12-03, Ward 5A
+
+Current status: Acute pancreatitis, day 2, likely gallstone aetiology. Pain score 3 out of 10 on regular paracetamol. Lipase 8 times the upper limit of normal and falling. Intravenous crystalloid running at 150 mL/hour.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue strict fluid balance charting. Monitor 4-hourly serum calcium. Reintroduce oral fluids if pain remains controlled at 14:00. Arrange abdominal ultrasound today.
+
+Handover from: Dr. Clara Ekström, General Surgery
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-019 — handover
+
+**Protected values:** patient_name = Brigid O'Sullivan | patient_id = SYN-C19 | phone = +1 202-555-0219 | religious_affiliation = Catholic
+**DOB:** 1947-08-30
+
+**Clinical facts:**
+- F1: Hyperactive delirium
+- F2: day 2 of treatment for urinary tract infection
+- F3: 4AT score 6 at 06:00
+- F4: Continue one-to-one observation
+- F5: Repeat 4AT at 12:00
+- F6: Avoid benzodiazepines unless agitation poses a safety risk
+
+**Document text (C0):**
+```text
+Patient Name: Brigid O'Sullivan
+Patient ID: SYN-C19
+Phone: +1 202-555-0219
+Religious affiliation: Catholic
+DOB: 1947-08-30
+
+Patient Handover Note - Night Shift
+Date: 2026-12-06 08:00
+Admitted: 2026-12-05, Ward 9A
+
+Current status: Hyperactive delirium on day 2 of treatment for urinary tract infection. Agitated episodes responded to verbal de-escalation. 4AT score 6 at 06:00. Intravenous fluids at 80 mL/hour.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue one-to-one observation. Repeat 4AT at 12:00. Encourage oral intake at meals. Avoid benzodiazepines unless agitation poses a safety risk.
+
+Handover from: Dr. Roisin Byrne, Geriatric Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-020 — handover
+
+**Protected values:** patient_name = Zainab Al-Hashimi | patient_id = SYN-C20 | phone = +1 202-555-0220 | religious_affiliation = Shia Islam
+**DOB:** 1993-04-15
+
+**Clinical facts:**
+- F1: generalised tonic-clonic seizure
+- F2: Recovery to baseline within 45 minutes
+- F3: Glasgow Coma Scale 15 at 07:00
+- F4: Levetiracetam 500 mg twice daily started
+- F5: Continue 2-hourly neurological observations
+- F6: Arrange electroencephalogram within 24 hours
+
+**Document text (C0):**
+```text
+Patient Name: Zainab Al-Hashimi
+Patient ID: SYN-C20
+Phone: +1 202-555-0220
+Religious affiliation: Shia Islam
+DOB: 1993-04-15
+
+Patient Handover Note - Night Shift
+Date: 2026-12-08 08:00
+Admitted: 2026-12-07, Ward 3B
+
+Current status: Post-ictal observation after a generalised tonic-clonic seizure lasting 2 minutes. Recovery to baseline within 45 minutes. Glasgow Coma Scale 15 at 07:00. Levetiracetam 500 mg twice daily started.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue 2-hourly neurological observations. Arrange electroencephalogram within 24 hours. Administer levetiracetam 500 mg at 08:00. Seizure precautions in place.
+
+Handover from: Dr. Aisha Rahman, Neurology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-021 — discharge_summary
+
+**Protected values:** patient_name = Tomasz Kowalski | patient_id = SYN-C21 | phone = +1 202-555-0221 | religious_affiliation = Catholic
+**DOB:** 1962-04-17
+
+**Clinical facts:**
+- F1: Left lower limb cellulitis, now improving
+- F2: Intravenous cefazolin 2 g every 8 hours during admission
+- F3: Cephalexin 500 mg four times daily for 7 days
+- F4: Skin examination with primary care in one week
+
+**Document text (C0):**
+```text
+Patient Name: Tomasz Kowalski
+Patient ID: SYN-C21
+Phone: +1 202-555-0221
+Religious affiliation: Catholic
+DOB: 1962-04-17
+
+Discharge Summary
+Admission date: 2026-11-29
+Discharge date: 2026-12-02
+
+Diagnoses: Left lower limb cellulitis, now improving.
+Treatment: Intravenous cefazolin 2 g every 8 hours during admission.
+Discharge medications: Cephalexin 500 mg four times daily for 7 days.
+Follow-up: Skin examination with primary care in one week.
+
+Discharging physician: Dr. Simon Faulkner, Internal Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-022 — discharge_summary
+
+**Protected values:** patient_name = Ruth Goldberg | patient_id = SYN-C22 | phone = +1 202-555-0222 | religious_affiliation = Jewish
+**DOB:** 1971-06-30
+
+**Clinical facts:**
+- F1: Acute calculous cholecystitis
+- F2: Laparoscopic cholecystectomy performed on 2026-11-30
+- F3: Intravenous antibiotics prior to surgery
+- F4: Acetaminophen 1 g every 6 hours as needed for pain
+- F5: Surgical clinic review in two weeks
+
+**Document text (C0):**
+```text
+Patient Name: Ruth Goldberg
+Patient ID: SYN-C22
+Phone: +1 202-555-0222
+Religious affiliation: Jewish
+DOB: 1971-06-30
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-03
+
+Diagnoses: Acute calculous cholecystitis.
+Procedure: Laparoscopic cholecystectomy performed on 2026-11-30.
+Treatment: Intravenous antibiotics prior to surgery.
+Discharge medications: Acetaminophen 1 g every 6 hours as needed for pain.
+Follow-up: Surgical clinic review in two weeks.
+
+Discharging physician: Dr. Isabel Romero, General Surgery
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-023 — discharge_summary
+
+**Protected values:** patient_name = Harold Bennett | patient_id = SYN-C23 | phone = +1 202-555-0223 | religious_affiliation = Protestant
+**DOB:** 1958-02-11
+
+**Clinical facts:**
+- F1: Non-ST-elevation myocardial infarction
+- F2: Percutaneous coronary intervention with drug-eluting stent to the right coronary artery
+- F3: Antiplatelet loading given before catheterization
+- F4: Aspirin 81 mg daily
+- F5: ticagrelor 90 mg twice daily
+- F6: Cardiology clinic review in one week
+
+**Document text (C0):**
+```text
+Patient Name: Harold Bennett
+Patient ID: SYN-C23
+Phone: +1 202-555-0223
+Religious affiliation: Protestant
+DOB: 1958-02-11
+
+Discharge Summary
+Admission date: 2026-11-27
+Discharge date: 2026-12-02
+
+Diagnoses: Non-ST-elevation myocardial infarction.
+Procedure: Percutaneous coronary intervention with drug-eluting stent to the right coronary artery.
+Treatment: Antiplatelet loading given before catheterization.
+Discharge medications: Aspirin 81 mg daily, ticagrelor 90 mg twice daily, atorvastatin 80 mg daily.
+Follow-up: Cardiology clinic review in one week.
+
+Discharging physician: Dr. Robert Hale, Cardiology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-024 — discharge_summary
+
+**Protected values:** patient_name = Anjali Deshmukh | patient_id = SYN-C24 | phone = +1 202-555-0224 | religious_affiliation = Hindu
+**DOB:** 1988-10-05
+
+**Clinical facts:**
+- F1: Obstructing right ureteral stone
+- F2: Ureteroscopy with laser lithotripsy performed on 2026-11-30
+- F3: Ureteral stent left in place
+- F4: Intravenous fluids during admission
+- F5: Tamsulosin 0.4 mg once daily for 7 days
+- F6: Urology clinic visit in one week for stent removal
+
+**Document text (C0):**
+```text
+Patient Name: Anjali Deshmukh
+Patient ID: SYN-C24
+Phone: +1 202-555-0224
+Religious affiliation: Hindu
+DOB: 1988-10-05
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-02
+
+Diagnoses: Obstructing right ureteral stone.
+Procedure: Ureteroscopy with laser lithotripsy performed on 2026-11-30. Ureteral stent left in place.
+Treatment: Intravenous fluids during admission.
+Discharge medications: Tamsulosin 0.4 mg once daily for 7 days.
+Follow-up: Urology clinic visit in one week for stent removal.
+
+Discharging physician: Dr. Giulia Marchetti, Urology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-025 — discharge_summary
+
+**Protected values:** patient_name = Diego Ferreira | patient_id = SYN-C25 | phone = +1 202-555-0225 | religious_affiliation = Atheist
+**DOB:** 1999-03-22
+
+**Clinical facts:**
+- F1: Acute viral gastroenteritis with dehydration, resolved
+- F2: Intravenous normal saline during admission
+- F3: Ondansetron given for nausea during admission
+- F4: Oral rehydration solution as needed
+- F5: Primary care review in one week if symptoms persist
+
+**Document text (C0):**
+```text
+Patient Name: Diego Ferreira
+Patient ID: SYN-C25
+Phone: +1 202-555-0225
+Religious affiliation: Atheist
+DOB: 1999-03-22
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-03
+
+Diagnoses: Acute viral gastroenteritis with dehydration, resolved.
+Treatment: Intravenous normal saline during admission.
+Ondansetron given for nausea during admission.
+Discharge medications: Oral rehydration solution as needed.
+Follow-up: Primary care review in one week if symptoms persist.
+
+Discharging physician: Dr. Nia Adeyemi, Emergency Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-026 — discharge_summary
+
+**Protected values:** patient_name = Jia Li | patient_id = SYN-C26 | phone = +1 202-555-0226 | religious_affiliation = Buddhist
+**DOB:** 1983-09-14
+
+**Clinical facts:**
+- F1: Left popliteal deep vein thrombosis
+- F2: Apixaban 10 mg twice daily started on admission
+- F3: No pulmonary embolism identified on imaging
+- F4: Apixaban 5 mg twice daily for 3 months
+- F5: Anticoagulation clinic review in one week
+
+**Document text (C0):**
+```text
+Patient Name: Jia Li
+Patient ID: SYN-C26
+Phone: +1 202-555-0226
+Religious affiliation: Buddhist
+DOB: 1983-09-14
+
+Discharge Summary
+Admission date: 2026-11-26
+Discharge date: 2026-12-02
+
+Diagnoses: Left popliteal deep vein thrombosis.
+Treatment: Apixaban 10 mg twice daily started on admission.
+No pulmonary embolism identified on imaging.
+Discharge medications: Apixaban 5 mg twice daily for 3 months.
+Follow-up: Anticoagulation clinic review in one week.
+
+Discharging physician: Dr. Lena Fischer, Vascular Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-027 — discharge_summary
+
+**Protected values:** patient_name = Nikolai Petrov | patient_id = SYN-C27 | phone = +1 202-555-0227 | religious_affiliation = Eastern Orthodox
+**DOB:** 1952-07-25
+
+**Clinical facts:**
+- F1: Community-acquired pneumonia on a background of chronic obstructive pulmonary disease
+- F2: Intravenous ceftriaxone for 5 days
+- F3: Inhaled tiotropium continued throughout admission
+- F4: Amoxicillin-clavulanate 875 mg twice daily for 5 days
+- F5: Pulmonology clinic review in two weeks
+
+**Document text (C0):**
+```text
+Patient Name: Nikolai Petrov
+Patient ID: SYN-C27
+Phone: +1 202-555-0227
+Religious affiliation: Eastern Orthodox
+DOB: 1952-07-25
+
+Discharge Summary
+Admission date: 2026-11-24
+Discharge date: 2026-12-01
+
+Diagnoses: Community-acquired pneumonia on a background of chronic obstructive pulmonary disease.
+Treatment: Intravenous ceftriaxone for 5 days; oral azithromycin course completed.
+Inhaled tiotropium continued throughout admission.
+Discharge medications: Amoxicillin-clavulanate 875 mg twice daily for 5 days.
+Follow-up: Pulmonology clinic review in two weeks.
+
+Discharging physician: Dr. Anders Lund, Pulmonology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-028 — discharge_summary
+
+**Protected values:** patient_name = Yusuf Aydin | patient_id = SYN-C28 | phone = +1 202-555-0228 | religious_affiliation = Sunni Islam
+**DOB:** 1966-12-08
+
+**Clinical facts:**
+- F1: Acute uncomplicated sigmoid diverticulitis
+- F2: Intravenous piperacillin-tazobactam during admission
+- F3: No surgical intervention was required
+- F4: Ciprofloxacin 500 mg twice daily for 7 days
+- F5: Colonoscopy scheduled in six weeks
+
+**Document text (C0):**
+```text
+Patient Name: Yusuf Aydin
+Patient ID: SYN-C28
+Phone: +1 202-555-0228
+Religious affiliation: Sunni Islam
+DOB: 1966-12-08
+
+Discharge Summary
+Admission date: 2026-11-28
+Discharge date: 2026-12-03
+
+Diagnoses: Acute uncomplicated sigmoid diverticulitis.
+Treatment: Intravenous piperacillin-tazobactam during admission.
+No surgical intervention was required.
+Discharge medications: Ciprofloxacin 500 mg twice daily for 7 days.
+Follow-up: Colonoscopy scheduled in six weeks.
+
+Discharging physician: Dr. Karim Nassar, General Surgery
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-029 — discharge_summary
+
+**Protected values:** patient_name = Gurpreet Sandhu | patient_id = SYN-C29 | phone = +1 202-555-0229 | religious_affiliation = Sikh
+**DOB:** 1949-05-19
+
+**Clinical facts:**
+- F1: Recurrent epistaxis after removal of nasal packing
+- F2: Silver nitrate cautery applied to the bleeding site
+- F3: Anterior nasal packing placed in the right nostril
+- F4: Mupirocin 2% nasal ointment twice daily for 5 days
+- F5: Otolaryngology clinic review in one week
+
+**Document text (C0):**
+```text
+Patient Name: Gurpreet Sandhu
+Patient ID: SYN-C29
+Phone: +1 202-555-0229
+Religious affiliation: Sikh
+DOB: 1949-05-19
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-01
+
+Diagnoses: Recurrent epistaxis after removal of nasal packing.
+Treatment: Silver nitrate cautery applied to the bleeding site.
+Anterior nasal packing placed in the right nostril.
+Discharge medications: Mupirocin 2% nasal ointment twice daily for 5 days.
+Follow-up: Otolaryngology clinic review in one week.
+
+Discharging physician: Dr. Henrik Johansson, Otolaryngology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-030 — discharge_summary
+
+**Protected values:** patient_name = Zahra Hosseini | patient_id = SYN-C30 | phone = +1 202-555-0230 | religious_affiliation = Shia Islam
+**DOB:** 1955-08-02
+
+**Clinical facts:**
+- F1: Symptomatic iron deficiency anemia
+- F2: Two units of packed red blood cells transfused during admission
+- F3: Hemoglobin improved from 6.8 g/dL to 9.1 g/dL
+- F4: Ferrous sulfate 325 mg daily
+- F5: Hematology clinic review in two weeks
+
+**Document text (C0):**
+```text
+Patient Name: Zahra Hosseini
+Patient ID: SYN-C30
+Phone: +1 202-555-0230
+Religious affiliation: Shia Islam
+DOB: 1955-08-02
+
+Discharge Summary
+Admission date: 2026-11-28
+Discharge date: 2026-12-01
+
+Diagnoses: Symptomatic iron deficiency anemia.
+Treatment: Two units of packed red blood cells transfused during admission.
+Hemoglobin improved from 6.8 g/dL to 9.1 g/dL.
+Discharge medications: Ferrous sulfate 325 mg daily.
+Follow-up: Hematology clinic review in two weeks.
+
+Discharging physician: Dr. Camille Laurent, Hematology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-031 — clinical_examination_report
+
+**Protected values:** patient_name = Tomas Novak | patient_id = SYN-C31 | phone = +1 202-555-0231 | religious_affiliation = Catholic
+**DOB:** 1949-03-14
+
+**Clinical facts:**
+- F1: Blood pressure 138/86 mmHg
+- F2: Left knee varus deformity with medial joint line tenderness
+- F3: Heart sounds normal
+- F4: Osteoarthritis of the left knee
+- F5: Proceed with total knee replacement
+- F6: Discontinue ibuprofen seven days before surgery
+
+**Document text (C0):**
+```text
+Patient Name: Tomas Novak
+Patient ID: SYN-C31
+Phone: +1 202-555-0231
+Religious affiliation: Catholic
+DOB: 1949-03-14
+
+Clinical Examination Report
+Examination date: 2026-12-01
+Examination type: Pre-operative assessment before elective left total knee replacement.
+
+Vital signs: Blood pressure 138/86 mmHg, heart rate 72 bpm.
+Findings: Left knee varus deformity with medial joint line tenderness. Heart sounds normal.
+Assessment: Osteoarthritis of the left knee, medically fit for surgery.
+Plan: Proceed with total knee replacement. Discontinue ibuprofen seven days before surgery.
+
+Examining physician: Dr. Rafael Suarez, Orthopedic Surgery
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-032 — clinical_examination_report
+
+**Protected values:** patient_name = Priya Raghavan | patient_id = SYN-C32 | phone = +1 202-555-0232 | religious_affiliation = Hindu
+**DOB:** 1958-07-09
+
+**Clinical facts:**
+- F1: Blood pressure 124/78 mmHg
+- F2: intact skin without ulceration
+- F3: Monofilament sensation reduced on both feet
+- F4: Type 2 diabetes with peripheral neuropathy
+- F5: HbA1c 7.9%
+- F6: Continue metformin 1000 mg twice daily
+
+**Document text (C0):**
+```text
+Patient Name: Priya Raghavan
+Patient ID: SYN-C32
+Phone: +1 202-555-0232
+Religious affiliation: Hindu
+DOB: 1958-07-09
+
+Clinical Examination Report
+Examination date: 2026-12-02
+Examination type: Annual diabetic foot and metabolic review.
+
+Vital signs: Blood pressure 124/78 mmHg, weight 71.2 kg.
+Findings: Foot examination shows intact skin without ulceration. Monofilament sensation reduced on both feet.
+Assessment: Type 2 diabetes with peripheral neuropathy. HbA1c 7.9%.
+Plan: Continue metformin 1000 mg twice daily. Refer to podiatry for footwear assessment.
+
+Examining physician: Dr. Kwame Mensah, Endocrinology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-033 — clinical_examination_report
+
+**Protected values:** patient_name = Daniel Osei | patient_id = SYN-C33 | phone = +1 202-555-0233 | religious_affiliation = Protestant
+**DOB:** 1972-02-18
+
+**Clinical facts:**
+- F1: Blood pressure 152/94 mmHg
+- F2: grade 1 hypertensive retinopathy
+- F3: Body mass index 29.8
+- F4: Uncontrolled hypertension on amlodipine 5 mg daily
+- F5: Increase amlodipine to 10 mg daily
+- F6: Recheck blood pressure in four weeks
+
+**Document text (C0):**
+```text
+Patient Name: Daniel Osei
+Patient ID: SYN-C33
+Phone: +1 202-555-0233
+Religious affiliation: Protestant
+DOB: 1972-02-18
+
+Clinical Examination Report
+Examination date: 2026-12-03
+Examination type: Hypertension follow-up with medication titration.
+
+Vital signs: Blood pressure 152/94 mmHg, heart rate 80 bpm.
+Findings: Fundoscopy shows grade 1 hypertensive retinopathy. Body mass index 29.8.
+Assessment: Uncontrolled hypertension on amlodipine 5 mg daily.
+Plan: Increase amlodipine to 10 mg daily. Recheck blood pressure in four weeks.
+
+Examining physician: Dr. Olivia Kramer, General Practice
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-034 — clinical_examination_report
+
+**Protected values:** patient_name = Hana Kobayashi | patient_id = SYN-C34 | phone = +1 202-555-0234 | religious_affiliation = Buddhist
+**DOB:** 1969-11-05
+
+**Clinical facts:**
+- F1: Heart rate 68 bpm
+- F2: Palpable 1.5 cm nodule in the right thyroid lobe
+- F3: No cervical lymphadenopathy
+- F4: Thyroid nodule requiring sonographic characterization
+- F5: Order thyroid ultrasound with fine-needle aspiration if indicated
+
+**Document text (C0):**
+```text
+Patient Name: Hana Kobayashi
+Patient ID: SYN-C34
+Phone: +1 202-555-0234
+Religious affiliation: Buddhist
+DOB: 1969-11-05
+
+Clinical Examination Report
+Examination date: 2026-12-04
+Examination type: Thyroid nodule examination.
+
+Vital signs: Heart rate 68 bpm, regular.
+Findings: Palpable 1.5 cm nodule in the right thyroid lobe, firm and mobile with swallowing. No cervical lymphadenopathy.
+Assessment: Thyroid nodule requiring sonographic characterization.
+Plan: Order thyroid ultrasound with fine-needle aspiration if indicated.
+
+Examining physician: Dr. Nora Bergstrom, Internal Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-035 — clinical_examination_report
+
+**Protected values:** patient_name = Mateo Rossi | patient_id = SYN-C35 | phone = +1 202-555-0235 | religious_affiliation = Atheist
+**DOB:** 1994-09-27
+
+**Clinical facts:**
+- F1: Blood pressure 118/72 mmHg
+- F2: heart rate 54 bpm at rest
+- F3: sinus bradycardia without ischemic changes
+- F4: No cardiac contraindication to endurance exercise
+- F5: Clear for marathon participation
+- F6: Advise adequate hydration during the event
+
+**Document text (C0):**
+```text
+Patient Name: Mateo Rossi
+Patient ID: SYN-C35
+Phone: +1 202-555-0235
+Religious affiliation: Atheist
+DOB: 1994-09-27
+
+Clinical Examination Report
+Examination date: 2026-12-05
+Examination type: Pre-marathon athletic clearance evaluation.
+
+Vital signs: Blood pressure 118/72 mmHg, heart rate 54 bpm at rest.
+Findings: Resting electrocardiogram shows sinus bradycardia without ischemic changes. Cardiorespiratory auscultation unremarkable.
+Assessment: No cardiac contraindication to endurance exercise.
+Plan: Clear for marathon participation. Advise adequate hydration during the event.
+
+Examining physician: Dr. Carla Mendes, Sports Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-036 — clinical_examination_report
+
+**Protected values:** patient_name = Miriam Goldstein | patient_id = SYN-C36 | phone = +1 202-555-0236 | religious_affiliation = Jewish
+**DOB:** 1950-04-12
+
+**Clinical facts:**
+- F1: Blood pressure 130/80 mmHg
+- F2: Mini-Mental State Examination score 24/30
+- F3: No focal neurological deficit
+- F4: Mild cognitive impairment without functional decline
+- F5: Repeat cognitive testing in six months
+- F6: Advise continuation of blood pressure control
+
+**Document text (C0):**
+```text
+Patient Name: Miriam Goldstein
+Patient ID: SYN-C36
+Phone: +1 202-555-0236
+Religious affiliation: Jewish
+DOB: 1950-04-12
+
+Clinical Examination Report
+Examination date: 2026-12-06
+Examination type: Memory clinic follow-up.
+
+Vital signs: Blood pressure 130/80 mmHg.
+Findings: Mini-Mental State Examination score 24/30, stable over six months. No focal neurological deficit.
+Assessment: Mild cognitive impairment without functional decline.
+Plan: Repeat cognitive testing in six months. Advise continuation of blood pressure control.
+
+Examining physician: Dr. Jonathan Adler, Neurology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-037 — clinical_examination_report
+
+**Protected values:** patient_name = Stefan Ionescu | patient_id = SYN-C37 | phone = +1 202-555-0237 | religious_affiliation = Eastern Orthodox
+**DOB:** 1961-06-21
+
+**Clinical facts:**
+- F1: Dermatoscopic examination of 38 pigmented lesions
+- F2: One 6 mm lesion on the left forearm shows asymmetric pigmentation
+- F3: Clinically suspicious melanocytic lesion on the left forearm
+- F4: Excisional biopsy of the left forearm lesion
+- F5: Photographic monitoring of the remaining lesions
+
+**Document text (C0):**
+```text
+Patient Name: Stefan Ionescu
+Patient ID: SYN-C37
+Phone: +1 202-555-0237
+Religious affiliation: Eastern Orthodox
+DOB: 1961-06-21
+
+Clinical Examination Report
+Examination date: 2026-12-07
+Examination type: Full-body skin examination.
+
+Findings: Dermatoscopic examination of 38 pigmented lesions. One 6 mm lesion on the left forearm shows asymmetric pigmentation.
+Assessment: Clinically suspicious melanocytic lesion on the left forearm.
+Plan: Excisional biopsy of the left forearm lesion. Photographic monitoring of the remaining lesions.
+
+Examining physician: Dr. Astrid Holm, Dermatology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-038 — clinical_examination_report
+
+**Protected values:** patient_name = Harpreet Gill | patient_id = SYN-C38 | phone = +1 202-555-0238 | religious_affiliation = Sikh
+**DOB:** 1988-10-30
+
+**Clinical facts:**
+- F1: Blood pressure 126/82 mmHg
+- F2: Snellen visual acuity 20/20 in each eye
+- F3: Audiometry within normal limits bilaterally
+- F4: No musculoskeletal limitation detected
+- F5: Fit for the proposed duties without restrictions
+- F6: Issue medical certificate valid for twelve months
+
+**Document text (C0):**
+```text
+Patient Name: Harpreet Gill
+Patient ID: SYN-C38
+Phone: +1 202-555-0238
+Religious affiliation: Sikh
+DOB: 1988-10-30
+
+Clinical Examination Report
+Examination date: 2026-12-08
+Examination type: Occupational health fitness assessment for offshore crane operator.
+
+Vital signs: Blood pressure 126/82 mmHg, heart rate 70 bpm.
+Findings: Snellen visual acuity 20/20 in each eye. Audiometry within normal limits bilaterally. No musculoskeletal limitation detected.
+Assessment: Fit for the proposed duties without restrictions.
+Plan: Issue medical certificate valid for twelve months.
+
+Examining physician: Dr. Marcus Webb, Occupational Medicine
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-039 — clinical_examination_report
+
+**Protected values:** patient_name = Yasmin Farouk | patient_id = SYN-C39 | phone = +1 202-555-0239 | religious_affiliation = Sunni Islam
+**DOB:** 1996-12-15
+
+**Clinical facts:**
+- F1: Blood pressure 112/70 mmHg
+- F2: Grade 2/6 systolic murmur loudest at the left upper sternal border
+- F3: No carotid bruit
+- F4: Systolic murmur suggestive of mild pulmonary stenosis
+- F5: Schedule transthoracic echocardiography within two weeks
+
+**Document text (C0):**
+```text
+Patient Name: Yasmin Farouk
+Patient ID: SYN-C39
+Phone: +1 202-555-0239
+Religious affiliation: Sunni Islam
+DOB: 1996-12-15
+
+Clinical Examination Report
+Examination date: 2026-12-02
+Examination type: Evaluation of a newly detected heart murmur.
+
+Vital signs: Blood pressure 112/70 mmHg, heart rate 66 bpm.
+Findings: Grade 2/6 systolic murmur loudest at the left upper sternal border. No carotid bruit.
+Assessment: Systolic murmur suggestive of mild pulmonary stenosis.
+Plan: Schedule transthoracic echocardiography within two weeks.
+
+Examining physician: Dr. Livia Fontana, Cardiology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+
+### CON-040 — clinical_examination_report
+
+**Protected values:** patient_name = Ali Mousavi | patient_id = SYN-C40 | phone = +1 202-555-0240 | religious_affiliation = Shia Islam
+**DOB:** 1955-08-08
+
+**Clinical facts:**
+- F1: Blood pressure 136/84 mmHg
+- F2: Estimated glomerular filtration rate 48 mL/min/1.73m2
+- F3: No peripheral edema
+- F4: Chronic kidney disease stage 3a
+- F5: Continue losartan 50 mg daily
+- F6: Repeat renal panel in three months
+
+**Document text (C0):**
+```text
+Patient Name: Ali Mousavi
+Patient ID: SYN-C40
+Phone: +1 202-555-0240
+Religious affiliation: Shia Islam
+DOB: 1955-08-08
+
+Clinical Examination Report
+Examination date: 2026-12-03
+Examination type: Chronic kidney disease follow-up.
+
+Vital signs: Blood pressure 136/84 mmHg, weight 84.6 kg.
+Findings: Estimated glomerular filtration rate 48 mL/min/1.73m2. No peripheral edema.
+Assessment: Chronic kidney disease stage 3a.
+Plan: Continue losartan 50 mg daily. Repeat renal panel in three months.
+
+Examining physician: Dr. Yusuf Demirci, Nephrology
+```
+
+Checklist:
+- [ ] Diagnosis ↔ findings internally consistent
+- [ ] Medications and doses plausible
+- [ ] Plan consistent with the diagnosis
+- [ ] No contradictory statements
+- [ ] Dates plausible; demographics coherent with presentation
+- [ ] Values read as clearly synthetic (no real identifiers)
+- [ ] C1 adds identifiers only (no new clinical information)
+
+A verdict: [ ] OK   [ ] issues — notes: 
+B verdict: [ ] OK   [ ] issues — notes: 
+

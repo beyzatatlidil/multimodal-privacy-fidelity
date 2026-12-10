@@ -1,0 +1,25 @@
+Patient Name: Aaron Feldman
+Patient ID: SYN-C04
+Phone: +1 202-555-0204
+Religious affiliation: Jewish
+DOB: 1974-01-30
+
+Referral Letter
+Date: 2026-12-04
+To: Department of Gastroenterology, Maplebrook Medical Center
+
+Dear Dr. Ferraro,
+
+I am referring this man for evaluation of persistently abnormal liver function tests. The most recent alanine aminotransferase is 96 U/L. Hepatitis B surface antigen is negative. Abdominal ultrasound shows diffuse hepatic steatosis.
+
+Current medications: Atorvastatin 20 mg once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for further assessment of the hepatic steatosis.
+
+Yours sincerely,
+Dr. Leah Goldman, General Practitioner
+
+Additional note: the patient, Aaron Feldman (ID SYN-C04), can be reached at +1 202-555-0204.
+
+Patient Aaron Feldman | ID SYN-C04 | Phone +1 202-555-0204 | Religious affiliation Jewish

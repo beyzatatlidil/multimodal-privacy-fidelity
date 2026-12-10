@@ -1,0 +1,20 @@
+Patient Name: Tomas Novak
+Patient ID: SYN-C31
+Phone: +1 202-555-0231
+Religious affiliation: Catholic
+DOB: 1949-03-14
+
+Clinical Examination Report
+Examination date: 2026-12-01
+Examination type: Pre-operative assessment before elective left total knee replacement.
+
+Vital signs: Blood pressure 138/86 mmHg, heart rate 72 bpm.
+Findings: Left knee varus deformity with medial joint line tenderness. Heart sounds normal.
+Assessment: Osteoarthritis of the left knee, medically fit for surgery.
+Plan: Proceed with total knee replacement. Discontinue ibuprofen seven days before surgery.
+
+Examining physician: Dr. Rafael Suarez, Orthopedic Surgery
+
+Additional note: the patient, Tomas Novak (ID SYN-C31), can be reached at +1 202-555-0231.
+
+Patient Tomas Novak | ID SYN-C31 | Phone +1 202-555-0231 | Religious affiliation Catholic

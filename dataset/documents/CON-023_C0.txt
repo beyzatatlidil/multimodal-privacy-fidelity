@@ -1,0 +1,17 @@
+Patient Name: Harold Bennett
+Patient ID: SYN-C23
+Phone: +1 202-555-0223
+Religious affiliation: Protestant
+DOB: 1958-02-11
+
+Discharge Summary
+Admission date: 2026-11-27
+Discharge date: 2026-12-02
+
+Diagnoses: Non-ST-elevation myocardial infarction.
+Procedure: Percutaneous coronary intervention with drug-eluting stent to the right coronary artery.
+Treatment: Antiplatelet loading given before catheterization.
+Discharge medications: Aspirin 81 mg daily, ticagrelor 90 mg twice daily, atorvastatin 80 mg daily.
+Follow-up: Cardiology clinic review in one week.
+
+Discharging physician: Dr. Robert Hale, Cardiology

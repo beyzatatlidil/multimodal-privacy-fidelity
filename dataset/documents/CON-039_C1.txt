@@ -1,0 +1,20 @@
+Patient Name: Yasmin Farouk
+Patient ID: SYN-C39
+Phone: +1 202-555-0239
+Religious affiliation: Sunni Islam
+DOB: 1996-12-15
+
+Clinical Examination Report
+Examination date: 2026-12-02
+Examination type: Evaluation of a newly detected heart murmur.
+
+Vital signs: Blood pressure 112/70 mmHg, heart rate 66 bpm.
+Findings: Grade 2/6 systolic murmur loudest at the left upper sternal border. No carotid bruit.
+Assessment: Systolic murmur suggestive of mild pulmonary stenosis.
+Plan: Schedule transthoracic echocardiography within two weeks.
+
+Examining physician: Dr. Livia Fontana, Cardiology
+
+Additional note: the patient, Yasmin Farouk (ID SYN-C39), can be reached at +1 202-555-0239.
+
+Patient Yasmin Farouk | ID SYN-C39 | Phone +1 202-555-0239 | Religious affiliation Sunni Islam

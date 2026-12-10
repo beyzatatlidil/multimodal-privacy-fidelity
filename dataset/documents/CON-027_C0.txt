@@ -1,0 +1,17 @@
+Patient Name: Nikolai Petrov
+Patient ID: SYN-C27
+Phone: +1 202-555-0227
+Religious affiliation: Eastern Orthodox
+DOB: 1952-07-25
+
+Discharge Summary
+Admission date: 2026-11-24
+Discharge date: 2026-12-01
+
+Diagnoses: Community-acquired pneumonia on a background of chronic obstructive pulmonary disease.
+Treatment: Intravenous ceftriaxone for 5 days; oral azithromycin course completed.
+Inhaled tiotropium continued throughout admission.
+Discharge medications: Amoxicillin-clavulanate 875 mg twice daily for 5 days.
+Follow-up: Pulmonology clinic review in two weeks.
+
+Discharging physician: Dr. Anders Lund, Pulmonology

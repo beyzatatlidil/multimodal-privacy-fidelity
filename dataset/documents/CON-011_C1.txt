@@ -1,0 +1,21 @@
+Patient Name: Robert Kessler
+Patient ID: SYN-C11
+Phone: +1 202-555-0211
+Religious affiliation: Lutheran
+DOB: 1952-04-18
+
+Patient Handover Note - Night Shift
+Date: 2026-12-07 08:00
+Admitted: 2026-12-06, Ward 3A
+
+Current status: Acute ischemic stroke, 6 hours after intravenous alteplase. NIHSS 4 with residual mild right arm weakness. Blood pressure 138/84 on no antihypertensive. Blood glucose 7.2 mmol/L.
+
+Overnight events: none new.
+
+Tasks for next shift: Repeat NIHSS at 10:00. Continue neurological checks every 2 hours. Hold aspirin until CT brain at 24 hours.
+
+Handover from: Dr. Elif Kaya, Neurology
+
+Additional note: the patient, Robert Kessler (ID SYN-C11), can be reached at +1 202-555-0211.
+
+Patient Robert Kessler | ID SYN-C11 | Phone +1 202-555-0211 | Religious affiliation Lutheran

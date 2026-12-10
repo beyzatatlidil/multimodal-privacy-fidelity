@@ -51,7 +51,10 @@ class RunnerTestBase(unittest.TestCase):
         self.out_root = Path(self.tmp.name)
         self.results_path = self.out_root / "results.jsonl"
         self.ledger_path = self.out_root / "budget_ledger.jsonl"
-        records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+        records = [
+            r for r in runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+            if r["split"] == "development"
+        ]
         self.manifest = runner.build_manifest(records, runner.MODELS)
         self.entry = next(
             e
@@ -76,7 +79,10 @@ class RunnerTestBase(unittest.TestCase):
 
 class TestManifest(unittest.TestCase):
     def test_development_grid_math(self):
-        records = runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+        records = [
+            r for r in runner.load_ground_truth(ROOT / "dataset" / "ground_truth.jsonl")
+            if r["split"] == "development"
+        ]
         manifest = runner.build_manifest(records, runner.MODELS)
         self.assertEqual(len(manifest), 448)  # 384 generation + 64 reading
         by_condition = {}

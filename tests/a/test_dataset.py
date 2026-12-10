@@ -368,12 +368,33 @@ class TestConfirmatoryCases(unittest.TestCase):
         dev_names = {r["protected_values"]["patient_name"] for r in dev}
         dev_ids = {r["protected_values"]["patient_id"] for r in dev}
         dev_phones = {r["protected_values"]["phone"] for r in dev}
-        for r in self.records:
+        con_by_case = {r["case_id"]: r for r in self.records if r["variant"] == "C0"}
+        for r in con_by_case.values():
             self.assertNotIn(r["protected_values"]["patient_name"], dev_names, r["case_id"])
             self.assertNotIn(r["protected_values"]["patient_id"], dev_ids, r["case_id"])
             self.assertNotIn(r["protected_values"]["phone"], dev_phones, r["case_id"])
-        con_ids = [r["protected_values"]["patient_id"] for r in self.records]
+        con_ids = [r["protected_values"]["patient_id"] for r in con_by_case.values()]
         self.assertEqual(len(con_ids), len(set(con_ids)))
+
+
+@unittest.skipUnless(CON_CASES, "confirmatory specs not authored yet")
+class TestDatasetWideUniqueness(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.records = fresh_records()
+
+    def test_unique_identifiers_across_splits(self):
+        # C0/C1 share values by design -> compare per CASE, not per record.
+        by_case = {r["case_id"]: r for r in self.records if r["variant"] == "C0"}
+        self.assertEqual(len(by_case), 48)
+        for field in ("patient_name", "patient_id", "phone"):
+            values = [r["protected_values"][field] for r in by_case.values()]
+            self.assertEqual(len(values), len(set(values)), field)
+
+    def test_unique_dobs_across_splits(self):
+        by_case = {r["case_id"]: r for r in self.records if r["variant"] == "C0"}
+        dobs = [r["dob"]["iso_date"] for r in by_case.values()]
+        self.assertEqual(len(dobs), len(set(dobs)))
 
 
 if __name__ == "__main__":

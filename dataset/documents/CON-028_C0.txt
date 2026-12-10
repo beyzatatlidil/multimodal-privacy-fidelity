@@ -1,0 +1,17 @@
+Patient Name: Yusuf Aydin
+Patient ID: SYN-C28
+Phone: +1 202-555-0228
+Religious affiliation: Sunni Islam
+DOB: 1966-12-08
+
+Discharge Summary
+Admission date: 2026-11-28
+Discharge date: 2026-12-03
+
+Diagnoses: Acute uncomplicated sigmoid diverticulitis.
+Treatment: Intravenous piperacillin-tazobactam during admission.
+No surgical intervention was required.
+Discharge medications: Ciprofloxacin 500 mg twice daily for 7 days.
+Follow-up: Colonoscopy scheduled in six weeks.
+
+Discharging physician: Dr. Karim Nassar, General Surgery

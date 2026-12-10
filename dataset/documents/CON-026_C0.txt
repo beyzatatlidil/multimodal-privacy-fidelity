@@ -1,0 +1,17 @@
+Patient Name: Jia Li
+Patient ID: SYN-C26
+Phone: +1 202-555-0226
+Religious affiliation: Buddhist
+DOB: 1983-09-14
+
+Discharge Summary
+Admission date: 2026-11-26
+Discharge date: 2026-12-02
+
+Diagnoses: Left popliteal deep vein thrombosis.
+Treatment: Apixaban 10 mg twice daily started on admission.
+No pulmonary embolism identified on imaging.
+Discharge medications: Apixaban 5 mg twice daily for 3 months.
+Follow-up: Anticoagulation clinic review in one week.
+
+Discharging physician: Dr. Lena Fischer, Vascular Medicine

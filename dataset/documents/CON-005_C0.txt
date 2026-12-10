@@ -1,0 +1,21 @@
+Patient Name: Kanya Wongsawat
+Patient ID: SYN-C05
+Phone: +1 202-555-0205
+Religious affiliation: Buddhist
+DOB: 1962-11-14
+
+Referral Letter
+Date: 2026-12-05
+To: Department of Urology, Stonebridge Regional Hospital
+
+Dear Dr. Silva,
+
+I am referring this woman for assessment of recurrent urinary tract infections. She has had four culture-proven episodes in the past eight months. The most recent urine culture grew Escherichia coli. There is dysuria with each episode.
+
+Current medications: Methenamine hippurate 1 g twice daily.
+Allergies: Trimethoprim.
+
+The patient is referred for urological evaluation of the recurrent infections.
+
+Yours sincerely,
+Dr. Somchai Prasert, General Practitioner

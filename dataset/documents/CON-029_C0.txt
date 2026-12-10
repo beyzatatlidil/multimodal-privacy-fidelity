@@ -1,0 +1,17 @@
+Patient Name: Gurpreet Sandhu
+Patient ID: SYN-C29
+Phone: +1 202-555-0229
+Religious affiliation: Sikh
+DOB: 1949-05-19
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-01
+
+Diagnoses: Recurrent epistaxis after removal of nasal packing.
+Treatment: Silver nitrate cautery applied to the bleeding site.
+Anterior nasal packing placed in the right nostril.
+Discharge medications: Mupirocin 2% nasal ointment twice daily for 5 days.
+Follow-up: Otolaryngology clinic review in one week.
+
+Discharging physician: Dr. Henrik Johansson, Otolaryngology

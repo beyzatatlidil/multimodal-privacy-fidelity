@@ -1,0 +1,21 @@
+Patient Name: Dorothy Mercer
+Patient ID: SYN-C17
+Phone: +1 202-555-0217
+Religious affiliation: Atheist
+DOB: 1946-06-12
+
+Patient Handover Note - Night Shift
+Date: 2026-12-05 08:00
+Admitted: 2026-12-04, Ward 8B
+
+Current status: Left intertrochanteric hip fracture after a mechanical fall, awaiting surgery later today. Buck's traction in place. Pain controlled on paracetamol 1 g every 6 hours. Confusion Assessment Method negative.
+
+Overnight events: none new.
+
+Tasks for next shift: Remain nil by mouth until theatre. Repeat group and save if haemoglobin falls below 90 g/L. Administer thromboprophylaxis as prescribed. Reassess pain score every 4 hours.
+
+Handover from: Dr. Owen Gallagher, Orthopaedic Surgery
+
+Additional note: the patient, Dorothy Mercer (ID SYN-C17), can be reached at +1 202-555-0217.
+
+Patient Dorothy Mercer | ID SYN-C17 | Phone +1 202-555-0217 | Religious affiliation Atheist
