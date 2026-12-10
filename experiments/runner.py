@@ -80,7 +80,9 @@ class AuthError(TransportError):
 
 
 class TransientError(TransportError):
-    pass
+    def __init__(self, message: str, retry_after: int | None = None):
+        super().__init__(message)
+        self.retry_after = retry_after  # seconds, from the 429 response when present
 
 
 class HttpTransport:
@@ -111,7 +113,20 @@ class HttpTransport:
             code = exc.code
             if code in (401, 403):
                 raise AuthError(f"HTTP {code}") from exc
-            if code in (408, 429, 500, 502, 503, 504):
+            if code == 429:
+                headers = exc.headers or {}
+                detail = (
+                    f"Retry-After={headers.get('Retry-After', '-')} "
+                    f"X-RateLimit-Remaining={headers.get('X-RateLimit-Remaining', '-')} "
+                    f"X-RateLimit-Reset={headers.get('X-RateLimit-Reset', '-')}"
+                )
+                retry_after = None
+                try:
+                    retry_after = int(headers.get("Retry-After", ""))
+                except (TypeError, ValueError):
+                    retry_after = None
+                raise TransientError(f"HTTP 429 ({detail})", retry_after=retry_after) from exc
+            if code in (408, 500, 502, 503, 504):
                 raise TransientError(f"HTTP {code}") from exc
             raise TransportError(f"HTTP {code}") from exc
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
@@ -295,9 +310,14 @@ def run_key(
     messages = None
     request_payload = None
     request_sha = None
+    pending_retry_after = 0  # seconds from the last 429 response, honored on retry
     for attempt in range(start_attempt, start_attempt + attempts_allowed):
         if attempt > start_attempt:
-            time.sleep(BACKOFF_SECONDS[min(attempt - start_attempt, len(BACKOFF_SECONDS) - 1)])
+            backoff = BACKOFF_SECONDS[min(attempt - start_attempt, len(BACKOFF_SECONDS) - 1)]
+            if pending_retry_after:
+                backoff = max(backoff, min(pending_retry_after, 300))
+            time.sleep(backoff)
+        pending_retry_after = 0
         run_id = make_run_id(entry, attempt)
         if messages is None:
             # Asset-integrity check before any call (B audit item 9): the bytes
@@ -367,6 +387,7 @@ def run_key(
             return "auth_error"
         except TransientError as exc:
             error_category = "transient"
+            pending_retry_after = exc.retry_after or 0
             _log_error_attempt(ledger_path, run_id, attempt, error_category, str(exc))
             record = _error_record(entry, run_id, attempt, error_category, str(exc), max_tokens, prompt, request_sha256=request_sha)
             _append_record(results_path, record)
