@@ -53,7 +53,9 @@ class TestRobustnessBlock(unittest.TestCase):
             with Image.open(degraded) as im:
                 self.assertEqual(im.size, (900, 1200))
             # Determinism: regenerating yields identical bytes.
-            again = degrade_image(clean, ROOT / "dataset" / "documents" / "degraded" / f"{entry['case_id']}_recheck.png")
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                again = degrade_image(clean, Path(tmp) / "again.png")
             self.assertEqual(again, entry["image_sha256"])
 
     def test_degraded_run_record_schema_valid(self):
