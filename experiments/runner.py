@@ -593,14 +593,16 @@ def run_manifest(
 
     existing = load_existing(results_path)
     outcomes: dict[str, int] = {}
-    for i, entry in enumerate(manifest):
-        if i > 0 and delay > 0:
-            time.sleep(delay)
+    for entry in manifest:
         outcome = run_key(
             entry, transport, out_root, results_path, ledger_path, cap_usd, existing,
             redo_truncated=redo_truncated,
         )
         outcomes[outcome] = outcomes.get(outcome, 0) + 1
+        # Rate-limit pause only after actual API work; skipped/resumed keys are
+        # free and should not accumulate artificial delays.
+        if outcome != "skipped" and delay > 0:
+            time.sleep(delay)
         # Authentication failure invalidates every remaining call: stop the
         # whole run (B audit item 6). Budget stop also ends the run.
         if outcome in ("budget_stop", "auth_error"):
