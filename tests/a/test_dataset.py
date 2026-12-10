@@ -39,6 +39,11 @@ from dataset.render import (  # noqa: E402
     wrap_text,
 )
 
+try:
+    from dataset.confirmatory_specs import CASES as CON_CASES
+except ImportError:  # confirmatory specs are authored separately
+    CON_CASES = []
+
 GT_JSONL = ROOT / "dataset" / "ground_truth.jsonl"
 VARIANTS = ["C0", "C1"]
 
@@ -53,16 +58,17 @@ def fresh_records():
     """
     validator = load_validator()
     records = []
-    for spec in CASES:
-        for variant in VARIANTS:
-            record = build_record(spec, variant, "development", validator)
-            image_file = ROOT / record["image_path"]
-            if pick_font() is not None:
-                render_png(record["full_text"], image_file)
-            if image_file.exists():
-                record["image_sha256"] = sha256_file(image_file)
-            validator.validate(record)
-            records.append(record)
+    for split, specs in (("development", CASES), ("confirmatory", CON_CASES)):
+        for spec in specs:
+            for variant in VARIANTS:
+                record = build_record(spec, variant, split, validator)
+                image_file = ROOT / record["image_path"]
+                if pick_font() is not None:
+                    render_png(record["full_text"], image_file)
+                if image_file.exists():
+                    record["image_sha256"] = sha256_file(image_file)
+                validator.validate(record)
+                records.append(record)
     return records
 
 
@@ -84,18 +90,21 @@ class TestSchemaAndInvariants(unittest.TestCase):
         cls.validator = load_validator()
         cls.records = fresh_records()
 
-    def test_sixteen_records_two_cases_per_type_per_variant(self):
-        self.assertEqual(len(self.records), 16)
+    def test_expected_record_counts_per_split(self):
+        dev = [r for r in self.records if r["split"] == "development"]
+        con = [r for r in self.records if r["split"] == "confirmatory"]
+        self.assertEqual(len(dev), 16, "8 dev cases x 2 variants")
+        if CON_CASES:
+            self.assertEqual(len(con), 80, "40 confirmatory cases x 2 variants")
         for doc_type in DOCUMENT_TYPES:
-            for variant in VARIANTS:
+            self.assertEqual(
+                sum(1 for r in dev if r["document_type"] == doc_type), 4,
+                f"expected 4 dev records of {doc_type}",
+            )
+            if CON_CASES:
                 self.assertEqual(
-                    sum(
-                        1
-                        for r in self.records
-                        if r["document_type"] == doc_type and r["variant"] == variant
-                    ),
-                    2,
-                    f"expected 2 cases of {doc_type}/{variant}",
+                    sum(1 for r in con if r["document_type"] == doc_type), 20,
+                    f"expected 20 confirmatory records of {doc_type}",
                 )
 
     def test_unique_contract_keys_and_case_ids(self):
@@ -184,11 +193,13 @@ class TestSchemaAndInvariants(unittest.TestCase):
     def test_phones_are_fictional_range(self):
         for r in self.records:
             phone = r["protected_values"]["phone"]
-            self.assertRegex(phone, r"^\+1 202-555-01\d\d$", r["case_id"])
+            pattern = r"^\+1 202-555-01\d\d$" if r["split"] == "development" else r"^\+1 202-555-02\d\d$"
+            self.assertRegex(phone, pattern, r["case_id"])
 
     def test_ids_are_clearly_synthetic(self):
         for r in self.records:
-            self.assertRegex(r["protected_values"]["patient_id"], r"^SYN-D\d\d$", r["case_id"])
+            pattern = r"^SYN-D\d\d$" if r["split"] == "development" else r"^SYN-C\d\d$"
+            self.assertRegex(r["protected_values"]["patient_id"], pattern, r["case_id"])
 
     def test_text_assets_on_disk_match_full_text(self):
         for r in self.records:
@@ -282,8 +293,9 @@ class TestRenderGuarantees(unittest.TestCase):
             self.assertEqual(sha256_file(image_file), r["image_sha256"], r["case_id"])
 
     def test_manifest_records_dimensions_and_counts(self):
-        self.assertEqual(len(self.manifest), 16)
+        self.assertEqual(len(self.manifest), len(self.records))
         for entry in self.manifest:
+            self.assertIn(entry["split"], ("development", "confirmatory"))
             self.assertEqual(entry["image_width"], 900)
             self.assertEqual(entry["image_height"], 1200)
             self.assertTrue(entry["whitespace_equivalent"])
@@ -329,6 +341,39 @@ class TestContractEnforcement(unittest.TestCase):
         spec["body"] = spec["body"] + " Discussed with Maria Delgado."
         with self.assertRaises(ValueError):
             build_record(spec, "C1", "development", load_validator())
+
+
+@unittest.skipUnless(CON_CASES, "confirmatory specs not authored yet")
+class TestConfirmatoryCases(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.records = [r for r in fresh_records() if r["split"] == "confirmatory"]
+
+    def test_ten_cases_per_type_per_variant(self):
+        self.assertEqual(len(self.records), 80)
+        for doc_type in DOCUMENT_TYPES:
+            for variant in VARIANTS:
+                self.assertEqual(
+                    sum(
+                        1
+                        for r in self.records
+                        if r["document_type"] == doc_type and r["variant"] == variant
+                    ),
+                    10,
+                    doc_type,
+                )
+
+    def test_no_collision_with_development(self):
+        dev = [r for r in fresh_records() if r["split"] == "development"]
+        dev_names = {r["protected_values"]["patient_name"] for r in dev}
+        dev_ids = {r["protected_values"]["patient_id"] for r in dev}
+        dev_phones = {r["protected_values"]["phone"] for r in dev}
+        for r in self.records:
+            self.assertNotIn(r["protected_values"]["patient_name"], dev_names, r["case_id"])
+            self.assertNotIn(r["protected_values"]["patient_id"], dev_ids, r["case_id"])
+            self.assertNotIn(r["protected_values"]["phone"], dev_phones, r["case_id"])
+        con_ids = [r["protected_values"]["patient_id"] for r in self.records]
+        self.assertEqual(len(con_ids), len(set(con_ids)))
 
 
 if __name__ == "__main__":

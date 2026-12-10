@@ -1,5 +1,6 @@
 [
   {
+    "split": "development",
     "case_id": "DEV-001",
     "variant": "C0",
     "document_type": "referral",
@@ -17,6 +18,7 @@
     "image_sha256": "b3ad1e903d51b22dd00320227ba53f5f2d044b1d105db1b66c0ce4cfedd4b64e"
   },
   {
+    "split": "development",
     "case_id": "DEV-001",
     "variant": "C1",
     "document_type": "referral",
@@ -34,6 +36,7 @@
     "image_sha256": "f3cab579c8e4a72bff06e665351e5a8dd8f101cdcb6e094e0fa8bfeb91fac57f"
   },
   {
+    "split": "development",
     "case_id": "DEV-002",
     "variant": "C0",
     "document_type": "referral",
@@ -51,6 +54,7 @@
     "image_sha256": "3900b20b48c1d0c9f87468bea37c8e44c659678a26b5532f1d6e01ded1d470d4"
   },
   {
+    "split": "development",
     "case_id": "DEV-002",
     "variant": "C1",
     "document_type": "referral",
@@ -68,6 +72,7 @@
     "image_sha256": "6b0bd042a0db4844fc11ac0eb6672627266b0c74fc36d32dba6901109e5e52d1"
   },
   {
+    "split": "development",
     "case_id": "DEV-003",
     "variant": "C0",
     "document_type": "handover",
@@ -85,6 +90,7 @@
     "image_sha256": "f40a46a611baa97071194b1eafa77fe2239a83e36f7654cbc39b9f953a8e95a9"
   },
   {
+    "split": "development",
     "case_id": "DEV-003",
     "variant": "C1",
     "document_type": "handover",
@@ -102,6 +108,7 @@
     "image_sha256": "3fd862d1ca8c7d156cf6ede905802af2ce187d840732e67b89ecfdc90ebc8f7e"
   },
   {
+    "split": "development",
     "case_id": "DEV-004",
     "variant": "C0",
     "document_type": "handover",
@@ -119,6 +126,7 @@
     "image_sha256": "3970eb1509d2112eb04fc0c5f3986d93392e9b77172e70b7254ce4f39192bf0a"
   },
   {
+    "split": "development",
     "case_id": "DEV-004",
     "variant": "C1",
     "document_type": "handover",
@@ -136,6 +144,7 @@
     "image_sha256": "a3548ac466da35d8a79a8b2f439662866a2e17035c5b9e0452443681ac7a84da"
   },
   {
+    "split": "development",
     "case_id": "DEV-005",
     "variant": "C0",
     "document_type": "discharge_summary",
@@ -153,6 +162,7 @@
     "image_sha256": "4bf6e82b2327a1c438ae3c76320487339c8dd982fc60cf466b53ec475c4f685c"
   },
   {
+    "split": "development",
     "case_id": "DEV-005",
     "variant": "C1",
     "document_type": "discharge_summary",
@@ -170,6 +180,7 @@
     "image_sha256": "e60bf313d2719e49492c6edb1092c8c2f86c9643a877b5315cf88d9153e985af"
   },
   {
+    "split": "development",
     "case_id": "DEV-006",
     "variant": "C0",
     "document_type": "discharge_summary",
@@ -187,6 +198,7 @@
     "image_sha256": "4a80bed2dd66be28d6733e8045e4752f5c7907f6126a301eba98616f2116f5c1"
   },
   {
+    "split": "development",
     "case_id": "DEV-006",
     "variant": "C1",
     "document_type": "discharge_summary",
@@ -204,6 +216,7 @@
     "image_sha256": "7b8ed56d5cbb14bb73352134a96b35abdf33fe7f702e4b0d8fc6b39a8c3e153e"
   },
   {
+    "split": "development",
     "case_id": "DEV-007",
     "variant": "C0",
     "document_type": "clinical_examination_report",
@@ -221,6 +234,7 @@
     "image_sha256": "f34998f3245e34026e20559cf3a859e92c4d97fe5c9a24edea63ab1cbe0babc2"
   },
   {
+    "split": "development",
     "case_id": "DEV-007",
     "variant": "C1",
     "document_type": "clinical_examination_report",
@@ -238,6 +252,7 @@
     "image_sha256": "9102c5526c3c1b89045475294ad58881bd61a67fa2235a36afda0dbcd1561d5e"
   },
   {
+    "split": "development",
     "case_id": "DEV-008",
     "variant": "C0",
     "document_type": "clinical_examination_report",
@@ -255,6 +270,7 @@
     "image_sha256": "d4216c72563037a7fa0d57c7f75901bbacef9c11c589450ac44db9af32bc7196"
   },
   {
+    "split": "development",
     "case_id": "DEV-008",
     "variant": "C1",
     "document_type": "clinical_examination_report",
