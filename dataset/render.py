@@ -24,10 +24,20 @@ from PIL import Image, ImageDraw, ImageFont
 from dataset.builders import sha256_file
 
 FONT_CANDIDATES = [
+    # Windows (primary dev platform; order fixed so outputs stay byte-identical)
     Path(r"C:\Windows\Fonts\consola.ttf"),
     Path(r"C:\Windows\Fonts\cour.ttf"),
     Path(r"C:\Windows\Fonts\arial.ttf"),
     Path(r"C:\Windows\Fonts\segoeui.ttf"),
+    # Linux (B's CI: data-integrity tests must pass without Windows fonts;
+    # re-render determinism tests are skipped when no font is available)
+    Path("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"),
+    Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
+    Path("/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf"),
+    Path("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"),
+    # macOS
+    Path("/System/Library/Fonts/Courier New.ttf"),
+    Path("/Library/Fonts/Arial.ttf"),
 ]
 
 FONT_SIZE = 20

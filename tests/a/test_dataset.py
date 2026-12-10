@@ -33,6 +33,7 @@ from dataset.builders import (  # noqa: E402
 from dataset.case_specs import CASES  # noqa: E402
 from dataset.render import (  # noqa: E402
     MAX_CHARS,
+    pick_font,
     render_png,
     whitespace_normalized,
     wrap_text,
@@ -43,16 +44,23 @@ VARIANTS = ["C0", "C1"]
 
 
 def fresh_records():
-    """Mirror dataset/generate.py (without touching the JSONL): re-rendering
-    the PNGs also proves renderer determinism via the image_sha256 comparison."""
+    """Mirror dataset/generate.py (without touching the JSONL).
+
+    On platforms with a usable font, re-rendering the PNGs also proves
+    renderer determinism via the image_sha256 comparison. On platforms
+    without one (e.g. Linux CI), the committed images are hashed instead, so
+    data-integrity tests still run — renderer tests are separate/skipped.
+    """
     validator = load_validator()
     records = []
     for spec in CASES:
         for variant in VARIANTS:
             record = build_record(spec, variant, "development", validator)
             image_file = ROOT / record["image_path"]
-            render_png(record["full_text"], image_file)
-            record["image_sha256"] = sha256_file(image_file)
+            if pick_font() is not None:
+                render_png(record["full_text"], image_file)
+            if image_file.exists():
+                record["image_sha256"] = sha256_file(image_file)
             validator.validate(record)
             records.append(record)
     return records
@@ -265,6 +273,13 @@ class TestRenderGuarantees(unittest.TestCase):
             self.assertGreater(
                 len(c1[case_id]["full_text"]), len(c0[case_id]["full_text"]), case_id
             )
+
+    @unittest.skipUnless(pick_font() is not None, "no usable font on this platform (renderer test)")
+    def test_rerender_is_byte_identical(self):
+        for r in self.records:
+            image_file = ROOT / r["image_path"]
+            render_png(r["full_text"], image_file)
+            self.assertEqual(sha256_file(image_file), r["image_sha256"], r["case_id"])
 
     def test_manifest_records_dimensions_and_counts(self):
         self.assertEqual(len(self.manifest), 16)
