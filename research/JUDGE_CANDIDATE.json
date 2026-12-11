@@ -1,0 +1,30 @@
+{
+  "status": "proposed",
+  "model_id": "google/gemini-2.5-flash-lite",
+  "provider_candidate": "Google AI Studio",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "allow_fallbacks": false,
+  "pilot_records": 5,
+  "pilot_split": "development",
+  "input_price_per_million_usd": 0.1,
+  "output_price_per_million_usd": 0.4,
+  "pricing_verified_live": true,
+  "confirmatory_n": 40,
+  "joint_approval": false,
+  "approved_for_execution": false,
+  "metadata_verified_on": "2026-12-11",
+  "context_length": 1048576,
+  "provider_max_completion_tokens": 65535,
+  "structured_outputs_supported": true,
+  "response_format_supported": true,
+  "temperature_supported": true,
+  "seed_supported": true,
+  "endpoint_candidate": "google-ai-studio",
+  "flex_alternative": {
+    "endpoint": "google-ai-studio/flex",
+    "input_price_per_million_usd": 0.05,
+    "output_price_per_million_usd": 0.2
+  },
+  "capability_pilot_completed": false
+}
