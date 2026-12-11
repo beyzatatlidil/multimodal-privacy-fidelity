@@ -15,3 +15,49 @@ python tests/validate_contract.py
 Windows PowerShell activation: `.venv\Scripts\Activate.ps1` (use `py -3 -m venv .venv` if needed). A may use a separate Pillow dependency file; B may add NumPy, pandas, SciPy, matplotlib and scikit-learn in a separate requirements file. Pin tested versions before collection. No live API calls are made by the validator.
 
 A owns dataset/ and experiments/; B owns evaluation/, analysis/ and dashboard/. Both own shared/ and research/ via reviewed pull requests. Avoid editing the other's modules. Main is protected by convention: use feature branches and peer review. No secrets, patient records or private keys in repository. Revoke the previously exposed API key, use independent fresh keys from environment, and coordinate one combined budget ledger. The source records are synthetic only.
+
+## Evaluation and Analysis — Development Status
+
+Updated: 2026-12-12
+
+### Implemented
+- Clinical fidelity and privacy scoring
+- Structured annotation and evidence validation
+- Blinded evaluation packages
+- Reliability and agreement analysis
+- Statistical hypothesis testing
+- Factorial contrasts and effect estimation
+- Direct Gemini Judge integration
+- Controlled batch evaluation workflow
+- Preliminary visualization and reporting
+
+### Validation
+- 612 automated tests passed.
+- 36 development requests prepared and verified.
+- Five Gemini pilot requests completed successfully.
+- 36 AI-generated annotation drafts technically validated.
+- Three preliminary development figures generated.
+
+### Reproducibility
+
+Run automated tests:
+    python -m pytest -q
+
+Prepare offline evaluation requests:
+    python -m tools.prepare_gemini_batch
+
+Validate batch configuration without API calls:
+    python -m tools.run_gemini_batch
+
+### Remaining Research Tasks
+- Complete confirmatory experiments (N=40).
+- Complete independent human validation.
+- Finalize evaluation protocol and execution approval.
+- Execute batch Judge evaluation.
+- Resolve annotation disagreements.
+- Produce final statistical results, thesis and presentation.
+
+### Scientific Limitations
+Development results are preliminary.
+AI-generated annotations are not independent human judgments.
+Confirmatory analysis remains locked pending validation.
