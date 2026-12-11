@@ -223,3 +223,46 @@ Final evaluation freeze: PENDING
 
 Methodological delegation does not constitute
 completed scientific validation.
+
+## 16. Direct Gemini API alternative
+
+Date: 2026-12-12
+
+Previous candidate: Gemini 2.5 Flash-Lite via OpenRouter.
+New candidate: Gemini 3.5 Flash-Lite via direct Gemini API.
+
+Model ID: gemini-3.5-flash-lite
+Reported model version: 3.5-flash-lite-07-2026
+Temperature: 0
+Max output tokens: 8192
+Thinking level: MINIMAL
+Structured output: JSON Schema
+Automatic retries: disabled
+
+Observed free-tier limits:
+- RPM: 15
+- TPM: 250000
+- RPD: 500
+
+Reason for change:
+Reduce research expenditure without reducing
+the planned confirmatory sample size.
+
+A simple synthetic structured-output connectivity
+test completed successfully with 27 total tokens.
+
+Five development pilot requests were converted
+and locally validated.
+
+Original OpenRouter requests remain preserved.
+
+Full judge schema compatibility: PENDING
+Scientific judge validation: PENDING
+Gemini pilot execution approval: PENDING
+Evaluation freeze: PENDING
+
+Confirmatory target: N=40
+Target API expenditure: USD 0.00
+
+Free-tier quotas and model availability may change.
+MINIMAL thinking is not equivalent to disabled reasoning.
