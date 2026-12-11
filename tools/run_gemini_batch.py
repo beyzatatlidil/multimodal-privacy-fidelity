@@ -94,5 +94,5 @@ for item in manifest["requests"]:
         time.sleep(6)
 
     except Exception as exc:
-        print("STOP:", eid, type(exc).__name__)
+        print("STOP:", eid, type(exc).__name__, str(exc))
         break
