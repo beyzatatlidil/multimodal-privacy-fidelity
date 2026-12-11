@@ -200,3 +200,26 @@ Revision date: 2026-12-12
 Revision status: PROPOSED
 Joint approval: PENDING
 Evaluation freeze: PENDING
+
+## 15. Researcher A methodological delegation
+
+Date: 2026-12-12
+
+Researcher A agreed to delegate evaluation methodology
+decisions to Researcher B, as reported by Researcher B.
+
+Researcher B will document methodological decisions,
+development calibration and any subsequent revisions.
+
+Methodological delegation: ACCEPTED
+Development calibration: AUTHORIZED
+Confirmatory target: N=40
+
+Paid execution and budget authorization must be
+recorded explicitly before API execution.
+
+Scientific validation: PENDING
+Final evaluation freeze: PENDING
+
+Methodological delegation does not constitute
+completed scientific validation.
