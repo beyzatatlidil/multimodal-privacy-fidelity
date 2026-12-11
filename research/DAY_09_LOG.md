@@ -157,3 +157,51 @@ No confirmatory statistical conclusions are claimed.
 - Begin independent development annotations.
 - Assess inter-annotator agreement.
 - Prepare the confirmatory evaluation workflow.
+
+## 11. Follow-up Verification — 2026-12-11
+
+- Full regression suite: 566 passed.
+- Regression execution time: 27.15 seconds.
+- Browser-level integration coverage expanded.
+- Stale validation invalidation tested.
+- Backup and restore tested.
+- Independent submissions tested.
+- Strict import and provenance tested.
+- Synthetic inter-annotator comparison tested.
+- Git whitespace checks passed.
+
+### Updated Development Audit
+
+Source experiment commit: 690ee9d
+
+- Total attempts: 663
+- Logical keys: 448
+- Valid logical keys: 426
+- Unresolved logical keys: 22
+- Valid coverage: 95.09%
+- Missing text records: 18
+- Missing image records: 4
+- All unresolved keys belong to Qwen D0.
+
+### Evaluation Freeze
+
+Prepared research/EVALUATION_FREEZE_PROPOSAL.md.
+
+Status: PROPOSED — Joint approval pending.
+
+Technical annotation infrastructure is ready
+for controlled development annotation.
+
+Real human agreement and judge agreement
+have not yet been measured.
+
+Confirmatory execution remains unauthorized.
+
+### Next Checkpoint
+
+- Commit and push remaining local changes.
+- Obtain joint annotation protocol approval.
+- Resolve differential development missingness.
+- Begin independent development annotation.
+- Measure human and judge agreement.
+- Finalize feasibility and confirmatory freeze.
