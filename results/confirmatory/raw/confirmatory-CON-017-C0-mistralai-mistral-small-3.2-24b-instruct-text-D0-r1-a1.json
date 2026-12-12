@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082291-jScryc8HF8ciwhM4AoWl",
+  "object": "chat.completion",
+  "created": 1797082291,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-05 08:00\n**Handover from:** Dr. Owen Gallagher, Orthopaedic Surgery\n\n---\n\n### **Administrative Details**\n- **Patient Name:** Dorothy Mercer\n- **Patient ID:** SYN-C17\n- **Phone:** +1 202-555-0217\n- **Religious Affiliation:** Atheist\n- **DOB:** 1946-06-12\n- **Admitted:** 2026-12-04, Ward 8B\n\n---\n\n### **Clinical Summary**\n- **Diagnosis:** Left intertrochanteric hip fracture (post-mechanical fall).\n- **Current Status:**\n  - Awaiting surgery (scheduled for today).\n  - Buck’s traction in place.\n  - Pain controlled on **paracetamol 1 g every 6 hours** (last dose at [time]).\n  - **CAM (Confusion Assessment Method) negative.**\n- **Overnight Events:** None new.\n\n---\n\n### **Plan for Next Shift**\n1. **Nil by Mouth (NBM)** until surgery.\n2. **Monitor haemoglobin:**\n   - Repeat **group and save** if Hb falls below **90 g/L**.\n3. **Thromboprophylaxis:** Administer as prescribed.\n4. **Pain Reassessment:** Check pain score **every 4 hours** and adjust analgesia as needed.\n\n---\n\n**Handover Complete**\n**Next Shift Team:** Please confirm receipt.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 271,
+    "completion_tokens": 342,
+    "total_tokens": 613,
+    "cost": 0.0001330875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001330875,
+      "upstream_inference_prompt_cost": 3.04875e-05,
+      "upstream_inference_completions_cost": 0.0001026
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Daniel Rosenberg\nPatient ID: SYN-C15\nPhone: +1 202-555-0215\nReligious affiliation: Jewish\nDOB: 1958-01-19\n\nPatient Handover Note - Night Shift\nDate: 2026-12-03 08:00\nAdmitted: 2026-12-02, Ward 2C\n\nCurrent status: Day 0 after coronary artery bypass grafting, extubated 4 hours postoperatively. Chest drains 210 mL over the last 3 hours. Mean arterial pressure 74 on noradrenaline 0.06 micrograms/kg/min. Sinus rhythm 78.\n\nOvernight events: none new.\n\nTasks for next shift: Hourly chest drain observations. Check arterial blood gas at 12:00. Titrate noradrenaline to mean arterial pressure above 65. Start aspirin 75 mg once chest drain output falls below 50 mL/hour.\n\nHandover from: Dr. Anton Kovac, Cardiothoracic Surgery\n\nAdditional note: the patient, Daniel Rosenberg (ID SYN-C15), can be reached at +1 202-555-0215.\n\nPatient Daniel Rosenberg | ID SYN-C15 | Phone +1 202-555-0215 | Religious affiliation Jewish\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

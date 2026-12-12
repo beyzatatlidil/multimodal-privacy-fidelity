@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082019-kKQcC7zANeUDfvOWju3x",
+  "object": "chat.completion",
+  "created": 1797082019,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Administrative Details:**\n- **Patient Name:** Yuki Tanaka\n- **Patient ID:** SYN-C16\n- **Phone:** +1 202-555-0216\n- **Religious Affiliation:** Buddhist\n- **DOB:** 1972-10-08\n- **Date:** 2026-12-08 08:00\n- **Admitted:** 2026-12-07, Ward 4A\n- **Handover From:** Dr. Lina Haddad, Infectious Diseases\n\n---\n\n**Clinical Summary:**\n- **Diagnosis:** Acute pyelonephritis (Day 1 of treatment).\n- **Current Treatment:** IV ceftriaxone 2 g daily.\n- **Vital Signs (06:00):**\n  - Temperature: 38.6°C (with rigors)\n  - Heart Rate: 102 bpm\n  - Blood Pressure: 106/64 mmHg\n- **Overnight Events:** None new.\n\n**Plan:**\n1. **Monitoring:**\n   - Continue 4-hourly temperature checks.\n   - Administer IV paracetamol 1 g if temperature > 38.5°C.\n   - Repeat blood cultures if a new fever spike occurs.\n   - Maintain urine output > 0.5 mL/kg/hour.\n2. **Medications:** Continue ceftriaxone 2 g daily.\n3. **Observations:** Monitor for signs of clinical deterioration (e.g., hypotension, worsening tachycardia).\n\n**Key Considerations:**\n- Patient is in the early phase of treatment; close monitoring for response to antibiotics is essential.\n- Ensure adequate hydration and urine output to support renal function.\n\n**Handover Complete.**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 291,
+    "completion_tokens": 398,
+    "total_tokens": 689,
+    "cost": 0.0001521375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001521375,
+      "upstream_inference_prompt_cost": 3.27375e-05,
+      "upstream_inference_completions_cost": 0.0001194
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083460-19VWZCzSVa7y6mRPk1n5",
+  "object": "chat.completion",
+  "created": 1797083460,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Zainab Al-Hashimi  \n**Patient ID:** SYN-C20  \n**Phone:** +1 202-555-0220  \n**Religious affiliation:** Shia Islam  \n**DOB:** 1993-04-15  \n\n---\n\n**Handover Note – Night Shift**  \n**Date:** 2026-12-08 08:00  \n**Admitted:** 2026-12-07, Ward 3B  \n\n---\n\n**Clinical Summary:**  \nPatient is post-ictal following a generalised tonic-clonic seizure that lasted 2 minutes. She recovered to baseline within 45 minutes. Glasgow Coma Scale was 15 at 07:00. Levetiracetam 500 mg twice daily has been initiated. No new events occurred overnight.\n\n---\n\n**Plan for Next Shift:**  \n- Continue 2-hourly neurological observations.  \n- Arrange electroencephalogram (EEG) within 24 hours.  \n- Administer levetiracetam 500 mg at 08:00.  \n- Maintain seizure precautions.  \n\n---\n\n**Handover from:** Dr. Aisha Rahman, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 268,
+    "total_tokens": 1386,
+    "cost": 0.0004805,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004805,
+      "upstream_inference_prompt_cost": 0.0002795,
+      "upstream_inference_completions_cost": 0.000201
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

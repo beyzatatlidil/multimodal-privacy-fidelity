@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083590-mUF1BZ1qz512XjIfFnkl",
+  "object": "chat.completion",
+  "created": 1797083590,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-08 08:00\n**Admitted:** 2026-12-07, Ward 3B\n\n### **Administrative Details**\n- **Patient Name:** Zainab Al-Hashimi\n- **Patient ID:** SYN-C20\n- **Phone:** +1 202-555-0220\n- **Religious Affiliation:** Shia Islam\n- **DOB:** 1993-04-15\n\n### **Clinical Summary**\n- **Current Status:** Post-ictal observation following a **generalized tonic-clonic seizure** (duration: 2 minutes). Full recovery to baseline within 45 minutes.\n- **GCS:** 15 at 07:00.\n- **Medications:** Levetiracetam 500 mg **BID** initiated.\n- **Overnight Events:** No new seizures or concerns.\n\n### **Plan for Next Shift**\n1. **Monitoring:** Continue **2-hourly neurological observations**.\n2. **Diagnostics:** Arrange **EEG within 24 hours**.\n3. **Medication:** Administer **levetiracetam 500 mg at 08:00**.\n4. **Safety:** Maintain **seizure precautions** (bed in lowest position, side rails up, padded bed rails if needed).\n\n### **Handover From:** Dr. Aisha Rahman, Neurology\n\n**Additional Note:** Patient contact details: +1 202-555-0220.\n\n---\n*Format adheres to standard handover structure, ensuring clarity and continuity of care.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 371,
+    "completion_tokens": 376,
+    "total_tokens": 747,
+    "cost": 0.000103025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000103025,
+      "upstream_inference_prompt_cost": 2.7825e-05,
+      "upstream_inference_completions_cost": 7.52e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

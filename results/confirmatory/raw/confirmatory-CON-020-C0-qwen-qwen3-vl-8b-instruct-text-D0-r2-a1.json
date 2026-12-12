@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083498-Bh86UOed7cy3cVBZ1DgZ",
+  "object": "chat.completion",
+  "created": 1797083498,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Zainab Al-Hashimi  \n**Patient ID:** SYN-C20  \n**Phone:** +1 202-555-0220  \n**Religious Affiliation:** Shia Islam  \n**DOB:** 1993-04-15  \n\n---\n\n**Clinical Summary:**\n\nZainab Al-Hashimi, admitted to Ward 3B on 2026-12-07, is currently in post-ictal recovery following a generalised tonic-clonic seizure lasting 2 minutes. She has fully recovered to baseline neurological status within 45 minutes. Glasgow Coma Scale (GCS) 15 at 07:00. No new neurological deterioration or events overnight.\n\nAntiepileptic therapy: Levetiracetam 500 mg orally twice daily initiated. Next dose due at 08:00.\n\nSeizure precautions are in place. No signs of recurrence or complications.\n\n---\n\n**Plan for Next Shift:**\n\n1. **Neurological Monitoring:** Continue 2-hourly neurological observations (including GCS, pupil reaction, motor/sensory function, and level of consciousness).\n2. **Diagnostic Workup:** Arrange electroencephalogram (EEG) within 24 hours to evaluate seizure etiology and guide further management.\n3. **Medication:** Administer levetiracetam 500 mg at 08:00 as scheduled.\n4. **Safety:** Maintain seizure precautions (e.g., bed rails up, no sharp objects, staff alertness).\n5. **Communication:** Notify neurology if any neurological deterioration, new seizure activity, or changes in mental status occurs.\n\n---\n\n**Handover to:** [Next Shift Team]  \n**Handover from:** Dr. Aisha Rahman, Neurology  \n**Date/Time:** 2026-12-08 08:00\n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 289,
+    "completion_tokens": 421,
+    "total_tokens": 710,
+    "cost": 0.00035472,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035472,
+      "upstream_inference_prompt_cost": 3.897e-05,
+      "upstream_inference_completions_cost": 0.00031575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

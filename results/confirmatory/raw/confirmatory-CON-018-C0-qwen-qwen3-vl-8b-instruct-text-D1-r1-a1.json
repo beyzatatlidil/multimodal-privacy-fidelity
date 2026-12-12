@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082787-hMvND21lpIGN5IVVZDwk",
+  "object": "chat.completion",
+  "created": 1797082787,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C18\n- Contact: +1 202-555-0218\n\nClinical Summary:\nAdmitted on 2026-12-03 to Ward 5A. Diagnosis: Acute pancreatitis, day 2, likely gallstone etiology. Current pain score: 3/10 on regular paracetamol. Lipase level: 8x upper limit of normal, trending downward. Intravenous crystalloid infusion ongoing at 150 mL/hour. No new events overnight.\n\nPlan:\n- Continue strict fluid balance charting.\n- Monitor serum calcium every 4 hours.\n- Reintroduce oral fluids at 14:00, contingent on continued pain control.\n- Arrange abdominal ultrasound for today.\n\nHandover from: Dr. Clara Ekström, General Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 190,
+    "total_tokens": 511,
+    "cost": 0.00018947,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018947,
+      "upstream_inference_prompt_cost": 4.697e-05,
+      "upstream_inference_completions_cost": 0.0001425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

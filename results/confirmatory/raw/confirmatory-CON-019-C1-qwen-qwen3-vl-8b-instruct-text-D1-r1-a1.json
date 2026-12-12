@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083344-CfAqvDTKKixuKQcrOS2s",
+  "object": "chat.completion",
+  "created": 1797083344,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: Brigid O'Sullivan  \nPatient ID: SYN-C19  \nPhone: +1 202-555-0219  \nReligious affiliation: Catholic\n\n—\n\nClinical Summary:  \nAdmitted on 2026-12-05 to Ward 9A for treatment of urinary tract infection. On day 2 of treatment, patient is experiencing hyperactive delirium. Agitation has responded to verbal de-escalation. 4AT score was 6 at 06:00. Intravenous fluids are being administered at 80 mL/hour. No new events occurred overnight.\n\nPlan:  \n- Continue one-to-one observation.  \n- Repeat 4AT assessment at 12:00.  \n- Encourage oral intake during meals.  \n- Avoid benzodiazepines unless there is an imminent safety risk requiring sedation.\n\nHandover from: Dr. Roisin Byrne, Geriatric Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 200,
+    "total_tokens": 588,
+    "cost": 0.0002054,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002054,
+      "upstream_inference_prompt_cost": 5.54e-05,
+      "upstream_inference_completions_cost": 0.00015
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

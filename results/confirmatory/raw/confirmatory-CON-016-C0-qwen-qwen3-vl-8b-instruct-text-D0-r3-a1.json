@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082089-ZRVoClIvCdYfBwldg9Vv",
+  "object": "chat.completion",
+  "created": 1797082089,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**  \n**Date:** 2026-12-08 08:00  \n**Admitted:** 2026-12-07, Ward 4A  \n\n---\n\n**Patient Identification**  \nName: Yuki Tanaka  \nPatient ID: SYN-C16  \nPhone: +1 202-555-0216  \nReligious Affiliation: Buddhist  \nDOB: 1972-10-08  \n\n---\n\n**Clinical Summary**  \nYuki Tanaka, 53-year-old female, admitted with acute pyelonephritis. Currently on day 1 of IV ceftriaxone 2 g daily.  \n- **Vitals at 06:00:** Temp 38.6°C with rigors, HR 102, BP 106/64.  \n- **No new overnight events.**  \n- **Blood cultures** drawn on admission; repeat if new fever spike occurs.  \n- **Urine output** maintained above 0.5 mL/kg/hour.  \n- **Religious preference:** Buddhist — consider spiritual support if needed.  \n\n---\n\n**Plan for Next Shift**  \n1. **Temperature Monitoring:** Continue 4-hourly.  \n2. **Antipyretic:** Administer IV paracetamol 1 g if temp >38.5°C.  \n3. **Repeat Blood Cultures:** If new fever spike (>38.5°C) occurs.  \n4. **Urine Output:** Ensure sustained >0.5 mL/kg/hour.  \n5. **Notify:** Report any deterioration (e.g., persistent fever, hypotension, altered mental status) to Infectious Diseases.  \n\n**Handover from:** Dr. Lina Haddad, Infectious Diseases  \n**Handover to:** [Next Shift Provider Name]  \n\n---  \n*Note: Patient is stable but febrile; close monitoring for response to antibiotics and signs of sepsis.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 295,
+    "completion_tokens": 431,
+    "total_tokens": 726,
+    "cost": 0.00036372,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036372,
+      "upstream_inference_prompt_cost": 4.047e-05,
+      "upstream_inference_completions_cost": 0.00032325
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082343-McfhkSr5xewR98Hc4dL9",
+  "object": "chat.completion",
+  "created": 1797082343,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Dorothy Mercer  \n**Patient ID:** SYN-C17  \n**Phone:** +1 202-555-0217  \n**Religious affiliation:** Atheist  \n**DOB:** 1946-06-12  \n\n---\n\n**Handover Note – Night Shift**  \n**Date:** 2026-12-05 08:00  \n**Admitted:** 2026-12-04, Ward 8B  \n\n---\n\n**Current Status:**  \n- Left intertrochanteric hip fracture following a mechanical fall.  \n- Awaiting surgery later today.  \n- Buck’s traction in place.  \n- Pain controlled with paracetamol 1 g every 6 hours.  \n- Confusion Assessment Method (CAM) negative — no signs of delirium.  \n\n**Overnight Events:**  \n- No new events or changes in condition.  \n\n---\n\n**Tasks for Next Shift:**  \n1. Maintain nil by mouth (NBM) status until theatre.  \n2. Repeat blood group and save if haemoglobin falls below 90 g/L.  \n3. Administer thromboprophylaxis as prescribed.  \n4. Reassess pain score every 4 hours.  \n\n---\n\n**Handover from:** Dr. Owen Gallagher, Orthopaedic Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 284,
+    "total_tokens": 1402,
+    "cost": 0.0004925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004925,
+      "upstream_inference_prompt_cost": 0.0002795,
+      "upstream_inference_completions_cost": 0.000213
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

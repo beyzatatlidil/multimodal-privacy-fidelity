@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082438-jvYwtuLXeBFSSRPzIFRR",
+  "object": "chat.completion",
+  "created": 1797082438,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**PATIENT HANDOVER NOTE – NIGHT SHIFT**\n\n**Patient Name:** Dorothy Mercer  \n**Patient ID:** SYN-C17  \n**Phone:** +1 202-555-0217  \n**Religious Affiliation:** Atheist  \n**DOB:** 1946-06-12  \n\n---\n\n**CLINICAL SUMMARY:**\n\nDorothy Mercer, 80-year-old female, admitted 04-Dec-2026 to Ward 8B following a mechanical fall resulting in a left intertrochanteric hip fracture. Currently awaiting surgery scheduled for today. Buck’s traction is in situ. Pain is controlled with paracetamol 1g q6h. Confusion Assessment Method (CAM) is negative — no signs of delirium.\n\nNo new clinical events overnight.\n\n---\n\n**PLAN FOR NEXT SHIFT:**\n\n1. **Pre-operative Preparation:**  \n   - Maintain nil by mouth status until theatre.  \n   - Monitor and document fluid balance.  \n   - Prepare for theatre transfer as per surgical schedule.\n\n2. **Laboratory Monitoring:**  \n   - Repeat group and save blood if haemoglobin falls below 90 g/L.  \n   - Monitor haemoglobin trend and report any decline.\n\n3. **Thromboprophylaxis:**  \n   - Administer as prescribed (e.g., low molecular weight heparin or fondaparinux) per protocol.  \n   - Ensure no contraindications (e.g., bleeding risk, renal function).\n\n4. **Pain Management:**  \n   - Reassess pain score every 4 hours.  \n   - Adjust analgesia as needed — current regimen (paracetamol 1g q6h) is effective but monitor for breakthrough pain.\n\n5. **General Care:**  \n   - Maintain Buck’s traction — ensure alignment and comfort.  \n   - Monitor for signs of compartment syndrome or neurovascular compromise.  \n   - Encourage passive range of motion (if tolerated) to prevent contractures.  \n   - Document all vital signs, intake/output, and any changes in mental status.\n\n---\n\n**HANDOVER TO:** [Next Shift Team]  \n**HANDOVER FROM:** Dr. Owen Gallagher, Orthopaedic Surgery  \n**DATE/TIME:** 2026-12-05 08:00  \n**WARD:** 8B\n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 271,
+    "completion_tokens": 500,
+    "total_tokens": 771,
+    "cost": 0.00040947,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040947,
+      "upstream_inference_prompt_cost": 3.447e-05,
+      "upstream_inference_completions_cost": 0.000375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

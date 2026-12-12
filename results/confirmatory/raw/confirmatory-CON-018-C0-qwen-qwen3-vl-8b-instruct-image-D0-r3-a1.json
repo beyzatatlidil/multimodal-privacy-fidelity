@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082721-yH8k4xtJxnIbhria56ce",
+  "object": "chat.completion",
+  "created": 1797082721,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Rajinder Kaur  \n**Patient ID:** SYN-C18  \n**Phone:** +1 202-555-0218  \n**Religious affiliation:** Sikh  \n**DOB:** 1965-02-28  \n\n---\n\n**Patient Handover Note – Night Shift**  \n**Date:** 2026-12-04 08:00  \n**Admitted:** 2026-12-03, Ward 5A  \n\n---\n\n**Current Status:**  \nAcute pancreatitis, day 2, likely gallstone aetiology.  \n- Pain score: 3/10 on regular paracetamol.  \n- Lipase: 8x upper limit of normal, trending downward.  \n- Intravenous crystalloid infusion: 150 mL/hour.  \n- No new overnight events reported.  \n\n---\n\n**Plan for Next Shift:**  \n1. Continue strict fluid balance charting.  \n2. Monitor 4-hourly serum calcium levels.  \n3. Reintroduce oral fluids at 14:00 if pain remains controlled.  \n4. Arrange abdominal ultrasound for today.  \n\n---\n\n**Handover from:** Dr. Clara Ekström, General Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 267,
+    "total_tokens": 1385,
+    "cost": 0.00033831,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033831,
+      "upstream_inference_prompt_cost": 0.00013806,
+      "upstream_inference_completions_cost": 0.00020025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

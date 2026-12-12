@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083547-WwgtESQaAzL0U2aNJ46c",
+  "object": "chat.completion",
+  "created": 1797083547,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n\n**Patient Name:** Zainab Al-Hashimi\n**Patient ID:** SYN-C20\n**Phone:** +1 202-555-0220\n**Religious affiliation:** Shia Islam\n**DOB:** 1993-04-15\n\n**Date:** 2026-12-08 08:00\n**Admitted:** 2026-12-07, Ward 3B\n\n**Current Status:**\n- Post-ictal observation after a generalised tonic-clonic seizure lasting 2 minutes.\n- Recovery to baseline within 45 minutes.\n- Glasgow Coma Scale 15 at 07:00.\n- Levetiracetam 500 mg twice daily started.\n\n**Overnight Events:**\n- None new.\n\n**Tasks for Next Shift:**\n- Continue 2-hourly neurological observations.\n- Arrange electroencephalogram within 24 hours.\n- Administer levetiracetam 500 mg at 08:00.\n- Seizure precautions in place.\n\n**Handover From:** Dr. Aisha Rahman, Neurology\n\n**Additional Note:**\n- The patient, Zainab Al-Hashimi (ID SYN-C20), can be reached at +1 202-555-0220.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1510,
+    "completion_tokens": 308,
+    "total_tokens": 1818,
+    "cost": 0.000262275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000262275,
+      "upstream_inference_prompt_cost": 0.000169875,
+      "upstream_inference_completions_cost": 9.24e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082212-byx4KBJloZ4HbYJHXndK",
+  "object": "chat.completion",
+  "created": 1797082212,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nCurrent Status: Acute pyelonephritis on day 1 of intravenous ceftriaxone 2 g daily. Temperature 38.6°C at 06:00 with rigors. Heart rate 102 bpm. Blood pressure 106/64 mmHg.\n\nOvernight Events: None new.\n\nTasks for Next Shift:\n- Continue 4-hourly temperature monitoring.\n- Administer paracetamol 1 g intravenously if temperature exceeds 38.5°C.\n- Repeat blood cultures if a new fever spike occurs.\n- Maintain urine output above 0.5 mL/kg/hour.\n\nHandover From: Dr. Lina Haddad, Infectious Diseases\n\nAdditional Note: The patient can be reached via the provided contact information.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 187,
+    "total_tokens": 1347,
+    "cost": 0.00028049,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028049,
+      "upstream_inference_prompt_cost": 0.00014024,
+      "upstream_inference_completions_cost": 0.00014025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

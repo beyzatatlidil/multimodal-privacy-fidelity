@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082304-1dafCgRWzS4B1XHgcKnP",
+  "object": "chat.completion",
+  "created": 1797082304,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-05 08:00\n\n---\n\n### **Administrative Details**\n- **Patient Name:** Dorothy Mercer\n- **Patient ID:** SYN-C17\n- **Phone:** +1 202-555-0217\n- **Religious Affiliation:** Atheist\n- **DOB:** 1946-06-12\n- **Admitted:** 2026-12-04, Ward 8B\n\n---\n\n### **Clinical Summary**\n- **Diagnosis:** Left intertrochanteric hip fracture (post-mechanical fall).\n- **Current Status:**\n  - Awaiting surgery later today.\n  - Buck’s traction in place.\n  - Pain controlled on **paracetamol 1 g every 6 hours** (last dose at [time]).\n  - **Confusion Assessment Method (CAM) negative** (no delirium).\n- **Overnight Events:** None new.\n\n---\n\n### **Plan for Next Shift**\n1. **Nil by Mouth (NBM)** until surgery.\n2. **Monitor haemoglobin:**\n   - Repeat **group and save** if Hb < 90 g/L.\n3. **Thromboprophylaxis:** Administer as prescribed.\n4. **Pain Management:**\n   - Reassess pain score **every 4 hours**.\n   - Continue paracetamol as needed.\n5. **Preoperative Checks:**\n   - Ensure surgical consent is in place.\n   - Confirm fasting status.\n\n---\n\n**Handover From:** Dr. Owen Gallagher, Orthopaedic Surgery\n\n**Next Handover To:** [Name, Role]\n\n---\n**Notes:**\n- Ensure patient is comfortable and informed about surgery timeline.\n- Monitor for signs of delirium (CAM reassessment if clinically indicated).",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 271,
+    "completion_tokens": 398,
+    "total_tokens": 669,
+    "cost": 9.9925e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.9925e-05,
+      "upstream_inference_prompt_cost": 2.0325e-05,
+      "upstream_inference_completions_cost": 7.96e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

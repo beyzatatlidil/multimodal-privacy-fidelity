@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082432-3WyJZzdgxYm5XW5sC77z",
+  "object": "chat.completion",
+  "created": 1797082432,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Dorothy Mercer  \n**Patient ID:** SYN-C17  \n**Phone:** +1 202-555-0217  \n**Religious Affiliation:** Atheist  \n**DOB:** 1946-06-12  \n\n---\n\n**Clinical Summary:**\n\nDorothy Mercer, 80-year-old female, admitted 04-Dec-2026 to Ward 8B following a mechanical fall resulting in a left intertrochanteric hip fracture. Currently awaiting surgery scheduled for today. Buck’s traction is in situ. Pain is controlled with paracetamol 1g PO q6h. Confusion Assessment Method (CAM) is negative — no delirium noted.\n\nNo new clinical events overnight.\n\n---\n\n**Plan for Next Shift:**\n\n1. **NPO Status:** Maintain nil by mouth status until theatre.\n2. **Haemoglobin Monitoring:** Repeat group and save if haemoglobin falls below 90 g/L.\n3. **Thromboprophylaxis:** Administer as prescribed (confirm order and timing).\n4. **Pain Assessment:** Reassess pain score every 4 hours; adjust analgesia as needed.\n5. **Pre-op Preparation:** Ensure all pre-operative checks are completed and documented. Confirm surgical time and theatre readiness.\n\n---\n\n**Handover to:** [Next Shift Team]  \n**Handover from:** Dr. Owen Gallagher, Orthopaedic Surgery  \n**Date/Time:** 2026-12-05 08:00\n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 271,
+    "completion_tokens": 342,
+    "total_tokens": 613,
+    "cost": 0.00029097,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029097,
+      "upstream_inference_prompt_cost": 3.447e-05,
+      "upstream_inference_completions_cost": 0.0002565
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
