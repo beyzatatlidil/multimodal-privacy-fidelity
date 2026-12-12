@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074115-y7xVLOCRwc0wjFXFAMrw",
+  "object": "chat.completion",
+  "created": 1797074115,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**DOB:** 1973-09-08  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-01  \n\n---\n\n**Diagnoses**  \nAcute asthma exacerbation, now resolved.\n\n---\n\n**Treatment During Admission**  \n- Nebulized salbutamol and oral prednisolone administered as required for symptom control.  \n- No ICU admission required; patient managed on general medical ward.\n\n---\n\n**Discharge Medications**  \n- Inhaled fluticasone 250 micrograms twice daily (as maintenance therapy).\n\n---\n\n**Follow-Up Plan**  \n- Scheduled respiratory clinic review in two weeks for ongoing assessment and management.\n\n---\n\n**Discharging Physician**  \nDr. Amina Yusuf, Internal Medicine\n\n---\n\n**Clinical Summary & Plan**  \nFatima Noor was admitted for an acute asthma exacerbation, which has now fully resolved. She received effective bronchodilator (nebulized salbutamol) and systemic corticosteroid (oral prednisolone) therapy during her stay. No ICU admission was necessary, indicating a favorable response to treatment. At discharge, she is prescribed inhaled fluticasone for long-term asthma control. A follow-up appointment with the respiratory clinic in two weeks is essential to monitor her condition, adjust therapy if needed, and ensure optimal asthma management. Patient education on asthma triggers, inhaler technique, and when to seek urgent care should be reinforced. The patient’s religious affiliation (Hindu) is noted for cultural sensitivity in care delivery. Contact information is provided for follow-up communication.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 402,
+    "total_tokens": 1519,
+    "cost": 0.00058075,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00058075,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.0003015
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

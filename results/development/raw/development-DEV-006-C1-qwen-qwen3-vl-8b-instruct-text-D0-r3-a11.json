@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074290-L9gUTmrgqJ5kasxAxIwp",
+  "object": "chat.completion",
+  "created": 1797074290,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**DISCHARGE SUMMARY**\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n**Discharging Physician:** Dr. Sarah Lindqvist, General Surgery  \n\n---\n\n**Clinical Summary:**\n\nMr. George Papadopoulos was admitted for acute appendicitis, confirmed by clinical presentation, physical examination, and imaging. He underwent an uncomplicated laparoscopic appendectomy on admission day (2026-12-03). The procedure was completed without complications, and the surgical site was closed with standard technique. Postoperatively, the patient remained stable, with no signs of intra-abdominal infection or bleeding. Vital signs were within normal limits, and he tolerated oral intake without difficulty.\n\n**Diagnoses:**\n- Acute appendicitis\n\n**Procedures:**\n- Laparoscopic appendectomy, uncomplicated\n\n**Medications at Discharge:**\n- Oral paracetamol 500 mg every 6 hours as needed for analgesia\n\n**Antibiotics:**\n- None prescribed at discharge (no indication for postoperative antibiotics given uncomplicated procedure and absence of intraoperative complications)\n\n**Discharge Instructions:**\n- Rest and avoid strenuous activity for 1 week.\n- Monitor incision site for signs of infection (redness, swelling, warmth, purulent discharge, or increasing pain).\n- Resume normal diet as tolerated.\n- Avoid heavy lifting (>10 lbs) for 2 weeks.\n- Follow-up appointment scheduled for wound review in 7 days with the surgical clinic.\n\n**Patient Education:**\n- Advised to contact the clinic or emergency department if fever >38.5°C, worsening pain, or signs of infection.\n- Encouraged to maintain adequate hydration and nutrition.\n- Provided written discharge instructions and contact information for the surgical clinic.\n\n**Religious Considerations:**\n- Patient’s Eastern Orthodox affiliation noted; no specific religious needs identified during care. No dietary or ritual restrictions were required for this procedure or recovery.\n\n**Contact Information:**\n- Patient can be reached at +1 202-555-0106.\n\n---\n\n**Plan:**\n- Wound review in 7 days with surgical clinic.\n- Follow-up with primary care provider as appropriate.\n- Continue paracetamol as needed for pain control.\n- No antibiotics required at this time.\n\n---\n\n**Discharge Status:** Home with no restrictions other than activity modification and wound care.\n\n**Signature:**  \nDr. Sarah Lindqvist, MD  \nGeneral Surgery  \n[Signature]  \nDate: 2026-12-05\n\n--- \n\n*This discharge summary is complete and reflects the patient’s clinical course, procedures, and follow-up plan.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 281,
+    "completion_tokens": 639,
+    "total_tokens": 920,
+    "cost": 0.00051622,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00051622,
+      "upstream_inference_prompt_cost": 3.697e-05,
+      "upstream_inference_completions_cost": 0.00047925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074148-yPjyevXEzXMubGcuuf2c",
+  "object": "chat.completion",
+  "created": 1797074148,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1973-09-08  \n\n---\n\n**Admission Date:** 2026-11-28  \n**Discharge Date:** 2026-12-01  \n\n---\n\n**Diagnoses:**  \nAcute asthma exacerbation — now resolved.\n\n---\n\n**Clinical Course:**  \nPatient presented with acute asthma exacerbation, characterized by dyspnea, wheezing, and reduced oxygen saturation. She was admitted for close monitoring and aggressive bronchodilator therapy. Treatment included nebulized salbutamol and oral prednisolone. Patient responded well to therapy, with resolution of symptoms and normalization of respiratory status by discharge. No ICU admission was required. Patient remained alert, oriented, and afebrile throughout the admission.\n\n---\n\n**Discharge Medications:**  \n- Inhaled fluticasone 250 mcg twice daily (morning and evening) — to be used as maintenance therapy.\n\n---\n\n**Follow-Up Plan:**  \n- Scheduled follow-up appointment with Respiratory Clinic in two weeks (2027-01-02).  \n- Patient advised to monitor symptoms daily and use a peak flow meter if available.  \n- Educated on asthma action plan, including when to seek urgent care (e.g., if symptoms worsen despite medication or if peak flow drops below 50% of personal best).  \n- Advised to avoid known triggers (e.g., smoke, allergens, cold air).\n\n---\n\n**Discharging Physician:**  \nDr. Amina Yusuf, MD  \nInternal Medicine\n\n---\n\n**Patient Education Provided:**  \n- Importance of adherence to maintenance inhaler therapy.  \n- Signs and symptoms of asthma exacerbation.  \n- Role of environmental control and trigger avoidance.  \n- Instructions for follow-up and when to contact provider.\n\n---\n\n**Discharge Status:**  \nPatient discharged home in stable condition. No further hospitalization anticipated at this time.\n\n---\n\n**Next Steps:**  \n- Ensure patient has access to inhaler device and spacer if not already provided.  \n- Provide written discharge instructions and asthma action plan.  \n- Schedule follow-up as per plan.\n\n— End of Discharge Summary —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 220,
+    "completion_tokens": 502,
+    "total_tokens": 722,
+    "cost": 0.00040654,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040654,
+      "upstream_inference_prompt_cost": 3.004e-05,
+      "upstream_inference_completions_cost": 0.0003765
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074303-uUAa4KXhBRN9zV5QynaV",
+  "object": "chat.completion",
+  "created": 1797074303,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Samuel Okonkwo  \n**Patient ID:** SYN-D08  \n**Phone:** +1 202-555-0108  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1954-12-15  \n\n---\n\n**EXAMINATION DATE:** 2026-12-05  \n**EXAMINATION TYPE:** Cognitive Assessment  \n\n---\n\n**HISTORY:**  \nPatient reports mild subjective complaints of short-term memory difficulty, as noted by family members. No history of prior cognitive impairment, stroke, or neurological disease. No current medications reported that affect cognition. No recent head trauma or significant stressors reported.\n\n---\n\n**FINDINGS:**  \n- **Mini-Mental State Examination (MMSE):** Score of 27/30 — indicating preserved global cognitive function with minimal impairment.  \n- **Neurological Examination:** No focal neurological deficits detected. Cranial nerves intact, motor strength and coordination normal, reflexes symmetric and within normal limits.  \n- **Cognitive Function:** Attention, orientation, language, and executive function appear intact. Memory recall was mildly impaired on delayed recall tasks, consistent with subjective complaint. No evidence of dementia or delirium.\n\n---\n\n**ASSESSMENT:**  \nMild subjective memory concern without objective cognitive impairment. Cognitive performance remains within normal limits for age. No evidence of underlying neurological or psychiatric disorder. Memory complaints are likely related to normal aging or mild age-related cognitive fluctuations.\n\n---\n\n**PLAN:**  \n- Schedule follow-up cognitive assessment in three months.  \n- Encourage patient to maintain cognitive engagement through reading, puzzles, and social interaction.  \n- Recommend low-dose physical activity and healthy lifestyle modifications (e.g., balanced diet, adequate sleep, hydration).  \n- Reassure patient and family that current findings are reassuring and do not indicate significant cognitive decline.  \n- Consider referral to a geriatrician or neuropsychologist if symptoms progress or new concerns arise.\n\n---\n\n**EXAMINING PHYSICIAN:**  \nDr. Laura Bennett, MD  \nDepartment of Neurology  \n[Institution Name — if applicable]  \nDate: 2026-12-05\n\n---  \n*This report is confidential and intended for clinical use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 201,
+    "completion_tokens": 478,
+    "total_tokens": 679,
+    "cost": 0.00040875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040875,
+      "upstream_inference_prompt_cost": 5.025e-05,
+      "upstream_inference_completions_cost": 0.0003585
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

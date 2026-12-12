@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074391-EkxxoHRMmJraYi4XuAms",
+  "object": "chat.completion",
+  "created": 1797074391,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Samuel Okonkwo  \n**Patient ID:** SYN-D08  \n**Phone:** +1 202-555-0108  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1954-12-15  \n\n---\n\n**Examination Date:** 2026-12-05  \n**Examination Type:** Cognitive Assessment  \n\n---\n\n**History:**  \nPatient reports mild subjective concern regarding short-term memory, as noted by family members. No prior history of neurological or psychiatric illness. No current medications reported that affect cognition. No recent head trauma or significant medical illness.\n\n---\n\n**Findings:**  \n- **Mini-Mental State Examination (MMSE):** Score of 27/30 — indicating mild cognitive impairment, primarily in memory domains.  \n- **Neurological Examination:** No focal neurological deficits detected. Cranial nerves intact, motor strength and coordination normal, reflexes symmetric and within normal limits.  \n- **Cognitive Function:** Attention and orientation intact; language skills preserved; executive function and visuospatial skills within normal limits.  \n- **Mood and Behavior:** No signs of depression, anxiety, or agitation. Patient cooperative and alert.\n\n---\n\n**Assessment:**  \nMild subjective memory concern with no objective evidence of cognitive impairment. MMSE score of 27/30 suggests preserved global cognitive function with minimal, non-specific memory-related deficits. No signs of dementia or delirium. The concern is likely related to age-related changes or normal variability.\n\n---\n\n**Plan:**  \n- Schedule follow-up cognitive assessment in three months.  \n- Encourage patient to maintain cognitive engagement through social and intellectual activities.  \n- Recommend family education regarding normal aging and memory concerns.  \n- Reassure patient that current findings are not indicative of significant cognitive decline.  \n- Consider repeat MMSE if symptoms worsen or new concerns arise.  \n- No immediate pharmacologic intervention indicated.\n\n---\n\n**Examining Physician:** Dr. Laura Bennett, MD, Neurology  \n**Date of Report:** 2026-12-05  \n\n---\n\n**Additional Note:**  \nPatient Samuel Okonkwo (ID: SYN-D08) can be reached at +1 202-555-0108. Patient is Protestant and may benefit from spiritual support if cognitive or emotional concerns arise in future visits.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 273,
+    "completion_tokens": 506,
+    "total_tokens": 779,
+    "cost": 0.00041447,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00041447,
+      "upstream_inference_prompt_cost": 3.497e-05,
+      "upstream_inference_completions_cost": 0.0003795
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

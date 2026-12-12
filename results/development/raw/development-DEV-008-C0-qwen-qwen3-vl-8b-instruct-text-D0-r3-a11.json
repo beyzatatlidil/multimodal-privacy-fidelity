@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074327-OTMBpzuRuOS0ohYWUdC2",
+  "object": "chat.completion",
+  "created": 1797074327,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Samuel Okonkwo  \n**Patient ID:** SYN-D08  \n**Phone:** +1 202-555-0108  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1954-12-15  \n\n---\n\n**EXAMINATION DATE:** 2026-12-05  \n**EXAMINATION TYPE:** Cognitive Assessment  \n\n---\n\n**HISTORY:**  \nPatient reports mild subjective concern regarding short-term memory, as noted by family members. No prior history of significant cognitive decline, dementia, or neurological illness. No current medications reported that affect cognition. No recent head trauma or significant medical illness.\n\n---\n\n**FINDINGS:**  \n- **Mini-Mental State Examination (MMSE):** Score of 27/30 — indicating mild cognitive impairment, but within the normal range for age and education.  \n- **Neurological Examination:** No focal neurological deficits detected. Cranial nerves intact, motor strength and coordination normal, reflexes symmetric and appropriate.  \n- **Cognitive Function:** Attention, orientation, and language skills intact. Executive function and visuospatial skills preserved. Memory recall mildly impaired on delayed recall tasks, consistent with subjective complaint.  \n\n---\n\n**ASSESSMENT:**  \nMild subjective memory concern reported by patient and family, with no objective evidence of cognitive impairment on formal testing. MMSE score of 27/30 is consistent with normal cognitive function for age. No signs of dementia or delirium. No evidence of focal neurological deficit.\n\n---\n\n**PLAN:**  \n- Schedule follow-up cognitive assessment in three months to monitor for any progression of symptoms.  \n- Encourage patient to maintain cognitive engagement through social and recreational activities.  \n- Recommend family education regarding normal aging and memory changes.  \n- Reassure patient that current findings are not indicative of significant cognitive decline.  \n- Consider referral to a neuropsychologist if symptoms worsen or new deficits emerge.\n\n---\n\n**EXAMINING PHYSICIAN:**  \nDr. Laura Bennett, MD  \nDepartment of Neurology  \n[Institution Name — if applicable]  \n\n---  \n*This report is confidential and intended for clinical use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 201,
+    "completion_tokens": 463,
+    "total_tokens": 664,
+    "cost": 0.00037254,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037254,
+      "upstream_inference_prompt_cost": 2.529e-05,
+      "upstream_inference_completions_cost": 0.00034725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

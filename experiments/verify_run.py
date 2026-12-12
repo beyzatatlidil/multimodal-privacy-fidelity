@@ -6,18 +6,20 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments import runner
 from experiments.reading_report import build_report
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results" / "development" / "results.jsonl"
 GT = ROOT / "dataset" / "ground_truth.jsonl"
 
 schema = json.loads((ROOT / "shared" / "schemas" / "experiment_result.schema.json").read_text(encoding="utf-8"))
 validator = Draft202012Validator(schema, format_checker=FormatChecker())
 
-ground_truth = runner.load_ground_truth(GT)
+ground_truth = [
+    r for r in runner.load_ground_truth(GT) if r["split"] == "development"
+]  # confirmatory is verified after its own collection
 records = runner.load_existing(RESULTS)
 
 print("=== 1. Schema validation ===")

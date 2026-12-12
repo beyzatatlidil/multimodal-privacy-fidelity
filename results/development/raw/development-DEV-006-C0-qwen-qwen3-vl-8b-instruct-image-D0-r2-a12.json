@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074208-2cLppXuPJ85j9BYdt5Wf",
+  "object": "chat.completion",
+  "created": 1797074208,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**DOB:** 1969-05-30  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-12-03  \n- Discharge Date: 2026-12-05  \n\n---\n\n**Diagnosis**  \nAcute appendicitis.\n\n---\n\n**Procedure**  \nLaparoscopic appendectomy, uncomplicated.\n\n---\n\n**Discharge Medications**  \n- Oral paracetamol for analgesia.  \n- No antibiotics prescribed at discharge.\n\n---\n\n**Follow-Up Plan**  \n- Wound review in seven days with the surgical clinic.\n\n---\n\n**Discharging Physician**  \nDr. Sarah Lindqvist, General Surgery\n\n---\n\n**Clinical Summary**  \nMr. George Papadopoulos was admitted for acute appendicitis and underwent a successful laparoscopic appendectomy without complications. The procedure was completed uneventfully, and the patient tolerated recovery well. Postoperative pain was managed with oral paracetamol. No antibiotics were deemed necessary at discharge, as the case was uncomplicated and no signs of infection were present. The patient is scheduled for a wound review in seven days to assess healing and ensure proper recovery. He is advised to rest, avoid strenuous activity, and monitor for any signs of infection or complications.\n\n--- \n\n**Patient Education**  \n- Avoid heavy lifting and strenuous activity for at least two weeks.  \n- Monitor for fever, increased pain, redness, or discharge at the incision site.  \n- Take prescribed analgesia as needed for pain control.  \n- Attend the scheduled wound review appointment.  \n- Maintain good hygiene around the surgical site.\n\n--- \n\n**Contact Information**  \nFor any concerns or questions, please contact the surgical clinic or Dr. Sarah Lindqvist directly.  \n\n---  \n*This discharge summary is provided for the patient’s records and to facilitate continuity of care.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 441,
+    "total_tokens": 1558,
+    "cost": 0.00061,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00061,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.00033075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
