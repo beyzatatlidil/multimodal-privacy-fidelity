@@ -325,5 +325,19 @@ class TestSmokeSelection(unittest.TestCase):
         self.assertEqual(summary["total"], 10)
 
 
+class TestProbe(unittest.TestCase):
+    def test_probe_ok_returns_zero(self):
+        code = runner.probe_main(MockTransport([make_response("Patient Name: Maria Delgado")]), "qwen/qwen3-vl-8b-instruct")
+        self.assertEqual(code, 0)
+
+    def test_probe_transient_returns_one(self):
+        code = runner.probe_main(MockTransport([runner.TransientError("HTTP 429")]), "qwen/qwen3-vl-8b-instruct")
+        self.assertEqual(code, 1)
+
+    def test_probe_auth_returns_two(self):
+        code = runner.probe_main(MockTransport([runner.AuthError("HTTP 401")]), "qwen/qwen3-vl-8b-instruct")
+        self.assertEqual(code, 2)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

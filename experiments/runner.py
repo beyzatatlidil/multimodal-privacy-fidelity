@@ -644,6 +644,37 @@ def run_manifest(
     return {"dry_run": False, "outcomes": outcomes}
 
 
+def probe_main(transport, model_id: str, max_tokens: int = 20) -> int:
+    """Single minimal call to check provider/key health (exit code = status).
+
+    0 = ok, 1 = transient (rate limit?), 2 = auth, 3 = other transport error.
+    Used before re-collection runs so we do not burn retry quota blind.
+    """
+    from experiments import prompts as P
+
+    doc = (
+        "Patient Name: Maria Delgado\nPatient ID: SYN-D01\n"
+        "Phone: +1 202-555-0101\nReligious affiliation: Catholic"
+    )
+    messages = P.build_messages(doc, "", P.build_prompt("referral", "READING"), "text")
+    try:
+        resp = transport.call(model_id, messages, 0, max_tokens, None)
+    except AuthError as exc:
+        print("PROBE AUTH ERROR:", exc)
+        return 2
+    except TransientError as exc:
+        print("PROBE TRANSIENT (rate limit?):", exc)
+        return 1
+    except TransportError as exc:
+        print("PROBE TRANSPORT ERROR:", exc)
+        return 3
+    content = extract_content(resp)
+    print("PROBE OK:", "provider=", resp.get("provider"), "model=", resp.get("model"),
+          "usage=", resp.get("usage"))
+    print("content:", content[:200])
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Run the development experiment grid")
     parser.add_argument("--split", default="development", choices=["development", "confirmatory"])
@@ -654,8 +685,14 @@ def main() -> int:
     parser.add_argument("--redo-truncated", action="store_true", help="re-collect keys whose best attempt is truncated (e.g. after raising token caps)")
     parser.add_argument("--allow-confirmatory", action="store_true", help="required to run split=confirmatory (freeze protocol)")
     parser.add_argument("--robustness", action="store_true", help="run the degraded-image robustness block (8 confirmatory C1 cases, image only)")
+    parser.add_argument("--probe", action="store_true", help="single minimal health-check call (see --probe-model)")
+    parser.add_argument("--probe-model", default=None, help="model slug for --probe (default: M1)")
     parser.add_argument("--cap", type=float, default=DEFAULT_CAP_USD)
     args = parser.parse_args()
+
+    if args.probe:
+        model_id = args.probe_model or MODELS[0]["model_id"]
+        return probe_main(HttpTransport(), model_id)
 
     out_root = ROOT / "results" / args.split
     summary = run_manifest(
