@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086624-xh85GydRsngcV3onjkFx",
+  "object": "chat.completion",
+  "created": 1797086624,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Gurpreet Sandhu\n**Patient ID:** SYN-C29\n**Phone:** +1 202-555-0229\n**Religious affiliation:** Sikh\n**DOB:** 1949-05-19\n\n**Admission date:** 2026-11-30\n**Discharge date:** 2026-12-01\n\n**Diagnoses:** Recurrent epistaxis after removal of nasal packing.\n\n**Treatment:**\n- Silver nitrate cautery applied to the bleeding site.\n- Anterior nasal packing placed in the right nostril.\n\n**Discharge medications:**\n- Mupirocin 2% nasal ointment twice daily for 5 days.\n\n**Follow-up:**\n- Otolaryngology clinic review in one week.\n\n**Discharging physician:** Dr. Henrik Johansson, Otolaryngology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1509,
+    "completion_tokens": 195,
+    "total_tokens": 1704,
+    "cost": 0.000152175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000152175,
+      "upstream_inference_prompt_cost": 0.000113175,
+      "upstream_inference_completions_cost": 3.9e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

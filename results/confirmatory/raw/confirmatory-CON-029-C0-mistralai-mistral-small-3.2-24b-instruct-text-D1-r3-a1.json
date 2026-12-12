@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086710-g9xbGCkPSLA0EeKUnMEx",
+  "object": "chat.completion",
+  "created": 1797086710,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-01\n\n**Diagnoses:**\n- Recurrent epistaxis after removal of nasal packing.\n\n**Treatment:**\n- Silver nitrate cautery applied to the bleeding site.\n- Anterior nasal packing placed in the right nostril.\n\n**Discharge Medications:**\n- Mupirocin 2% nasal ointment twice daily for 5 days.\n\n**Follow-Up:**\n- Otolaryngology clinic review in one week.\n\n**Discharging Physician:** Dr. Henrik Johansson, Otolaryngology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 271,
+    "completion_tokens": 136,
+    "total_tokens": 407,
+    "cost": 4.7525e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 4.7525e-05,
+      "upstream_inference_prompt_cost": 2.0325e-05,
+      "upstream_inference_completions_cost": 2.72e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797087069-FxpbNFT7EA2BhbkSWEgs",
+  "object": "chat.completion",
+  "created": 1797087069,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Zahra Hosseini  \n**Patient ID:** SYN-C30  \n**Phone:** +1 202-555-0230  \n**Religious Affiliation:** Shia Islam  \n**Date of Birth:** 1955-08-02  \n\n---\n\n**ADMISSION DATE:** 2026-11-28  \n**DISCHARGE DATE:** 2026-12-01  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nSymptomatic iron deficiency anemia\n\n---\n\n**TREATMENT PROVIDED:**  \n- Two units of packed red blood cells transfused during hospitalization.  \n- Hemoglobin level improved from 6.8 g/dL to 9.1 g/dL over the course of admission.  \n- No complications noted during hospital stay.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Ferrous sulfate 325 mg orally, once daily (with food to minimize GI upset).  \n- Patient advised to take medication consistently and report any gastrointestinal side effects (e.g., constipation, nausea).\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Scheduled appointment with Hematology clinic in two weeks (2027-01-02) for reassessment of hemoglobin and iron status.  \n- Patient instructed to return immediately if symptoms worsen (e.g., fatigue, dizziness, pallor, shortness of breath) or if new symptoms develop.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Camille Laurent, MD  \nHematology\n\n---\n\n**PATIENT INSTRUCTIONS:**  \n- Maintain adequate hydration and balanced diet rich in iron and vitamin C.  \n- Avoid tea and coffee with meals, as they may interfere with iron absorption.  \n- Continue monitoring for signs of recurrence or complications.  \n- Patient advised to keep all follow-up appointments and report any concerns to primary care provider.\n\n---\n\n**SIGNATURE:**  \nDr. Camille Laurent, MD  \nHematology  \n[Signature]  \nDate: 2026-12-01\n\n--- \n\n*This discharge summary is confidential and intended for authorized healthcare personnel only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 228,
+    "completion_tokens": 456,
+    "total_tokens": 684,
+    "cost": 0.00037404,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037404,
+      "upstream_inference_prompt_cost": 3.204e-05,
+      "upstream_inference_completions_cost": 0.000342
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

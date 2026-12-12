@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797087038-163m4TGez6vypLSESDVW",
+  "object": "chat.completion",
+  "created": 1797087038,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Zahra Hosseini  \n**Patient ID:** SYN-C30  \n**Phone:** +1 202-555-0230  \n**Religious Affiliation:** Shia Islam  \n**DOB:** 1955-08-02  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-01  \n\n---\n\n**Diagnosis**  \nSymptomatic iron deficiency anemia.\n\n---\n\n**Treatment Provided**  \nDuring hospitalization, the patient received two units of packed red blood cells to address acute anemia. Hemoglobin levels improved significantly from 6.8 g/dL upon admission to 9.1 g/dL at discharge, indicating a positive response to transfusion therapy.\n\n---\n\n**Discharge Medications**  \n- Ferrous sulfate 325 mg orally daily to replenish iron stores and prevent recurrence of anemia.\n\n---\n\n**Follow-Up Plan**  \n- Scheduled hematology clinic review in two weeks to monitor hemoglobin levels, assess response to oral iron therapy, and evaluate for any ongoing or underlying causes of iron deficiency.\n\n---\n\n**Discharging Physician**  \nDr. Camille Laurent, Hematology\n\n---  \n*This discharge summary is provided for the patient’s records and to guide continuity of care. The patient is advised to adhere to the prescribed medication regimen and attend the scheduled follow-up appointment.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 313,
+    "total_tokens": 1430,
+    "cost": 0.00037256,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037256,
+      "upstream_inference_prompt_cost": 0.00013781,
+      "upstream_inference_completions_cost": 0.00023475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

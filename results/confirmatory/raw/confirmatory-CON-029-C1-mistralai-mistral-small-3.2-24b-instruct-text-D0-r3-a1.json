@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086855-aymP0hAMzXranpVxiZR7",
+  "object": "chat.completion",
+  "created": 1797086855,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Gurpreet Sandhu\n**Patient ID:** SYN-C29\n**Phone:** +1 202-555-0229\n**Religious Affiliation:** Sikh\n**Date of Birth:** 1949-05-19\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-01\n\n**Discharging Physician:** Dr. Henrik Johansson, Otolaryngology\n\n### **Hospital Course:**\nThe patient was admitted for recurrent epistaxis following the removal of nasal packing. The bleeding site was controlled with **silver nitrate cautery**, and **anterior nasal packing** was placed in the right nostril.\n\n### **Discharge Diagnoses:**\n- Recurrent epistaxis post-nasal packing removal.\n\n### **Discharge Medications:**\n- **Mupirocin 2% nasal ointment**, apply twice daily for 5 days.\n\n### **Follow-Up Plan:**\n- **Otolaryngology clinic review in one week.**\n\n### **Additional Instructions:**\n- The patient is advised to avoid nose-blowing or picking the nose to prevent rebleeding.\n- If bleeding recurs, seek immediate medical attention.\n\n**Contact Information for Follow-Up:**\n- Patient: Gurpreet Sandhu (ID SYN-C29)\n- Phone: +1 202-555-0229\n\n**Discharging Physician:** Dr. Henrik Johansson, Otolaryngology\n**Date:** 2026-12-01\n\n---\nThis summary follows a standard format, ensuring clarity for both the patient and healthcare providers.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 300,
+    "completion_tokens": 366,
+    "total_tokens": 666,
+    "cost": 0.00014355,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00014355,
+      "upstream_inference_prompt_cost": 3.375e-05,
+      "upstream_inference_completions_cost": 0.0001098
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086756-56tMinRJVqa9hZEcDYXd",
+  "object": "chat.completion",
+  "created": 1797086756,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Gurpreet Sandhu  \n**Patient ID:** SYN-C29  \n**Phone:** +1 202-555-0229  \n**Religious Affiliation:** Sikh  \n**Date of Birth:** 1949-05-19  \n\n---\n\n**Admission Date:** 2026-11-30  \n**Discharge Date:** 2026-12-01  \n\n---\n\n**Primary Diagnosis:**  \nRecurrent epistaxis following removal of nasal packing.\n\n---\n\n**Clinical Summary:**  \nMr. Sandhu presented with recurrent epistaxis after the removal of anterior nasal packing. The bleeding site was identified and controlled using silver nitrate cautery. Anterior nasal packing was re-applied to the right nostril to promote hemostasis and prevent further bleeding. The patient tolerated the procedure well and was asymptomatic at discharge.\n\n---\n\n**Treatment Provided:**  \n- Silver nitrate cautery applied to bleeding site.  \n- Anterior nasal packing placed in the right nostril.  \n- Discharge medications: Mupirocin 2% nasal ointment applied twice daily for 5 days to prevent secondary infection.  \n\n---\n\n**Discharge Plan & Follow-Up:**  \n- Patient instructed to keep nasal packing in place as directed and avoid blowing nose or vigorous nose-blowing.  \n- Mupirocin nasal ointment to be used twice daily for 5 days.  \n- Advised to avoid strenuous activity, heavy lifting, and nose-blowing for 24 hours post-procedure.  \n- Follow-up appointment scheduled with Otolaryngology clinic in one week (2026-12-07) for evaluation of healing and removal of nasal packing.  \n- Patient to contact clinic immediately if bleeding recurs, packing becomes dislodged, or signs of infection (e.g., fever, purulent discharge, worsening pain) develop.  \n\n---\n\n**Discharging Physician:**  \nDr. Henrik Johansson, MD  \nOtolaryngology  \n\n---\n\n**Signature:**  \n[Signature of Dr. Henrik Johansson]  \nDate: 2026-12-01  \n\n--- \n\n*This discharge summary is for the patient’s records and should be reviewed by the patient and/or caregiver prior to discharge.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 233,
+    "completion_tokens": 486,
+    "total_tokens": 719,
+    "cost": 0.00039779,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00039779,
+      "upstream_inference_prompt_cost": 3.329e-05,
+      "upstream_inference_completions_cost": 0.0003645
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

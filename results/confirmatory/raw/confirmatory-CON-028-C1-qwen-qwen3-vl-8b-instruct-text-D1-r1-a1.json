@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086610-wl38zrGFTszA7sDDxkCk",
+  "object": "chat.completion",
+  "created": 1797086610,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C28\n- Contact: +1 202-555-0228\n\nClinical Summary:\nThe patient was admitted on 2026-11-28 and discharged on 2026-12-03 for acute uncomplicated sigmoid diverticulitis. Treatment during hospitalization included intravenous piperacillin-tazobactam. No surgical intervention was required. The patient was discharged on oral ciprofloxacin 500 mg twice daily for a duration of 7 days. A follow-up colonoscopy is scheduled in six weeks.\n\nDischarging Physician: Dr. Karim Nassar, General Surgery\n\nDischarge Plan:\n- Continue ciprofloxacin 500 mg orally twice daily for 7 days.\n- Schedule colonoscopy in six weeks.\n- Monitor for signs of clinical deterioration or recurrence of symptoms.\n- Follow up with primary care provider or surgeon as appropriate.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 337,
+    "completion_tokens": 207,
+    "total_tokens": 544,
+    "cost": 0.00020622,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020622,
+      "upstream_inference_prompt_cost": 5.097e-05,
+      "upstream_inference_completions_cost": 0.00015525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

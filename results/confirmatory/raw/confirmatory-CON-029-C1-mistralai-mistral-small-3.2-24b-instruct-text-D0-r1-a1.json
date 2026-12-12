@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086837-bCwZmyc1UIe6IK87B5z9",
+  "object": "chat.completion",
+  "created": 1797086837,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Gurpreet Sandhu\n**Patient ID:** SYN-C29\n**Phone:** +1 202-555-0229\n**Religious Affiliation:** Sikh\n**Date of Birth:** 1949-05-19\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-01\n\n**Discharging Physician:** Dr. Henrik Johansson, Otolaryngology\n\n### **Clinical Summary:**\nThe patient was admitted for recurrent epistaxis following the removal of nasal packing. The bleeding site was treated with **silver nitrate cautery**, and **anterior nasal packing** was placed in the right nostril.\n\n### **Discharge Medications:**\n- **Mupirocin 2% nasal ointment** – Apply twice daily for 5 days.\n\n### **Follow-Up Plan:**\n- **Otolaryngology clinic review** in one week.\n\n### **Additional Notes:**\nThe patient can be reached at +1 202-555-0229.\n\n**Discharging Physician:** Dr. Henrik Johansson, Otolaryngology\n**Date:** 2026-12-01\n\n---\nThis discharge summary follows a standard format, ensuring clarity and completeness for both clinical and administrative purposes.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 300,
+    "completion_tokens": 297,
+    "total_tokens": 597,
+    "cost": 8.19e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.19e-05,
+      "upstream_inference_prompt_cost": 2.25e-05,
+      "upstream_inference_completions_cost": 5.94e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

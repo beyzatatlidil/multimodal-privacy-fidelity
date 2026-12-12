@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797087107-VLFG6aO9pUcpcYxK6Axy",
+  "object": "chat.completion",
+  "created": 1797087107,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C30\n- Contact: +1 202-555-0230\n\nDischarge Summary\n\nAdmission Date: 2026-11-28  \nDischarge Date: 2026-12-01\n\nDiagnosis: Symptomatic iron deficiency anemia\n\nClinical Summary:\nThe patient was admitted for symptomatic iron deficiency anemia. During the hospital stay, two units of packed red blood cells were transfused. Hemoglobin levels improved from 6.8 g/dL to 9.1 g/dL, indicating a positive response to transfusion therapy. No complications were reported during the hospitalization.\n\nDischarge Plan:\n- Discharge medication: Ferrous sulfate 325 mg orally daily.\n- Follow-up: Scheduled appointment with Hematology clinic in two weeks for ongoing evaluation and monitoring.\n- Patient advised to maintain adequate dietary iron intake and report any symptoms of recurrence or side effects from medication.\n\nDischarging Physician: Dr. Camille Laurent, Hematology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 270,
+    "completion_tokens": 229,
+    "total_tokens": 499,
+    "cost": 0.00020597,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020597,
+      "upstream_inference_prompt_cost": 3.422e-05,
+      "upstream_inference_completions_cost": 0.00017175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

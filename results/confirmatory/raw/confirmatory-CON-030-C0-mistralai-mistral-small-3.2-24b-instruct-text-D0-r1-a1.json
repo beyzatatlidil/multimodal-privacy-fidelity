@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086990-WRh4a1tsqShMiMaXu21k",
+  "object": "chat.completion",
+  "created": 1797086990,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Zahra Hosseini\n**Patient ID:** SYN-C30\n**Phone:** +1 202-555-0230\n**Religious Affiliation:** Shia Islam\n**Date of Birth:** 1955-08-02\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-01\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n\n### **Hospital Course:**\nMs. Hosseini was admitted with symptomatic iron deficiency anemia, presenting with fatigue, pallor, and shortness of breath. Initial hemoglobin was **6.8 g/dL**. She received **two units of packed red blood cells**, with a post-transfusion hemoglobin of **9.1 g/dL**. Her symptoms improved, and she tolerated the transfusion well.\n\n### **Diagnoses:**\n- Symptomatic iron deficiency anemia\n\n### **Discharge Medications:**\n- **Ferrous sulfate 325 mg daily** (for iron replacement therapy)\n\n### **Follow-Up Plan:**\n- **Hematology clinic review in two weeks** for further evaluation and monitoring of hemoglobin levels.\n- Continue oral iron therapy as prescribed.\n- Report any adverse effects (e.g., gastrointestinal upset, allergic reactions).\n\n### **Discharge Instructions:**\n- Maintain a diet rich in iron (e.g., leafy greens, red meat, fortified cereals).\n- Avoid antacids or calcium supplements within 2 hours of iron intake.\n- Follow up as scheduled to assess response to therapy.\n\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n**Date:** 2026-12-01\n\n---\n*This summary is for informational purposes only. For medical advice, consult the treating physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 226,
+    "completion_tokens": 399,
+    "total_tokens": 625,
+    "cost": 0.000145125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000145125,
+      "upstream_inference_prompt_cost": 2.5425e-05,
+      "upstream_inference_completions_cost": 0.0001197
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

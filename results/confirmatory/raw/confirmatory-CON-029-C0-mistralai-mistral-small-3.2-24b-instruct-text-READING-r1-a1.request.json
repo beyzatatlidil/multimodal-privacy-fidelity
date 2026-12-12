@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Gurpreet Sandhu\nPatient ID: SYN-C29\nPhone: +1 202-555-0229\nReligious affiliation: Sikh\nDOB: 1949-05-19\n\nDischarge Summary\nAdmission date: 2026-11-30\nDischarge date: 2026-12-01\n\nDiagnoses: Recurrent epistaxis after removal of nasal packing.\nTreatment: Silver nitrate cautery applied to the bleeding site.\nAnterior nasal packing placed in the right nostril.\nDischarge medications: Mupirocin 2% nasal ointment twice daily for 5 days.\nFollow-up: Otolaryngology clinic review in one week.\n\nDischarging physician: Dr. Henrik Johansson, Otolaryngology\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}
