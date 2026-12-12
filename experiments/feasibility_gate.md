@@ -16,9 +16,12 @@ Per V2 §9 / DECISIONS pending gates. Development collection completed
 ## Resolution of the truncation finding
 
 D0/D1 generation cap raised 400 → 800 (V2 §8.5 pre-specified remedy; READING
-stays 100 — never truncated). The 25 truncated keys will be re-collected with
-`--redo-truncated` together with the post-review batch re-collection (single
-run, ≈$0.01) so that attempt history stays coherent.
+stays 100 — never truncated). **Re-collection completed 2026-12-12: 25/25
+truncated keys re-run at the 800 cap, all now have `ok` attempts** (after a
+provider-specific 429 outage on Parasail on 2026-12-10, which cleared by
+2026-12-12; mistral keys recovered on the same day). Final development state:
+448/448 keys with ok attempts, reading 100%, 687 recorded attempts all
+schema-valid, total usage-derived cost $0.1093.
 
 ## Gate not yet closed — joint items
 
