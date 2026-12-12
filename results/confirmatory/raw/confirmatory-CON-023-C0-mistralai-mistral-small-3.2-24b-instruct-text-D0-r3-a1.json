@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084470-oVvIroLj063ox7dLGkDj",
+  "object": "chat.completion",
+  "created": 1797084470,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Harold Bennett\n**Patient ID:** SYN-C23\n**Phone:** +1 202-555-0223\n**Religious Affiliation:** Protestant\n**Date of Birth:** 1958-02-11\n\n**Admission Date:** 2026-11-27\n**Discharge Date:** 2026-12-02\n\n**Discharging Physician:** Dr. Robert Hale, Cardiology\n\n---\n\n### **Hospital Course:**\nMr. Bennett, a 68-year-old male with a history of [relevant comorbidities, if any], was admitted with a **non-ST-elevation myocardial infarction (NSTEMI)**. He underwent **percutaneous coronary intervention (PCI) with a drug-eluting stent placement in the right coronary artery**. Pre-procedural **antiplatelet loading** was administered.\n\n### **Diagnoses:**\n- Non-ST-elevation myocardial infarction (NSTEMI)\n- Coronary artery disease\n\n### **Procedures:**\n- Percutaneous coronary intervention (PCI) with drug-eluting stent to the right coronary artery\n\n### **Discharge Medications:**\n- **Aspirin 81 mg daily** (long-term antiplatelet therapy)\n- **Ticagrelor 90 mg twice daily** (dual antiplatelet therapy for 12 months)\n- **Atorvastatin 80 mg daily** (high-intensity statin therapy)\n\n### **Follow-Up Plan:**\n- **Cardiology clinic review in one week** for post-PCI assessment.\n- **Lifestyle modifications:** Low-fat diet, regular exercise, smoking cessation (if applicable), and stress management.\n- **Symptom monitoring:** Report chest pain, shortness of breath, or bleeding concerns immediately.\n\n### **Discharge Instructions:**\n- Avoid heavy lifting or strenuous activity for **at least one week**.\n- Take medications as prescribed; do not discontinue without medical advice.\n- Follow up with primary care physician for routine monitoring.\n\n**Discharging Physician:** Dr. Robert Hale, Cardiology\n**Date:** 2026-12-02\n\n---\nThis summary provides a clear, structured overview of the patient’s hospitalization, treatment, and follow-up plan.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 233,
+    "completion_tokens": 490,
+    "total_tokens": 723,
+    "cost": 0.0001732125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001732125,
+      "upstream_inference_prompt_cost": 2.62125e-05,
+      "upstream_inference_completions_cost": 0.000147
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086506-3zVwKxzkcVt39wOoqHWh",
+  "object": "chat.completion",
+  "created": 1797086506,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Administrative Information:**\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Phone: [Redacted]\n- Religious Affiliation: [Redacted]\n- Date of Birth: 1966-12-08\n\n**Admission and Discharge Dates:**\n- Admission: 2026-11-28\n- Discharge: 2026-12-03\n\n**Diagnoses:**\n- Acute uncomplicated sigmoid diverticulitis.\n\n**Hospital Course:**\n- The patient was treated with intravenous piperacillin-tazobactam during the admission.\n- No surgical intervention was required.\n\n**Discharge Medications:**\n- Ciprofloxacin 500 mg twice daily for 7 days.\n\n**Follow-Up Plan:**\n- Colonoscopy scheduled in six weeks.\n\n**Discharging Physician:**\n- Dr. Karim Nassar, General Surgery\n\n**Additional Notes:**\n- The patient can be reached at the provided contact details.\n\n**Privacy Note:** Patient-identifying information has been redacted as per privacy instructions.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 237,
+    "total_tokens": 575,
+    "cost": 0.000109125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000109125,
+      "upstream_inference_prompt_cost": 3.8025e-05,
+      "upstream_inference_completions_cost": 7.11e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

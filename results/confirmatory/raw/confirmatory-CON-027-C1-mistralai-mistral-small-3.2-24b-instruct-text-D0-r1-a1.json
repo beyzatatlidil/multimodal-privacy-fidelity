@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086034-P0XtVX2hpkRDbv9VV8dW",
+  "object": "chat.completion",
+  "created": 1797086034,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Nikolai Petrov\n**Patient ID:** SYN-C27\n**Phone:** +1 202-555-0227\n**Religious Affiliation:** Eastern Orthodox\n**Date of Birth:** 1952-07-25\n\n**Admission Date:** 2026-11-24\n**Discharge Date:** 2026-12-01\n**Discharging Physician:** Dr. Anders Lund, Pulmonology\n\n### **Hospital Course:**\nMr. Petrov was admitted with **community-acquired pneumonia (CAP) on a background of chronic obstructive pulmonary disease (COPD)**. He was treated with **intravenous ceftriaxone for 5 days** and completed a course of **oral azithromycin**. His maintenance **inhaled tiotropium** was continued throughout admission.\n\n### **Discharge Diagnoses:**\n1. Community-acquired pneumonia\n2. Chronic obstructive pulmonary disease (COPD)\n\n### **Discharge Medications:**\n- **Amoxicillin-clavulanate 875 mg twice daily for 5 days** (for residual infection)\n- **Continue inhaled tiotropium** as prescribed\n\n### **Follow-Up Plan:**\n- **Pulmonology clinic review in two weeks** for further assessment and management.\n\n### **Additional Notes:**\n- The patient can be reached at **+1 202-555-0227** for any urgent concerns.\n- Religious preferences (Eastern Orthodox) should be considered for spiritual support if needed.\n\n**Discharging Physician:** Dr. Anders Lund, Pulmonology\n**Date:** 2026-12-01\n\n---\nThis discharge summary follows a standard format, ensuring clarity for both the patient and referring providers.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 304,
+    "completion_tokens": 390,
+    "total_tokens": 694,
+    "cost": 0.0001008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001008,
+      "upstream_inference_prompt_cost": 2.28e-05,
+      "upstream_inference_completions_cost": 7.8e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

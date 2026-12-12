@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084730-3y8njxo8UWND5NIG2aXR",
+  "object": "chat.completion",
+  "created": 1797084730,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Harold Bennett  \n**Patient ID:** SYN-C23  \n**Phone:** +1 202-555-0223  \n**Religious Affiliation:** Protestant  \n**DOB:** 1958-02-11  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-27  \n- Discharge Date: 2026-12-02  \n\n---\n\n**Diagnoses**  \n- Non-ST-elevation myocardial infarction (NSTEMI)  \n\n---\n\n**Procedure**  \n- Percutaneous coronary intervention (PCI) with drug-eluting stent placement in the right coronary artery  \n\n---\n\n**Treatment**  \n- Antiplatelet loading therapy administered prior to catheterization  \n\n---\n\n**Discharge Medications**  \n- Aspirin 81 mg orally once daily  \n- Ticagrelor 90 mg orally twice daily  \n- Atorvastatin 80 mg orally once daily  \n\n---\n\n**Follow-up Plan**  \n- Cardiology clinic review scheduled for one week after discharge  \n\n---\n\n**Discharging Physician**  \n- Dr. Robert Hale, Cardiology  \n\n---\n\n**Additional Notes**  \n- Patient Harold Bennett (ID: SYN-C23) can be reached at +1 202-555-0223.  \n\n---  \n*This discharge summary is generated for clinical and administrative purposes. Patient education and adherence to prescribed medications and follow-up appointments are critical to long-term recovery and prevention of recurrent cardiac events.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 334,
+    "total_tokens": 1451,
+    "cost": 0.00038831,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00038831,
+      "upstream_inference_prompt_cost": 0.00013781,
+      "upstream_inference_completions_cost": 0.0002505
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

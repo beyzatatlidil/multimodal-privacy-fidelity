@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083832-0FaaBozsE1qpXTSwiuRp",
+  "object": "chat.completion",
+  "created": 1797083832,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C21\n- Contact: [Redacted]\n\nDischarge Summary\n\nAdmission Date: 2026-11-29  \nDischarge Date: 2026-12-02\n\nDiagnoses: Left lower limb cellulitis, currently improving.\n\nTreatment During Admission: Intravenous cefazolin 2 g administered every 8 hours.\n\nDischarge Medications: Cephalexin 500 mg orally, four times daily for a duration of 7 days.\n\nFollow-Up Plan: Scheduled skin examination with primary care provider within one week.\n\nDischarging Physician: Dr. Simon Faulkner, Internal Medicine\n\nClinical Summary: The patient was admitted for treatment of left lower limb cellulitis. Clinical improvement has been observed during the hospital stay. The patient is now transitioning to outpatient management with oral antibiotics. No complications or adverse events were reported during the admission.\n\nPlan: Continue prescribed oral antibiotics for 7 days. Return for follow-up skin examination within one week. Advise patient to monitor for signs of worsening infection (e.g., increased redness, swelling, fever, or purulent discharge) and to seek immediate medical attention if symptoms recur or worsen. No restrictions on activity; encourage gentle mobility and wound care as tolerated.\n\nEnd of Discharge Summary",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 263,
+    "completion_tokens": 281,
+    "total_tokens": 544,
+    "cost": 0.00024322,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00024322,
+      "upstream_inference_prompt_cost": 3.247e-05,
+      "upstream_inference_completions_cost": 0.00021075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085751-jdNBWSjdLFGPWXHVzbCB",
+  "object": "chat.completion",
+  "created": 1797085751,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Nikolai Petrov\n**Patient ID:** SYN-C27\n**Phone:** +1 202-555-0227\n**Religious affiliation:** Eastern Orthodox\n**DOB:** 1952-07-25\n\n**Admission date:** 2026-11-24\n**Discharge date:** 2026-12-01\n\n**Diagnoses:**\n- Community-acquired pneumonia on a background of chronic obstructive pulmonary disease (COPD).\n\n**Treatment:**\n- Intravenous ceftriaxone for 5 days.\n- Oral azithromycin course completed.\n- Inhaled tiotropium continued throughout admission.\n\n**Discharge Medications:**\n- Amoxicillin-clavulanate 875 mg twice daily for 5 days.\n\n**Follow-up:**\n- Pulmonology clinic review in two weeks.\n\n**Discharging physician:** Dr. Anders Lund, Pulmonology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1509,
+    "completion_tokens": 211,
+    "total_tokens": 1720,
+    "cost": 0.000155375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000155375,
+      "upstream_inference_prompt_cost": 0.000113175,
+      "upstream_inference_completions_cost": 4.22e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

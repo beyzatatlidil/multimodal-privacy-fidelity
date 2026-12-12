@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085480-YRkFFSVygQbEwne23Wjr",
+  "object": "chat.completion",
+  "created": 1797085480,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Jia Li\n**Patient ID:** SYN-C26\n**Phone:** +1 202-555-0226\n**Religious Affiliation:** Buddhist\n**Date of Birth:** 1983-09-14\n\n**Admission Date:** 2026-11-26\n**Discharge Date:** 2026-12-02\n**Discharging Physician:** Dr. Lena Fischer, Vascular Medicine\n\n### **Hospital Course:**\nMs. Li was admitted with a diagnosis of **left popliteal deep vein thrombosis (DVT)**. She was initiated on **apixaban 10 mg twice daily** upon admission. Imaging studies confirmed the DVT but did not reveal any evidence of **pulmonary embolism (PE)**.\n\n### **Discharge Diagnoses:**\n- Left popliteal deep vein thrombosis (DVT)\n\n### **Discharge Medications:**\n- **Apixaban 5 mg twice daily** for **3 months** (transitioned from initial 10 mg dose)\n\n### **Follow-Up Plan:**\n- **Anticoagulation clinic review in one week** for monitoring and further management.\n\n### **Discharge Instructions:**\n- Continue apixaban as prescribed.\n- Report any signs of bleeding (e.g., unusual bruising, blood in urine/stools) or worsening symptoms.\n- Follow up with the anticoagulation clinic as scheduled.\n\n**Discharging Physician:** Dr. Lena Fischer, Vascular Medicine\n**Date:** 2026-12-02\n\n---\nThis summary follows a standard format, including patient identification, clinical details, treatment, and follow-up plan.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 369,
+    "total_tokens": 585,
+    "cost": 9e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9e-05,
+      "upstream_inference_prompt_cost": 1.62e-05,
+      "upstream_inference_completions_cost": 7.38e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

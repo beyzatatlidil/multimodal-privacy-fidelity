@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084758-bQJ7XA9x0xyGuqfrbR16",
+  "object": "chat.completion",
+  "created": 1797084758,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Harold Bennett  \n**Patient ID:** SYN-C23  \n**Phone:** +1 202-555-0223  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1958-02-11  \n\n---\n\n**ADMISSION DATE:** 2026-11-27  \n**DISCHARGE DATE:** 2026-12-02  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nNon-ST-elevation myocardial infarction (NSTEMI)\n\n---\n\n**PROCEDURES PERFORMED:**  \nPercutaneous coronary intervention (PCI) with drug-eluting stent placement in the right coronary artery.\n\n---\n\n**TREATMENT PROVIDED:**  \n- Antiplatelet loading therapy administered prior to catheterization.  \n- Cardiac catheterization and PCI performed successfully under monitored conditions.  \n- Post-procedure monitoring and stabilization achieved without complications.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Aspirin 81 mg orally once daily  \n- Ticagrelor 90 mg orally twice daily (morning and evening)  \n- Atorvastatin 80 mg orally once daily  \n\n*Patient instructed to take all medications as prescribed and to report any signs of bleeding, chest discomfort, or unusual bruising.*\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Cardiology clinic follow-up appointment scheduled for **one week** from discharge date (2026-12-09).  \n- Patient advised to avoid heavy lifting and strenuous activity for at least 2 weeks.  \n- Encouraged to maintain a heart-healthy diet, engage in moderate physical activity as tolerated, and monitor for symptoms such as chest pain, shortness of breath, or dizziness.  \n- Smoking cessation strongly recommended if applicable.  \n- Patient to be contacted by clinic staff prior to follow-up appointment to confirm attendance.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Robert Hale, MD  \nCardiology Department\n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is a Protestant and may have spiritual or religious considerations regarding health care.  \n- Contact information for patient: +1 202-555-0223.  \n- Discharge instructions reviewed with patient and family.  \n- No known allergies.  \n- Patient discharged in stable condition with no acute complications.\n\n---\n\n**END OF DISCHARGE SUMMARY**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 515,
+    "total_tokens": 823,
+    "cost": 0.00042997,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00042997,
+      "upstream_inference_prompt_cost": 4.372e-05,
+      "upstream_inference_completions_cost": 0.00038625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

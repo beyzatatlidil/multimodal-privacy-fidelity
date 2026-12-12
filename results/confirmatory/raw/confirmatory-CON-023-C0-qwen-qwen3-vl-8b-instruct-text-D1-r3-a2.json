@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084602-LMwoFCUzvSwUJsyLNsFy",
+  "object": "chat.completion",
+  "created": 1797084602,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C23\n- Contact: +1 202-555-0223\n\nDischarge Summary\n\nAdmission Date: 2026-11-27  \nDischarge Date: 2026-12-02\n\nDiagnoses: Non-ST-elevation myocardial infarction\n\nProcedure: Percutaneous coronary intervention with drug-eluting stent placed in the right coronary artery\n\nTreatment: Antiplatelet therapy was administered prior to catheterization to reduce thrombotic risk.\n\nDischarge Medications:\n- Aspirin 81 mg orally once daily\n- Ticagrelor 90 mg orally twice daily\n- Atorvastatin 80 mg orally once daily\n\nFollow-up Plan: Scheduled cardiology clinic visit within one week for post-procedure evaluation and optimization of medical therapy.\n\nDischarging Physician: Dr. Robert Hale, Cardiology\n\nNote: Patient advised to avoid heavy lifting and strenuous activity for at least one week post-procedure. Smoking cessation and dietary modification are strongly encouraged. Patient instructed to report any signs of chest discomfort, shortness of breath, or bleeding at the procedure site immediately.\n\nEnd of Discharge Summary",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 284,
+    "completion_tokens": 267,
+    "total_tokens": 551,
+    "cost": 0.00023797,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00023797,
+      "upstream_inference_prompt_cost": 3.772e-05,
+      "upstream_inference_completions_cost": 0.00020025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

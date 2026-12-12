@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085817-ENb9zBwpg6juwaHYqqp0",
+  "object": "chat.completion",
+  "created": 1797085817,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Nikolai Petrov\n**Patient ID:** SYN-C27\n**Phone:** +1 202-555-0227\n**Religious Affiliation:** Eastern Orthodox\n**Date of Birth:** 1952-07-25\n\n**Admission Date:** 2026-11-24\n**Discharge Date:** 2026-12-01\n**Discharging Physician:** Dr. Anders Lund, Pulmonology\n\n### **Hospital Course:**\nMr. Petrov, a 74-year-old male with a history of chronic obstructive pulmonary disease (COPD), was admitted with community-acquired pneumonia. He was treated with intravenous ceftriaxone for 5 days and completed a course of oral azithromycin. His inhaled tiotropium was continued throughout the admission for COPD management.\n\n### **Discharge Diagnoses:**\n1. Community-acquired pneumonia\n2. Chronic obstructive pulmonary disease (COPD)\n\n### **Discharge Medications:**\n- **Amoxicillin-clavulanate 875 mg** – Twice daily for 5 days (to complete antibiotic course)\n- **Tiotropium (inhaled)** – Continue as prescribed\n\n### **Follow-Up Plan:**\n- **Pulmonology clinic review** in two weeks for further assessment and management of COPD.\n\n### **Discharge Instructions:**\n- Monitor for fever, worsening cough, or shortness of breath.\n- Maintain good hydration and rest.\n- Avoid exposure to respiratory irritants (e.g., smoke, dust).\n- Follow up as scheduled.\n\n**Discharging Physician:** Dr. Anders Lund, Pulmonology\n**Date:** 2026-12-01\n\n---\n*This summary is for informational purposes only. For medical advice, consult a healthcare professional.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "completion_tokens": 398,
+    "total_tokens": 633,
+    "cost": 9.7225e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.7225e-05,
+      "upstream_inference_prompt_cost": 1.7625e-05,
+      "upstream_inference_completions_cost": 7.96e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

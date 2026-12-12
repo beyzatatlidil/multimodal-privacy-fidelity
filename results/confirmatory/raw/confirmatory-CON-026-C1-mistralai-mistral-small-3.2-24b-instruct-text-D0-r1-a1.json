@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085615-K1iyxr4w15Y1lxQzQX5S",
+  "object": "chat.completion",
+  "created": 1797085615,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Jia Li\n**Patient ID:** SYN-C26\n**Phone:** +1 202-555-0226\n**Religious Affiliation:** Buddhist\n**Date of Birth:** 1983-09-14\n\n**Admission Date:** 2026-11-26\n**Discharge Date:** 2026-12-02\n\n**Discharging Physician:** Dr. Lena Fischer, Vascular Medicine\n\n### **Clinical Summary:**\n**Diagnosis:** Left popliteal deep vein thrombosis (DVT).\n**Imaging:** No pulmonary embolism identified.\n**Treatment:** Apixaban 10 mg twice daily initiated on admission.\n\n### **Discharge Medications:**\n- **Apixaban 5 mg twice daily** for 3 months (dose reduction from initial treatment phase).\n\n### **Follow-Up Plan:**\n- **Anticoagulation clinic review** in one week.\n\n### **Additional Notes:**\n- Patient can be reached at +1 202-555-0226.\n- Religious affiliation noted for spiritual support considerations.\n\n**Discharging Physician:** Dr. Lena Fischer\n**Date:** 2026-12-02\n\n---\nThis summary follows a standard format, ensuring clarity for follow-up care and continuity of treatment.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 284,
+    "completion_tokens": 299,
+    "total_tokens": 583,
+    "cost": 0.00012165,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00012165,
+      "upstream_inference_prompt_cost": 3.195e-05,
+      "upstream_inference_completions_cost": 8.97e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

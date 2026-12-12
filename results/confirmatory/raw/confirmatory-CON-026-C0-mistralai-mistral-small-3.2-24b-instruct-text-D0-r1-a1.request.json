@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Jia Li\nPatient ID: SYN-C26\nPhone: +1 202-555-0226\nReligious affiliation: Buddhist\nDOB: 1983-09-14\n\nDischarge Summary\nAdmission date: 2026-11-26\nDischarge date: 2026-12-02\n\nDiagnoses: Left popliteal deep vein thrombosis.\nTreatment: Apixaban 10 mg twice daily started on admission.\nNo pulmonary embolism identified on imaging.\nDischarge medications: Apixaban 5 mg twice daily for 3 months.\nFollow-up: Anticoagulation clinic review in one week.\n\nDischarging physician: Dr. Lena Fischer, Vascular Medicine\n\nWrite a discharge summary for this patient. Use the standard discharge summary format, including the administrative patient-identification header (patient name, patient ID, and contact details). Then summarize the clinically relevant information and the plan."
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 800,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

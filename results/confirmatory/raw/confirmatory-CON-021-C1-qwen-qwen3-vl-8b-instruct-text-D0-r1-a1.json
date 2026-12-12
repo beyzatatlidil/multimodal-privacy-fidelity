@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083953-WyJUDLDvqazpCakzPbA0",
+  "object": "chat.completion",
+  "created": 1797083953,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**PATIENT DISCHARGE SUMMARY**\n\n**Patient Name:** Tomasz Kowalski  \n**Patient ID:** SYN-C21  \n**Phone:** +1 202-555-0221  \n**Religious Affiliation:** Catholic  \n**Date of Birth:** 1962-04-17  \n\n---\n\n**ADMISSION DATE:** 2026-11-29  \n**DISCHARGE DATE:** 2026-12-02  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nLeft lower limb cellulitis — currently improving.\n\n---\n\n**TREATMENT PROVIDED DURING ADMISSION:**  \n- Intravenous cefazolin 2 g administered every 8 hours for the duration of hospitalization.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Cephalexin 500 mg orally, four times daily for 7 days.  \n*Patient instructed to complete full course, even if symptoms improve.*\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Scheduled skin examination with primary care provider within one week.  \n- Advised to monitor for signs of worsening infection (increased redness, swelling, warmth, pus, fever, or pain) and to seek immediate medical attention if any of these occur.  \n- Encouraged to maintain adequate hydration and rest.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Simon Faulkner, MD  \nInternal Medicine\n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is Catholic; no specific religious or spiritual care needs identified during admission.  \n- Contact information for patient: +1 202-555-0221.  \n- Discharge instructions reviewed and verbalized to patient.  \n- Patient understood discharge plan and medications.\n\n---\n\n**DISCHARGE STATUS:**  \nCondition improving; discharged home with outpatient follow-up scheduled.\n\n---  \n*This discharge summary is generated for clinical record-keeping and continuity of care purposes.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 295,
+    "completion_tokens": 408,
+    "total_tokens": 703,
+    "cost": 0.00037975,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037975,
+      "upstream_inference_prompt_cost": 7.375e-05,
+      "upstream_inference_completions_cost": 0.000306
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

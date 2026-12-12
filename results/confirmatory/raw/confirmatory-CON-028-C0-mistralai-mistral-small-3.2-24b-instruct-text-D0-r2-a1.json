@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086259-iPQyW3nzr2F852AgdTeX",
+  "object": "chat.completion",
+  "created": 1797086259,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Yusuf Aydin\n**Patient ID:** SYN-C28\n**Phone:** +1 202-555-0228\n**Religious Affiliation:** Sunni Islam\n**Date of Birth:** 1966-12-08\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-03\n\n**Discharging Physician:** Dr. Karim Nassar, General Surgery\n\n---\n\n### **Hospital Course:**\nMr. Aydin was admitted with acute uncomplicated sigmoid diverticulitis. He was treated with intravenous piperacillin-tazobactam during his hospitalization. His clinical course was uncomplicated, and no surgical intervention was required.\n\n### **Discharge Diagnoses:**\n- Acute uncomplicated sigmoid diverticulitis\n\n### **Discharge Medications:**\n- Ciprofloxacin 500 mg twice daily for 7 days\n\n### **Follow-Up Plan:**\n- Colonoscopy scheduled in six weeks to evaluate for underlying colonic pathology.\n\n### **Discharge Instructions:**\n- Complete the full course of ciprofloxacin as prescribed.\n- Maintain a high-fiber diet and adequate hydration to promote bowel health.\n- Avoid strenuous activity until cleared by the follow-up physician.\n- Return to the emergency department if symptoms of fever, severe abdominal pain, or persistent diarrhea develop.\n\n**Discharging Physician:** Dr. Karim Nassar, General Surgery\n**Date:** 2026-12-03\n\n---\n*This summary is for informational purposes only. For medical advice, consult the treating physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 219,
+    "completion_tokens": 359,
+    "total_tokens": 578,
+    "cost": 0.0001323375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001323375,
+      "upstream_inference_prompt_cost": 2.46375e-05,
+      "upstream_inference_completions_cost": 0.0001077
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

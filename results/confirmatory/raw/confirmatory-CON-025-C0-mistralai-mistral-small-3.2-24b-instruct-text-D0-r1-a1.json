@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085189-BTtPV1Xlqr1HP0FNO1z3",
+  "object": "chat.completion",
+  "created": 1797085189,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Diego Ferreira\n**Patient ID:** SYN-C25\n**Phone:** +1 202-555-0225\n**Religious Affiliation:** Atheist\n**Date of Birth:** 1999-03-22\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-03\n**Discharging Physician:** Dr. Nia Adeyemi, Emergency Medicine\n\n### **Hospital Course:**\nMr. Ferreira was admitted with acute viral gastroenteritis complicated by dehydration. He received intravenous normal saline for rehydration and ondansetron for nausea. His symptoms resolved during hospitalization.\n\n### **Discharge Diagnoses:**\n1. Acute viral gastroenteritis with dehydration, resolved.\n\n### **Discharge Medications:**\n- Oral rehydration solution as needed.\n\n### **Discharge Instructions:**\n- Maintain adequate hydration.\n- Resume normal diet as tolerated.\n- Monitor for recurrence of symptoms (e.g., vomiting, diarrhea, dizziness).\n\n### **Follow-Up Plan:**\n- Primary care review in one week if symptoms persist.\n\n### **Additional Notes:**\n- No further interventions required at this time.\n\n**Discharging Physician:** Dr. Nia Adeyemi, Emergency Medicine\n**Date:** 2026-12-03\n\n---\n*This summary is for informational purposes only. For medical advice, consult a healthcare professional.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 325,
+    "total_tokens": 539,
+    "cost": 0.000121575,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000121575,
+      "upstream_inference_prompt_cost": 2.4075e-05,
+      "upstream_inference_completions_cost": 9.75e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

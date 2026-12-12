@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085517-EsdBoe2iom71TxBslyZI",
+  "object": "chat.completion",
+  "created": 1797085517,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Jia Li  \n**Patient ID:** SYN-C26  \n**Phone:** +1 202-555-0226  \n**Religious Affiliation:** Buddhist  \n**DOB:** 1983-09-14  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-26  \n- Discharge Date: 2026-12-02  \n\n---\n\n**Diagnosis**  \nLeft popliteal deep vein thrombosis (DVT). No pulmonary embolism identified on imaging.\n\n---\n\n**Treatment During Hospitalization**  \n- Initiated anticoagulation therapy with Apixaban 10 mg twice daily upon admission.  \n- No evidence of pulmonary embolism on diagnostic imaging.\n\n---\n\n**Discharge Medications**  \n- Apixaban 5 mg twice daily for 3 months (reduced from inpatient dose to outpatient maintenance dose).\n\n---\n\n**Follow-Up Plan**  \n- Anticoagulation clinic review scheduled in one week to assess therapeutic response, monitor for bleeding or other complications, and adjust therapy as needed.  \n- Patient advised to report any signs of bleeding, swelling, or shortness of breath immediately.\n\n---\n\n**Discharging Physician**  \nDr. Lena Fischer, Vascular Medicine\n\n--- \n\n*This discharge summary is provided for patient education and continuity of care. Ensure adherence to prescribed medication and follow-up appointments.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 309,
+    "total_tokens": 1426,
+    "cost": 0.00036956,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036956,
+      "upstream_inference_prompt_cost": 0.00013781,
+      "upstream_inference_completions_cost": 0.00023175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

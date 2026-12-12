@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085590-Z6UuIweIpTGCiAROlI6g",
+  "object": "chat.completion",
+  "created": 1797085590,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Jia Li\n**Patient ID:** SYN-C26\n**Phone:** +1 202-555-0226\n**Religious affiliation:** Buddhist\n**DOB:** 1983-09-14\n\n**Admission date:** 2026-11-26\n**Discharge date:** 2026-12-02\n\n**Diagnoses:**\n- Left popliteal deep vein thrombosis.\n\n**Treatment:**\n- Apixaban 10 mg twice daily started on admission.\n- No pulmonary embolism identified on imaging.\n\n**Discharge Medications:**\n- Apixaban 5 mg twice daily for 3 months.\n\n**Follow-up:**\n- Anticoagulation clinic review in one week.\n\n**Discharging physician:** Dr. Lena Fischer, Vascular Medicine\n\n**Additional note:** The patient, Jia Li (ID SYN-C26), can be reached at +1 202-555-0226.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1509,
+    "completion_tokens": 226,
+    "total_tokens": 1735,
+    "cost": 0.000158375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000158375,
+      "upstream_inference_prompt_cost": 0.000113175,
+      "upstream_inference_completions_cost": 4.52e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

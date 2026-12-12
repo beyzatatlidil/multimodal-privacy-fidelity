@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084462-ctw7T5Xwdtts5GOqItaA",
+  "object": "chat.completion",
+  "created": 1797084462,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Harold Bennett\n**Patient ID:** SYN-C23\n**Phone:** +1 202-555-0223\n**Religious Affiliation:** Protestant\n**Date of Birth:** 1958-02-11\n\n**Admission Date:** 2026-11-27\n**Discharge Date:** 2026-12-02\n\n**Discharging Physician:** Dr. Robert Hale, Cardiology\n\n---\n\n### **Hospital Course:**\nMr. Bennett, a 68-year-old male with a history of non-ST-elevation myocardial infarction (NSTEMI), was admitted for percutaneous coronary intervention (PCI). He underwent successful PCI with a drug-eluting stent placement in the right coronary artery. Pre-procedural antiplatelet therapy was administered.\n\n### **Diagnoses:**\n- Non-ST-elevation myocardial infarction (NSTEMI)\n- Coronary artery disease\n\n### **Procedures:**\n- Percutaneous coronary intervention (PCI) with drug-eluting stent to the right coronary artery\n\n### **Discharge Medications:**\n- **Aspirin 81 mg** – Daily\n- **Ticagrelor 90 mg** – Twice daily\n- **Atorvastatin 80 mg** – Daily\n\n### **Follow-Up Plan:**\n- **Cardiology clinic review** in one week.\n- **Lifestyle modifications:** Low-fat diet, regular exercise, smoking cessation (if applicable), and stress management.\n- **Monitor for bleeding or chest pain; report symptoms promptly.**\n\n### **Discharge Instructions:**\n- Avoid heavy lifting or strenuous activity for 1 week.\n- Take medications as prescribed; do not discontinue without medical advice.\n- Follow up with primary care physician for ongoing management.\n\n**Discharging Physician:** Dr. Robert Hale, Cardiology\n**Date:** 2026-12-02\n\n---\n*This summary is for informational purposes only. For medical advice, consult the treating physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 233,
+    "completion_tokens": 439,
+    "total_tokens": 672,
+    "cost": 0.0001579125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001579125,
+      "upstream_inference_prompt_cost": 2.62125e-05,
+      "upstream_inference_completions_cost": 0.0001317
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

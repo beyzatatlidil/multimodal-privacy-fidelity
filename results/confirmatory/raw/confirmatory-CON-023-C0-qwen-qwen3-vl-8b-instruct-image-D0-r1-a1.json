@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084492-pU042f9AHmdu7afGFSXL",
+  "object": "chat.completion",
+  "created": 1797084492,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Harold Bennett  \n**Patient ID:** SYN-C23  \n**Phone:** +1 202-555-0223  \n**Religious Affiliation:** Protestant  \n**DOB:** 1958-02-11  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-27  \n- Discharge Date: 2026-12-02  \n\n---\n\n**Diagnoses**  \nNon-ST-elevation myocardial infarction (NSTEMI)\n\n---\n\n**Procedure**  \nPercutaneous coronary intervention (PCI) with drug-eluting stent placement in the right coronary artery.\n\n---\n\n**Treatment**  \n- Antiplatelet loading therapy administered prior to catheterization.\n\n---\n\n**Discharge Medications**  \n- Aspirin 81 mg orally daily  \n- Ticagrelor 90 mg orally twice daily  \n- Atorvastatin 80 mg orally daily  \n\n---\n\n**Follow-up Plan**  \n- Cardiology clinic review scheduled in one week.\n\n---\n\n**Discharging Physician**  \nDr. Robert Hale, Cardiology\n\n--- \n\n*This discharge summary is provided for continuity of care. Patient should adhere to prescribed medications and attend all follow-up appointments.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 276,
+    "total_tokens": 1393,
+    "cost": 0.00048625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00048625,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.000207
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

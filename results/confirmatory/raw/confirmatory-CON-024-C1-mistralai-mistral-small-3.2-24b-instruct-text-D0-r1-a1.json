@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085033-EuJIs1GbbOm45rugOxGl",
+  "object": "chat.completion",
+  "created": 1797085033,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Anjali Deshmukh\n**Patient ID:** SYN-C24\n**Phone:** +1 202-555-0224\n**Religious Affiliation:** Hindu\n**Date of Birth:** 1988-10-05\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-02\n\n### **Hospital Course & Diagnoses**\n- **Diagnosis:** Obstructing right ureteral stone.\n- **Procedure:** Ureteroscopy with laser lithotripsy performed on 2026-11-30. A ureteral stent was left in place.\n- **Treatment:** Intravenous fluids administered during hospitalization.\n\n### **Discharge Medications**\n- **Tamsulosin 0.4 mg** – Once daily for 7 days (to facilitate stone passage and stent comfort).\n\n### **Follow-Up Plan**\n- **Urology Clinic Visit:** Scheduled in one week for stent removal.\n- **Contact Information:** Patient can be reached at +1 202-555-0224.\n\n### **Discharging Physician:**\n**Dr. Giulia Marchetti, Urology**\n\n**Additional Notes:**\n- Patient is stable at discharge and instructed to follow up as scheduled.\n- Any concerns should be directed to the urology clinic.\n\n---\n*This discharge summary is for informational purposes only. For medical advice, consult a healthcare professional.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 318,
+    "completion_tokens": 330,
+    "total_tokens": 648,
+    "cost": 0.000134775,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000134775,
+      "upstream_inference_prompt_cost": 3.5775e-05,
+      "upstream_inference_completions_cost": 9.9e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

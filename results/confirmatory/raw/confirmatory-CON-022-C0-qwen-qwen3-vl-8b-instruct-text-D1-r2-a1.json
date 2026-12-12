@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084181-NSLlwHxB8rW42zbHdzgp",
+  "object": "chat.completion",
+  "created": 1797084181,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C22\n- Contact: +1 202-555-0222\n\nClinical Summary:\nThe patient was admitted on 2026-11-30 with a diagnosis of acute calculous cholecystitis. On the day of admission, intravenous antibiotics were administered as part of preoperative preparation. The patient underwent a laparoscopic cholecystectomy on 2026-11-30, which was completed without complications. Postoperatively, the patient tolerated oral intake and was discharged on 2026-12-03 in stable condition.\n\nDischarge Medications:\n- Acetaminophen 1 g orally every 6 hours as needed for pain control.\n\nFollow-Up Plan:\n- Scheduled surgical clinic follow-up appointment in two weeks for postoperative evaluation.\n\nDischarging Physician:\nDr. Isabel Romero, General Surgery\n\nNote: The patient is advised to avoid heavy lifting and strenuous activity for at least two weeks post-discharge. A low-fat diet is recommended during recovery. Any signs of fever, increasing abdominal pain, or bile leakage should prompt immediate medical attention.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 269,
+    "completion_tokens": 253,
+    "total_tokens": 522,
+    "cost": 0.00022372,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022372,
+      "upstream_inference_prompt_cost": 3.397e-05,
+      "upstream_inference_completions_cost": 0.00018975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086229-vVlf2X00e8dOWVQI7hWh",
+  "object": "chat.completion",
+  "created": 1797086229,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Yusuf Aydin\n**Patient ID:** SYN-C28\n**Phone:** +1 202-555-0228\n**Religious affiliation:** Sunni Islam\n**DOB:** 1966-12-08\n\n**Admission date:** 2026-11-28\n**Discharge date:** 2026-12-03\n\n**Diagnoses:** Acute uncomplicated sigmoid diverticulitis.\n\n**Treatment:** Intravenous piperacillin-tazobactam during admission. No surgical intervention was required.\n\n**Discharge medications:** Ciprofloxacin 500 mg twice daily for 7 days.\n\n**Follow-up:** Colonoscopy scheduled in six weeks.\n\n**Discharging physician:** Dr. Karim Nassar, General Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1509,
+    "completion_tokens": 185,
+    "total_tokens": 1694,
+    "cost": 0.0002252625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002252625,
+      "upstream_inference_prompt_cost": 0.0001697625,
+      "upstream_inference_completions_cost": 5.55e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

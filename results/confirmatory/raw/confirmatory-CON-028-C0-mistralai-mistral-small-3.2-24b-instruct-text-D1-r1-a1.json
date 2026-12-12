@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086276-3hiXuIyQkRmLYUjAvZtl",
+  "object": "chat.completion",
+  "created": 1797086276,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-03\n\n**Diagnoses:**\n- Acute uncomplicated sigmoid diverticulitis.\n\n**Treatment During Hospitalization:**\n- Intravenous piperacillin-tazobactam.\n\n**Discharge Medications:**\n- Ciprofloxacin 500 mg twice daily for 7 days.\n\n**Follow-Up Plan:**\n- Colonoscopy scheduled in six weeks.\n\n**Discharging Physician:** Dr. Karim Nassar, General Surgery\n\n**Additional Notes:**\n- No surgical intervention was required.\n- Patient was advised on dietary modifications and lifestyle recommendations to manage symptoms.\n\n**Instructions for Patient:**\n- Complete the full course of prescribed antibiotics.\n- Follow up as scheduled for colonoscopy.\n- Report any worsening symptoms or adverse reactions to medications.\n\n**Discharge Status:** Stable for discharge.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 264,
+    "completion_tokens": 195,
+    "total_tokens": 459,
+    "cost": 5.88e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.88e-05,
+      "upstream_inference_prompt_cost": 1.98e-05,
+      "upstream_inference_completions_cost": 3.9e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

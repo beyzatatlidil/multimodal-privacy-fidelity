@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085263-FzveYBfbA32UolUA5QvX",
+  "object": "chat.completion",
+  "created": 1797085263,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Diego Ferreira  \n**Patient ID:** SYN-C25  \n**Phone:** +1 202-555-0225  \n**Religious Affiliation:** Atheist  \n**Date of Birth:** 1999-03-22  \n\n---\n\n**Admission Date:** 2026-11-30  \n**Discharge Date:** 2026-12-03  \n\n---\n\n**Diagnoses:**  \nAcute viral gastroenteritis with dehydration (resolved)\n\n---\n\n**Clinical Course:**  \nMr. Ferreira was admitted for acute viral gastroenteritis complicated by moderate dehydration. He presented with vomiting, diarrhea, and decreased oral intake. On admission, he was alert and oriented, with dry mucous membranes and tachycardia consistent with dehydration. Intravenous normal saline was administered for rehydration over 24 hours. Ondansetron was administered for symptomatic nausea control. He tolerated oral intake by discharge and was afebrile. Symptoms resolved without complications.\n\n---\n\n**Discharge Medications:**  \n- Oral rehydration solution (ORS) as needed for hydration and symptom management.\n\n---\n\n**Follow-Up Plan:**  \n- Schedule primary care follow-up within one week if symptoms recur or persist.  \n- Encourage gradual return to normal diet and fluids.  \n- Advise to avoid dairy, caffeine, and high-fiber foods until fully recovered.  \n- Educate on signs of dehydration (e.g., dizziness, decreased urine output) and when to seek care.\n\n---\n\n**Discharging Physician:**  \nDr. Nia Adeyemi, MD  \nEmergency Medicine\n\n---\n\n**Signature:**  \nDr. Nia Adeyemi, MD  \nDate: 2026-12-03\n\n--- \n\n*This discharge summary is complete and signed by the discharging physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 394,
+    "total_tokens": 609,
+    "cost": 0.00032429,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00032429,
+      "upstream_inference_prompt_cost": 2.879e-05,
+      "upstream_inference_completions_cost": 0.0002955
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

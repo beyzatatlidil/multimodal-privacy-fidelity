@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085152-aebHvgPXs6mpNnwjKjvB",
+  "object": "chat.completion",
+  "created": 1797085152,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C24\n- Contact: +1 202-555-0224\n\nDischarge Summary\n\nAdmission Date: 2026-11-30  \nDischarge Date: 2026-12-02\n\nDiagnosis: Obstructing right ureteral stone\n\nProcedure: Ureteroscopy with laser lithotripsy performed on 2026-11-30. Ureteral stent was placed and left in situ.\n\nTreatment During Admission: Intravenous fluids administered to support hydration and manage symptoms.\n\nDischarge Medications: Tamsulosin 0.4 mg orally once daily for 7 days to aid urinary tract dilation and facilitate stent comfort.\n\nFollow-Up Plan: Scheduled urology clinic visit within one week for removal of the ureteral stent.\n\nDischarging Physician: Dr. Giulia Marchetti, Urology\n\nNote: Patient is advised to monitor for signs of infection (fever, chills, increased pain, or hematuria) and to follow up as scheduled. Adequate hydration is encouraged. Avoid heavy lifting or strenuous activity until cleared by the provider.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 371,
+    "completion_tokens": 257,
+    "total_tokens": 628,
+    "cost": 0.0002439,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002439,
+      "upstream_inference_prompt_cost": 5.115e-05,
+      "upstream_inference_completions_cost": 0.00019275
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

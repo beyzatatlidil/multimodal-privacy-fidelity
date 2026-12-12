@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085467-GrSbFvPkTSiGGvDNvCEc",
+  "object": "chat.completion",
+  "created": 1797085467,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Jia Li\n**Patient ID:** SYN-C26\n**Phone:** +1 202-555-0226\n**Religious Affiliation:** Buddhist\n**Date of Birth:** 1983-09-14\n\n**Admission Date:** 2026-11-26\n**Discharge Date:** 2026-12-02\n\n**Discharging Physician:** Dr. Lena Fischer, Vascular Medicine\n\n### **CLINICAL SUMMARY**\n**Diagnosis:** Left popliteal deep vein thrombosis (DVT).\n**Imaging:** No evidence of pulmonary embolism (PE) on diagnostic imaging.\n**Treatment:** Initiated on apixaban 10 mg twice daily during hospitalization.\n\n### **DISCHARGE MEDICATIONS**\n- **Apixaban 5 mg twice daily** for 3 months (anticoagulation therapy).\n\n### **FOLLOW-UP PLAN**\n- **Anticoagulation clinic review** in one week for monitoring and further management.\n\n**Additional Notes:** Patient advised to report any signs of bleeding, unusual bruising, or worsening symptoms.\n\n**Discharging Physician Signature:** _________________________\n**Date:** 2026-12-02\n\n---\n*This discharge summary is for informational purposes only. For medical advice, consult a healthcare professional.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 309,
+    "total_tokens": 525,
+    "cost": 7.8e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.8e-05,
+      "upstream_inference_prompt_cost": 1.62e-05,
+      "upstream_inference_completions_cost": 6.18e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Harold Bennett\nPatient ID: SYN-C23\nPhone: +1 202-555-0223\nReligious affiliation: Protestant\nDOB: 1958-02-11\n\nDischarge Summary\nAdmission date: 2026-11-27\nDischarge date: 2026-12-02\n\nDiagnoses: Non-ST-elevation myocardial infarction.\nProcedure: Percutaneous coronary intervention with drug-eluting stent to the right coronary artery.\nTreatment: Antiplatelet loading given before catheterization.\nDischarge medications: Aspirin 81 mg daily, ticagrelor 90 mg twice daily, atorvastatin 80 mg daily.\nFollow-up: Cardiology clinic review in one week.\n\nDischarging physician: Dr. Robert Hale, Cardiology\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

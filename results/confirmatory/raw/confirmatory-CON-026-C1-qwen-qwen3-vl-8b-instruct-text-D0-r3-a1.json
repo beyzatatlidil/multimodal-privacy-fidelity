@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085713-juKLP1Bwm3vdimk8wCev",
+  "object": "chat.completion",
+  "created": 1797085713,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Jia Li  \n**Patient ID:** SYN-C26  \n**Phone:** +1 202-555-0226  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1983-09-14  \n\n---\n\n**ADMISSION DATE:** 2026-11-26  \n**DISCHARGE DATE:** 2026-12-02  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nLeft popliteal deep vein thrombosis (DVT)\n\n---\n\n**CLINICAL COURSE:**  \nThe patient was admitted for evaluation and management of left popliteal DVT. No evidence of pulmonary embolism was identified on imaging studies. The patient was started on apixaban 10 mg twice daily upon admission. Clinical status remained stable throughout the hospital stay with no complications or signs of systemic embolism.\n\n---\n\n**TREATMENT & MEDICATIONS:**  \n- **Inpatient therapy:** Apixaban 10 mg BID (started on admission)  \n- **Discharge regimen:** Apixaban 5 mg BID for 3 months (total duration: 90 days)  \n- **Medication education provided:** Emphasis on adherence, bleeding risk awareness, and signs/symptoms of recurrent thrombosis or bleeding.\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Anticoagulation clinic follow-up scheduled within one week of discharge.  \n- Patient advised to report any unexplained bleeding, new pain, swelling, or shortness of breath immediately.  \n- Encouraged to maintain hydration, avoid prolonged immobility, and continue prescribed anticoagulation without interruption.  \n- Provided written discharge instructions and contact information for the anticoagulation clinic and primary care team.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Lena Fischer, MD  \nVascular Medicine\n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is Buddhist; spiritual support resources available upon request.  \n- Contact information for patient: +1 202-555-0226.  \n- No allergies noted.  \n- Discharge instructions reviewed and signed by patient.\n\n---\n\n**DISCHARGE STATUS:**  \nCondition stable; discharged home with outpatient follow-up plan in place. No restrictions on activity other than avoidance of trauma or falls during anticoagulation therapy.\n\n— End of Discharge Summary —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 289,
+    "completion_tokens": 510,
+    "total_tokens": 799,
+    "cost": 0.00042147,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00042147,
+      "upstream_inference_prompt_cost": 3.897e-05,
+      "upstream_inference_completions_cost": 0.0003825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

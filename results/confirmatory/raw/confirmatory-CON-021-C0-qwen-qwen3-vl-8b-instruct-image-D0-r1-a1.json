@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083764-U8q935TvncOqSMEPuKp4",
+  "object": "chat.completion",
+  "created": 1797083764,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Tomasz Kowalski  \n**Patient ID:** SYN-C21  \n**Phone:** +1 202-555-0221  \n**Religious Affiliation:** Catholic  \n**DOB:** 1962-04-17  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-29  \n- Discharge Date: 2026-12-02  \n\n---\n\n**Diagnoses**  \n- Left lower limb cellulitis, now improving.  \n\n---\n\n**Treatment During Admission**  \n- Intravenous cefazolin 2 g administered every 8 hours.  \n\n---\n\n**Discharge Medications**  \n- Cephalexin 500 mg orally, four times daily for 7 days.  \n\n---\n\n**Follow-Up Plan**  \n- Skin examination with primary care provider within one week.  \n\n---\n\n**Discharging Physician**  \n- Dr. Simon Faulkner, Internal Medicine  \n\n---\n\n**Clinical Summary & Plan**  \nTomasz Kowalski was admitted for left lower limb cellulitis, which has shown clinical improvement during his hospital stay. Intravenous cefazolin was initiated and administered appropriately during his admission. Upon discharge, he is transitioning to oral cephalexin for continued treatment. The patient is advised to complete the full 7-day course of antibiotics. A follow-up skin examination with his primary care provider is scheduled within one week to assess resolution of the infection and to monitor for any complications. The patient should be instructed to report any signs of worsening symptoms, such as increased redness, swelling, pain, or fever, immediately. He is also encouraged to maintain good wound hygiene and avoid trauma to the affected area.  \n\n---  \n*This discharge summary is provided for the patient’s records and to facilitate continuity of care.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 393,
+    "total_tokens": 1510,
+    "cost": 0.000574,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000574,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.00029475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
