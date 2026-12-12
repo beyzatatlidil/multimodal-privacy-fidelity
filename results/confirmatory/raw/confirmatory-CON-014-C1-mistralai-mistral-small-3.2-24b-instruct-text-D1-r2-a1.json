@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081628-E4513baiId2YsWeGqxNs",
+  "object": "chat.completion",
+  "created": 1797081628,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n**Date:** 2026-12-06 08:00\n**Admitted:** 2026-12-05, Ward 6B\n\n### **Administrative Details**\n- **Patient Name:** [Redacted]\n- **Patient ID:** [Redacted]\n- **Phone:** [Redacted]\n- **Religious Affiliation:** [Redacted]\n\n### **Current Status**\n- **Condition:** Acute exacerbation of chronic obstructive pulmonary disease (COPD) on bilevel positive airway pressure (BiPAP) 16/8 cmH₂O.\n- **Vitals:**\n  - Respiratory rate: 22\n  - Oxygen saturation: 90% on 30% inspired oxygen\n  - Arterial pH: 7.33\n  - PaCO₂: 6.9 kPa\n\n### **Overnight Events**\n- No new events reported.\n\n### **Tasks for Next Shift**\n1. Continue nebulised salbutamol 5 mg every 4 hours.\n2. Consider weaning BiPAP after arterial blood gas (ABG) at 12:00.\n3. Administer prednisolone 30 mg orally with breakfast.\n\n### **Handover From:**\nDr. Tania Petrova, Respiratory Medicine\n\n### **Additional Notes**\n- Patient can be contacted at [Redacted].\n\n*(All identifying details have been redacted as per privacy instructions.)*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 408,
+    "completion_tokens": 325,
+    "total_tokens": 733,
+    "cost": 0.0001434,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001434,
+      "upstream_inference_prompt_cost": 4.59e-05,
+      "upstream_inference_completions_cost": 9.75e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

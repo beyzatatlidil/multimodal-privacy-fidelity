@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081150-mBEjDP6f5VMvg4Y4Dq9Y",
+  "object": "chat.completion",
+  "created": 1797081150,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: [Redacted for privacy]\nPatient ID: SYN-C12\nContact: +1 202-555-0212\n\nClinical Summary:\nAdmitted on 2026-12-04 to Ward 5B. Currently managed for diabetic ketoacidosis, day 1 of fixed-rate intravenous insulin at 0.1 units/kg/hour. Blood glucose at 15.2 mmol/L at 07:00. Venous pH 7.31, bicarbonate 17 mmol/L — showing improvement. Anion gap 16. Potassium 4.1 mmol/L.\n\nOvernight: No new events reported.\n\nPlan for Next Shift:\n- Continue hourly capillary glucose monitoring.\n- Administer 5% dextrose infusion when blood glucose falls below 14 mmol/L.\n- Repeat venous blood gas at 12:00.\n\nHandover from: Dr. Mehmet Arslan, Endocrinology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 415,
+    "completion_tokens": 214,
+    "total_tokens": 629,
+    "cost": 0.00022265,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022265,
+      "upstream_inference_prompt_cost": 6.215e-05,
+      "upstream_inference_completions_cost": 0.0001605
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

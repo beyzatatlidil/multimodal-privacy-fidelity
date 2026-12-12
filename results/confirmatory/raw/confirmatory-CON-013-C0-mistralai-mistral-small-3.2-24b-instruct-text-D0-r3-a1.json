@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081208-vmvM03tZPrE8HmT4Yyt0",
+  "object": "chat.completion",
+  "created": 1797081208,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-07 08:00\n**Handover From:** Dr. Sofia Andreadis, Gastroenterology\n\n---\n\n### **Administrative Details**\n- **Patient Name:** Viktor Novak\n- **Patient ID:** SYN-C13\n- **Phone:** +1 202-555-0213\n- **Religious Affiliation:** Eastern Orthodox\n- **DOB:** 1959-03-14\n- **Admitted:** 2026-12-06, Ward 7A\n\n---\n\n### **Clinical Summary**\n- **Diagnosis:** Upper gastrointestinal (GI) bleed from a duodenal ulcer.\n- **Current Status:**\n  - Stable post-endoscopic haemostatic clipping (performed last evening).\n  - **Haemoglobin (06:00):** 92 g/L.\n  - **Vital Signs (06:00):** HR 84, BP 118/72.\n- **Overnight Events:** None new.\n\n---\n\n### **Plan for Next Shift**\n1. **Medications:**\n   - Continue **intravenous pantoprazole 8 mg/hour**.\n2. **Monitoring:**\n   - Repeat **haemoglobin at 12:00**.\n3. **NPO Status:**\n   - Keep **nil by mouth (NBM)** until review at **16:00**.\n\n---\n\n**Handover Complete.**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 273,
+    "completion_tokens": 334,
+    "total_tokens": 607,
+    "cost": 8.7275e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.7275e-05,
+      "upstream_inference_prompt_cost": 2.0475e-05,
+      "upstream_inference_completions_cost": 6.68e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

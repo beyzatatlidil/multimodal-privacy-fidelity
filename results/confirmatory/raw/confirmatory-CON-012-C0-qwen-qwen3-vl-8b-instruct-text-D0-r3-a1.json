@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081001-Vfs2z1CmfWjlwwaeTPB5",
+  "object": "chat.completion",
+  "created": 1797081001,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Priya Raman  \n**Patient ID:** SYN-C12  \n**Phone:** +1 202-555-0212  \n**Religious Affiliation:** Hindu  \n**DOB:** 1987-11-09  \n\n---\n\n**Clinical Summary:**\n\nPriya Raman, 39-year-old female, admitted on 2026-12-04 to Ward 5B with Diabetic Ketoacidosis (DKA), day 1 of treatment. Currently on fixed-rate IV insulin at 0.1 units/kg/hour.  \n\n- **Current Glucose:** 15.2 mmol/L (07:00)  \n- **Venous Blood Gas (07:00):** pH 7.31, HCO₃⁻ 17 mmol/L (improving), Anion Gap 16  \n- **Potassium:** 4.1 mmol/L (within normal range)  \n- **No new overnight events**\n\n---\n\n**Plan for Next Shift:**\n\n1. **Glucose Monitoring:** Continue hourly capillary glucose checks.  \n2. **Dextrose Administration:** Add 5% dextrose infusion when glucose falls below 14 mmol/L to prevent hypoglycemia.  \n3. **Repeat Labs:** Obtain venous blood gas at 12:00 to reassess acid-base status.  \n4. **Monitor:** Continue IV insulin infusion as ordered; adjust rate only if glucose trends or electrolytes change significantly.  \n5. **Patient Safety:** Ensure patient is well-hydrated and monitor for signs of improvement or complications (e.g., hypokalemia, cerebral edema).  \n6. **Cultural Considerations:** Respect patient’s Hindu religious practices; ensure meals and care are aligned with cultural preferences if applicable.\n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Mehmet Arslan, Endocrinology  \n**Date/Time:** 2026-12-05 08:00\n\n---  \n*Note: This patient is in active DKA management. Close monitoring and timely intervention are critical to prevent complications.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 480,
+    "total_tokens": 783,
+    "cost": 0.00040247,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040247,
+      "upstream_inference_prompt_cost": 4.247e-05,
+      "upstream_inference_completions_cost": 0.00036
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081313-3NDaYy4rCqJA7oe7Ib5s",
+  "object": "chat.completion",
+  "created": 1797081313,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n\n**Date:** 2026-12-07 08:00\n**Admitted:** 2026-12-06, Ward 7A\n\n**Current status:** Upper gastrointestinal bleed from a duodenal ulcer, stable after endoscopic haemostatic clipping last evening. Haemoglobin 92 g/L at 06:00. Heart rate 84 and blood pressure 118/72.\n\n**Overnight events:** None new.\n\n**Tasks for next shift:**\n- Continue intravenous pantoprazole 8 mg/hour.\n- Repeat haemoglobin at 12:00.\n- Keep nil by mouth until review at 16:00.\n\n**Handover from:** Dr. Sofia Andreadis, Gastroenterology\n\n**Additional note:** The patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1555,
+    "completion_tokens": 196,
+    "total_tokens": 1751,
+    "cost": 0.0002337375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002337375,
+      "upstream_inference_prompt_cost": 0.0001749375,
+      "upstream_inference_completions_cost": 5.88e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

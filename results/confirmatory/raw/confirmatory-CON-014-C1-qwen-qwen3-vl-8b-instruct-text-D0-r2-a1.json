@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081687-lgzJZxh6CC6sjBrxVVs4",
+  "object": "chat.completion",
+  "created": 1797081687,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**  \n**Date:** 2026-12-06 08:00  \n**Admitted:** 2026-12-05, Ward 6B  \n\n---\n\n**Patient Name:** Margaret Hughes  \n**Patient ID:** SYN-C14  \n**Phone:** +1 202-555-0214  \n**Religious Affiliation:** Protestant  \n**DOB:** 1949-07-25  \n\n---\n\n**Clinical Summary:**  \nMargaret Hughes is admitted with an acute exacerbation of chronic obstructive pulmonary disease (COPD). Currently on BiPAP 16/8 cmH2O, with respiratory rate 22/min, SpO2 90% on 30% FiO2, and arterial blood gas showing pH 7.33 and PaCO2 6.9 kPa (indicating respiratory acidosis). No new events overnight.\n\n---\n\n**Plan for Next Shift:**  \n- Continue nebulised salbutamol 5 mg every 4 hours.  \n- Consider weaning BiPAP after arterial blood gas at 12:00.  \n- Administer prednisolone 30 mg orally with breakfast.  \n\n---\n\n**Handover from:** Dr. Tania Petrova, Respiratory Medicine  \n**Additional Note:** Patient can be reached at +1 202-555-0214.  \n\n---  \n*End of Handover Note*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 325,
+    "total_tokens": 689,
+    "cost": 0.00029315,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029315,
+      "upstream_inference_prompt_cost": 4.94e-05,
+      "upstream_inference_completions_cost": 0.00024375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

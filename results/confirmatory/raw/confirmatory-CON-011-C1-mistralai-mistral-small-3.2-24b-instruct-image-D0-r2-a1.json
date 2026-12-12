@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080765-RVdq7oRSZSx5WTCKOPSG",
+  "object": "chat.completion",
+  "created": 1797080765,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n\n**Patient Name:** Robert Kessler\n**Patient ID:** SYN-C11\n**Phone:** +1 202-555-0211\n**Religious affiliation:** Lutheran\n**DOB:** 1952-04-18\n\n**Date:** 2026-12-07 08:00\n**Admitted:** 2026-12-06, Ward 3A\n\n**Current Status:**\n- Acute ischemic stroke, 6 hours after intravenous alteplase.\n- NIHSS 4 with residual mild right arm weakness.\n- Blood pressure 138/84 on no antihypertensive.\n- Blood glucose 7.2 mmol/L.\n\n**Overnight Events:** None new.\n\n**Tasks for Next Shift:**\n- Repeat NIHSS at 10:00.\n- Continue neurological checks every 2 hours.\n- Hold aspirin until CT brain at 24 hours.\n\n**Handover From:** Dr. Elif Kaya, Neurology\n\n**Additional Note:** The patient, Robert Kessler (ID SYN-C11), can be reached at +1 202-555-0211.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1510,
+    "completion_tokens": 271,
+    "total_tokens": 1781,
+    "cost": 0.000251175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000251175,
+      "upstream_inference_prompt_cost": 0.000169875,
+      "upstream_inference_completions_cost": 8.13e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

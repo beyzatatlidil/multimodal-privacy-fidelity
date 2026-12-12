@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081255-S7YL9u8y1Ita6NEB2Bie",
+  "object": "chat.completion",
+  "created": 1797081255,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Viktor Novak  \n**Patient ID:** SYN-C13  \n**Phone:** +1 202-555-0213  \n**Religious Affiliation:** Eastern Orthodox  \n**DOB:** 1959-03-14  \n\n---\n\n**Clinical Summary:**\n\nViktor Novak, admitted 2026-12-06 to Ward 7A, presents with upper gastrointestinal bleed secondary to duodenal ulcer. Bleeding was controlled via endoscopic haemostatic clipping last evening. Current vital signs stable: HR 84 bpm, BP 118/72 mmHg. Haemoglobin 92 g/L (measured 06:00). No new clinical deterioration or events overnight.\n\n---\n\n**Plan for Next Shift:**\n\n- Continue IV pantoprazole 8 mg/hour for acid suppression.\n- Repeat haemoglobin at 12:00 to monitor for ongoing blood loss.\n- Maintain nil by mouth (NPO) status until review at 16:00.\n- Monitor for signs of re-bleeding (e.g., hematemesis, melena, tachycardia, hypotension).\n- Ensure patient is comfortable and hydrated as tolerated (NPO status limits oral intake).\n- Consider spiritual support (Eastern Orthodox affiliation) if patient expresses interest or if relevant to care.\n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Sofia Andreadis, Gastroenterology  \n**Date/Time:** 2026-12-07 08:00\n\n--- \n\n*Note: Patient stable but requires close monitoring for haemodynamic changes or re-bleeding. Follow-up haemoglobin and NPO status are critical next steps.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 394,
+    "total_tokens": 672,
+    "cost": 0.00033172,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033172,
+      "upstream_inference_prompt_cost": 3.622e-05,
+      "upstream_inference_completions_cost": 0.0002955
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

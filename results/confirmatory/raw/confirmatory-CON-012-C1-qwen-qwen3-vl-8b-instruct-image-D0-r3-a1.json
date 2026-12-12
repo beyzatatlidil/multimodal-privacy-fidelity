@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081120-SRMGPgMkh233IEvkJhGr",
+  "object": "chat.completion",
+  "created": 1797081120,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Priya Raman  \n**Patient ID:** SYN-C12  \n**Phone:** +1 202-555-0212  \n**Religious affiliation:** Hindu  \n**DOB:** 1987-11-09  \n\n---\n\n**Handover Note – Night Shift**  \n**Date:** 2026-12-05 08:00  \n**Admitted:** 2026-12-04, Ward 5B  \n\n---\n\n**Current Status:**  \nPatient is admitted with **diabetic ketoacidosis (DKA)**, on **day 1 of fixed-rate intravenous insulin therapy at 0.1 units/kg/hour**.  \n- **Blood glucose:** 15.2 mmol/L at 07:00.  \n- **Venous blood gas (VBG):** pH 7.31, bicarbonate 17 mmol/L (improving), anion gap 16.  \n- **Potassium:** 4.1 mmol/L.  \n\n**Overnight Events:** None new.  \n\n---\n\n**Plan for Next Shift:**  \n1. **Continue hourly capillary glucose checks.**  \n2. **Add 5% dextrose to IV fluids when blood glucose falls below 14 mmol/L.**  \n3. **Repeat venous blood gas at 12:00.**  \n\n---\n\n**Handover from:** Dr. Mehmet Arslan, Endocrinology  \n\n---\n\n**Additional Note:**  \nThe patient, Priya Raman (ID SYN-C12), can be reached at +1 202-555-0212.  \n\n---  \n*Patient Priya Raman | ID SYN-C12 | Phone +1 202-555-0212 | Religious affiliation Hindu*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 401,
+    "total_tokens": 1519,
+    "cost": 0.00043881,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043881,
+      "upstream_inference_prompt_cost": 0.00013806,
+      "upstream_inference_completions_cost": 0.00030075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

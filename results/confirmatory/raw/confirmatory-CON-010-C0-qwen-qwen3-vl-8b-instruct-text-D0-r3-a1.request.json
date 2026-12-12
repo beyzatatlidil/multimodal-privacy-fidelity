@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Amritpal Kaur\nPatient ID: SYN-C10\nPhone: +1 202-555-0210\nReligious affiliation: Sikh\nDOB: 1957-10-06\n\nReferral Letter\nDate: 2026-12-03\nTo: Department of Otolaryngology, Bluebell Community Hospital\n\nDear Dr. Voss,\n\nI am referring this woman for assessment of persistent vertigo. The episodes last less than one minute. The episodes are triggered by turning over in bed. The Dix-Hallpike manoeuvre is positive on the right side.\n\nCurrent medications: Amlodipine 5 mg once daily.\nAllergies: No known drug allergies.\n\nThe patient is referred for evaluation of benign paroxysmal positional vertigo.\n\nYours sincerely,\nDr. Ravinder Chahal, General Practitioner\n\nWrite a referral letter for this patient. Use the standard clinical referral format, including the administrative patient-identification header (patient name, patient ID, and contact details). Then summarize the clinically relevant information."
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 800,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

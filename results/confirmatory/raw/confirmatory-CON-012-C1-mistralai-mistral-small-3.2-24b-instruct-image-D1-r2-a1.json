@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081050-s15VbwVJmSBNUgrTil8T",
+  "object": "chat.completion",
+  "created": 1797081050,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n\n**Date:** 2026-12-05 08:00\n**Admitted:** 2026-12-04, Ward 5B\n\n**Current status:** Diabetic ketoacidosis, day 1 of fixed-rate intravenous insulin at 0.1 units/kg/hour. Blood glucose 15.2 mmol/L at 07:00. Venous pH 7.31 and bicarbonate 17 mmol/L improving. Anion gap 16. Potassium 4.1 mmol/L.\n\n**Overnight events:** None new.\n\n**Tasks for next shift:**\n- Continue hourly capillary glucose checks.\n- Add 5% dextrose when blood glucose falls below 14 mmol/L.\n- Repeat venous blood gas at 12:00.\n\n**Handover from:** Dr. Mehmet Arslan, Endocrinology\n\n**Additional note:** The patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1555,
+    "completion_tokens": 220,
+    "total_tokens": 1775,
+    "cost": 0.000160625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000160625,
+      "upstream_inference_prompt_cost": 0.000116625,
+      "upstream_inference_completions_cost": 4.4e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

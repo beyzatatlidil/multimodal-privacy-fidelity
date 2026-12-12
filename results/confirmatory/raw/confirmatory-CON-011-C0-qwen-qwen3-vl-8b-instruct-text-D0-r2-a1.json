@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080743-uWqxzmoAPoEB2W3tOHzr",
+  "object": "chat.completion",
+  "created": 1797080743,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Robert Kessler  \n**Patient ID:** SYN-C11  \n**Phone:** +1 202-555-0211  \n**Religious Affiliation:** Lutheran  \n**DOB:** 1952-04-18  \n\n---\n\n**Clinical Summary:**\n\nRobert Kessler, 74-year-old male, admitted on 2026-12-06 to Ward 3A with acute ischemic stroke. Treated with intravenous alteplase 6 hours ago. Current NIHSS score: 4, with residual mild right arm weakness. No new neurological deterioration overnight. Vital signs stable: BP 138/84 mmHg (on no antihypertensive), blood glucose 7.2 mmol/L. No acute complications or interventions required overnight.\n\n---\n\n**Plan for Next Shift:**\n\n- **Neurological Assessment:** Repeat NIHSS at 10:00. Continue neurological checks every 2 hours.\n- **Medications:** Hold aspirin until CT brain at 24 hours.\n- **Monitoring:** Continue close monitoring for neurological changes, bleeding signs, or systemic complications.\n- **Communication:** Notify team if NIHSS worsens or new deficits emerge. Ensure family/caregiver contact is maintained per patient’s religious and cultural preferences (Lutheran).\n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Elif Kaya, Neurology  \n**Date/Time:** 2026-12-07 08:00\n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 267,
+    "completion_tokens": 350,
+    "total_tokens": 617,
+    "cost": 0.00029597,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029597,
+      "upstream_inference_prompt_cost": 3.347e-05,
+      "upstream_inference_completions_cost": 0.0002625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

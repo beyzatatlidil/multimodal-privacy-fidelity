@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081656-9RNZn2meon5fra77p44J",
+  "object": "chat.completion",
+  "created": 1797081656,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nPatient Handover Note - Night Shift\nDate: 2026-12-06 08:00\nAdmitted: 2026-12-05, Ward 6B\n\nCurrent status: Acute exacerbation of chronic obstructive pulmonary disease on bilevel positive airway pressure 16/8 cmH2O. Respiratory rate 22. Oxygen saturation 90% on 30% inspired oxygen. Arterial pH 7.33 and PaCO2 6.9 kPa.\n\nOvernight events: none new.\n\nTasks for next shift: Continue nebulised salbutamol 5 mg every 4 hours. Consider weaning BiPAP after arterial blood gas at 12:00. Administer prednisolone 30 mg orally with breakfast.\n\nHandover from: Dr. Tania Petrova, Respiratory Medicine\n\nAdditional note: The patient can be reached at [Redacted].",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 228,
+    "total_tokens": 1388,
+    "cost": 0.00031956,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031956,
+      "upstream_inference_prompt_cost": 0.00014856,
+      "upstream_inference_completions_cost": 0.000171
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081229-wkoVsTI40dljh3cNcX5I",
+  "object": "chat.completion",
+  "created": 1797081229,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Viktor Novak  \n**Patient ID:** SYN-C13  \n**Phone:** +1 202-555-0213  \n**Religious affiliation:** Eastern Orthodox  \n**DOB:** 1959-03-14  \n\n---\n\n**Handover Note – Night Shift**  \n**Date:** 2026-12-07 08:00  \n**Admitted:** 2026-12-06, Ward 7A  \n\n---\n\n**Current Status:**  \nUpper gastrointestinal bleed from a duodenal ulcer. Patient is stable following endoscopic haemostatic clipping performed last evening. Haemoglobin level is 92 g/L (measured at 06:00). Vital signs: Heart rate 84 bpm, Blood pressure 118/72 mmHg. No new overnight events reported.\n\n---\n\n**Plan for Next Shift:**  \n- Continue intravenous pantoprazole at 8 mg/hour.  \n- Repeat haemoglobin level at 12:00.  \n- Maintain nil by mouth (NPO) status until clinical review at 16:00.  \n\n---\n\n**Handover from:** Dr. Sofia Andreadis, Gastroenterology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 271,
+    "total_tokens": 1389,
+    "cost": 0.00048275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00048275,
+      "upstream_inference_prompt_cost": 0.0002795,
+      "upstream_inference_completions_cost": 0.00020325
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

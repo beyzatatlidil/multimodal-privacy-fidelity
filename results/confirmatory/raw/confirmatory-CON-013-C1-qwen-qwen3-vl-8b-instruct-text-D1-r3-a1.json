@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081412-QknuuFvx6k0HpbKH50gT",
+  "object": "chat.completion",
+  "created": 1797081412,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: Viktor Novak  \nPatient ID: SYN-C13  \nPhone: +1 202-555-0213  \nReligious affiliation: Eastern Orthodox\n\n—\n\nClinical Summary:  \nAdmitted on 2026-12-06 to Ward 7A for upper gastrointestinal bleed secondary to duodenal ulcer. Patient is currently stable following endoscopic haemostatic clipping performed the previous evening. Most recent haemoglobin level at 06:00 was 92 g/L. Vital signs: heart rate 84 bpm, blood pressure 118/72 mmHg. No new clinical events overnight.\n\nPlan:  \n- Continue intravenous pantoprazole at 8 mg/hour.  \n- Repeat haemoglobin at 12:00.  \n- Maintain nil by mouth status until review at 16:00.  \n\nHandover from: Dr. Sofia Andreadis, Gastroenterology  \nDate: 2026-12-07 08:00  \nNext shift responsible: [To be filled by incoming team]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 239,
+    "total_tokens": 628,
+    "cost": 0.00022658,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 384,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022658,
+      "upstream_inference_prompt_cost": 4.733e-05,
+      "upstream_inference_completions_cost": 0.00017925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

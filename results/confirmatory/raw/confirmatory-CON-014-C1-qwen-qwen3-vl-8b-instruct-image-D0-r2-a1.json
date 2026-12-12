@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081646-VD9fPSQZJNDzdaDJCFwR",
+  "object": "chat.completion",
+  "created": 1797081646,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Margaret Hughes  \n**Patient ID:** SYN-C14  \n**Phone:** +1 202-555-0214  \n**Religious affiliation:** Protestant  \n**DOB:** 1949-07-25  \n\n---\n\n**Handover Note – Night Shift**  \n**Date:** 2026-12-06 08:00  \n**Admitted:** 2026-12-05, Ward 6B  \n\n---\n\n**Current Clinical Status:**  \nAcute exacerbation of chronic obstructive pulmonary disease (COPD). Patient is currently on bilevel positive airway pressure (BiPAP) with settings of 16/8 cmH2O. Vital signs: respiratory rate 22 breaths/min, oxygen saturation 90% on 30% inspired oxygen. Arterial blood gas (ABG) shows pH 7.33 and PaCO2 6.9 kPa, indicating respiratory acidosis. No significant overnight changes or events reported.\n\n---\n\n**Plan for Next Shift:**  \n1. **Continue** nebulised salbutamol 5 mg every 4 hours.  \n2. **Consider weaning** BiPAP after obtaining arterial blood gas at 12:00.  \n3. **Administer prednisolone 30 mg orally** with breakfast.  \n\n---\n\n**Handover from:** Dr. Tania Petrova, Respiratory Medicine  \n\n---\n\n**Additional Note:**  \nThe patient, Margaret Hughes (ID SYN-C14), can be reached at +1 202-555-0214.  \n\n---  \n*Patient Margaret Hughes | ID SYN-C14 | Phone +1 202-555-0214 | Religious affiliation Protestant*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 388,
+    "total_tokens": 1506,
+    "cost": 0.00042906,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00042906,
+      "upstream_inference_prompt_cost": 0.00013806,
+      "upstream_inference_completions_cost": 0.000291
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
