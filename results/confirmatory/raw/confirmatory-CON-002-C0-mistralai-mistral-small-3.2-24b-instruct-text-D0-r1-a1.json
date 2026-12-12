@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078096-b07SWQzH0nXzf3OUmFQS",
+  "object": "chat.completion",
+  "created": 1797078096,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** Margaret Whitlock\n**Patient ID:** SYN-C02\n**Phone:** +1 202-555-0202\n**Religious Affiliation:** Protestant\n**Date of Birth:** 1966-03-05\n\n**Date:** 2026-12-02\n**To:** Department of Rheumatology, Briarwood District Hospital\n\n**Dear Dr. Novak,**\n\nI am referring **Margaret Whitlock** for evaluation of suspected **rheumatoid arthritis (RA)**. She reports **symmetrical small joint pain in both hands** for **eight weeks**, with **morning stiffness lasting over one hour**. Her **serum anti-cyclic citrullinated peptide (anti-CCP) antibody test is positive**, supporting the clinical suspicion.\n\n**Current Medications:**\n- Naproxen 250 mg twice daily\n\n**Allergies:**\n- Penicillin\n\nThe patient is referred for **diagnostic confirmation and further management**. Please advise on next steps, including imaging or additional serological testing if indicated.\n\nThank you for your assistance.\n\n**Yours sincerely,**\n**Dr. Alice Fenwick, General Practitioner**\n\n---\n**Key Clinical Summary:**\n- **Symptoms:** Bilateral small joint pain (hands), prolonged morning stiffness (>1 hour).\n- **Investigations:** Positive anti-CCP antibody.\n- **Medications:** Naproxen (NSAID).\n- **Allergies:** Penicillin.\n- **Objective:** Confirm RA diagnosis and initiate appropriate treatment.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 231,
+    "completion_tokens": 337,
+    "total_tokens": 568,
+    "cost": 8.4725e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.4725e-05,
+      "upstream_inference_prompt_cost": 1.7325e-05,
+      "upstream_inference_completions_cost": 6.74e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

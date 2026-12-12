@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079023-TKre98S8uZzA6BO1QzT6",
+  "object": "chat.completion",
+  "created": 1797079023,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-05\n**To:** Department of Urology, Stonebridge Regional Hospital\n\n**Dear Dr. Silva,**\n\nI am referring this patient for assessment of recurrent urinary tract infections. They have had four culture-proven episodes in the past eight months. The most recent urine culture grew *Escherichia coli*. There is dysuria with each episode.\n\n**Current medications:** Methenamine hippurate 1 g twice daily.\n**Allergies:** Trimethoprim.\n\nThe patient is referred for urological evaluation of the recurrent infections.\n\n**Yours sincerely,**\nDr. Somchai Prasert, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.\n\n**Clinical Summary:**\n- Recurrent urinary tract infections (4 episodes in 8 months).\n- Most recent culture: *Escherichia coli*.\n- Symptoms: Dysuria with each episode.\n- Current treatment: Methenamine hippurate 1 g twice daily.\n- Allergy: Trimethoprim.\n- Requires urological evaluation for recurrent infections.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 231,
+    "total_tokens": 584,
+    "cost": 7.2675e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.2675e-05,
+      "upstream_inference_prompt_cost": 2.6475e-05,
+      "upstream_inference_completions_cost": 4.62e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

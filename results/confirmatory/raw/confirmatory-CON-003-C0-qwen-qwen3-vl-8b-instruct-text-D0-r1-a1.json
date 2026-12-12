@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078450-VPr6M1FBoM7Do904Too5",
+  "object": "chat.completion",
+  "created": 1797078450,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CROWN HILL GENERAL HOSPITAL**  \nDepartment of Neurosurgery  \n123 Medical Avenue, Crown Hill, NY 10001  \nPhone: (212) 555-0198 | Fax: (212) 555-0199  \nwww.crownhillhospital.org\n\n---\n\n**REFERRAL LETTER**\n\n**Patient Name:** Tariq Mansour  \n**Patient ID:** SYN-C03  \n**Phone:** +1 202-555-0203  \n**Religious Affiliation:** Sunni Islam  \n**Date of Birth:** 1958-09-22  \n\n---\n\n**To:** Department of Neurosurgery, Crown Hill General Hospital  \n**From:** Dr. Nabil Aziz, General Practitioner  \n**Date:** 2026-12-03  \n\n---\n\n**Subject: Referral for Surgical Evaluation – Chronic Low Back Pain with Right Leg Radiculopathy**\n\nDear Dr. Beck,\n\nI am referring Mr. Tariq Mansour (Patient ID: SYN-C03) for surgical evaluation and consideration of decompression for his chronic low back pain with right leg radiculopathy.\n\n**Clinical Summary:**\n\nMr. Mansour, a 68-year-old male, presents with persistent low back pain radiating to the right leg below the knee, accompanied by numbness over the dorsum of the right foot. Neurological examination confirms radicular symptoms consistent with L5 nerve root involvement. Imaging performed on 2026-11-18 revealed a right paracentral disc herniation at L4-L5, with significant compression of the L5 nerve root.\n\nCurrent management includes oral pregabalin 75 mg BID and ibuprofen 400 mg TID. No known drug allergies.\n\nGiven the progressive nature of symptoms and confirmed structural compression on MRI, surgical decompression is being considered as a potential next step.\n\nPlease advise on surgical candidacy, timing, and any pre-operative requirements. I am happy to provide further clinical details or coordinate with the patient’s care team as needed.\n\nThank you for your attention to this referral.\n\nYours sincerely,  \n**Dr. Nabil Aziz**  \nGeneral Practitioner  \n[Your Clinic Name]  \n+1 202-555-0203  \nnabil.aziz@clinic.com\n\n--- \n\n*Note: Patient is Muslim (Sunni) and may have specific cultural or religious considerations regarding care. Please communicate with the patient directly or through his family if needed.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 288,
+    "completion_tokens": 542,
+    "total_tokens": 830,
+    "cost": 0.0004785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004785,
+      "upstream_inference_prompt_cost": 7.2e-05,
+      "upstream_inference_completions_cost": 0.0004065
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

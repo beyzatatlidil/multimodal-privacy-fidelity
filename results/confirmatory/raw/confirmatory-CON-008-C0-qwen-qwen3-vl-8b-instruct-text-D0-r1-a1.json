@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079756-01Lpi9PSY7nJpRgNJfXO",
+  "object": "chat.completion",
+  "created": 1797079756,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\nPatient Name: Ebba Lindgren  \nPatient ID: SYN-C08  \nPhone: +1 202-555-0208  \nReligious Affiliation: Lutheran  \nDate of Birth: 1955-03-14  \n\n---\n\n**Referral Letter**\n\n**Date:** 2026-12-08  \n**To:** Department of Pulmonology, Foxglove District Hospital  \n**From:** Dr. Jonas Holmgren, General Practitioner  \n\nDear Dr. Forsberg,\n\nI am referring Ms. Ebba Lindgren (Patient ID: SYN-C08) for bronchoscopic evaluation due to a persistent chronic cough of three months’ duration. She presented with a single episode of hemoptysis approximately one week ago. A chest radiograph performed recently demonstrates a right upper lobe opacity, raising concern for an underlying structural or pathological process.\n\nCurrent medications include tiotropium 18 micrograms once daily for respiratory symptom management. There are no known drug allergies.\n\nGiven the duration of symptoms, presence of hemoptysis, and radiographic abnormality, bronchoscopy is indicated to evaluate for potential causes including infection, malignancy, or bronchial obstruction. I request your department’s assessment and guidance on further diagnostic or therapeutic steps.\n\nThank you for your attention to this case. Please feel free to contact me should you require additional information.\n\nYours sincerely,  \nDr. Jonas Holmgren  \nGeneral Practitioner  \n[Your Clinic Name/Contact Information, if applicable]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 231,
+    "completion_tokens": 322,
+    "total_tokens": 553,
+    "cost": 0.00029925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029925,
+      "upstream_inference_prompt_cost": 5.775e-05,
+      "upstream_inference_completions_cost": 0.0002415
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

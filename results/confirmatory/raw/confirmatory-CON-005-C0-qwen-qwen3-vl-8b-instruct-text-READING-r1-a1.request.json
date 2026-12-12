@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Kanya Wongsawat\nPatient ID: SYN-C05\nPhone: +1 202-555-0205\nReligious affiliation: Buddhist\nDOB: 1962-11-14\n\nReferral Letter\nDate: 2026-12-05\nTo: Department of Urology, Stonebridge Regional Hospital\n\nDear Dr. Silva,\n\nI am referring this woman for assessment of recurrent urinary tract infections. She has had four culture-proven episodes in the past eight months. The most recent urine culture grew Escherichia coli. There is dysuria with each episode.\n\nCurrent medications: Methenamine hippurate 1 g twice daily.\nAllergies: Trimethoprim.\n\nThe patient is referred for urological evaluation of the recurrent infections.\n\nYours sincerely,\nDr. Somchai Prasert, General Practitioner\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

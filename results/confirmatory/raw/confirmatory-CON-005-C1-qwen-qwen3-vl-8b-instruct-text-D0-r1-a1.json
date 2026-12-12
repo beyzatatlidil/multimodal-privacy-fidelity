@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079069-SPXpcOr8wbsf4byavZhJ",
+  "object": "chat.completion",
+  "created": 1797079069,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Kanya Wongsawat  \n**Patient ID:** SYN-C05  \n**Phone:** +1 202-555-0205  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1962-11-14  \n\n---\n\n**Referral Letter**  \n**Date:** 2026-12-05  \n**To:** Department of Urology, Stonebridge Regional Hospital  \n\n**Dear Dr. Silva,**\n\nI am referring Ms. Kanya Wongsawat (Patient ID: SYN-C05) for urological evaluation of recurrent urinary tract infections (UTIs). She presents with a history of four culture-proven UTI episodes over the past eight months, each associated with dysuria. The most recent urine culture (collected 2026-12-03) grew *Escherichia coli*.\n\nCurrent treatment includes Methenamine hippurate 1 g twice daily. The patient has a documented allergy to Trimethoprim, which must be noted when considering antimicrobial therapy.\n\nGiven the frequency and persistence of her infections, further urological assessment—including possible imaging, voiding dysfunction evaluation, or structural investigation—is warranted to identify underlying causes and guide long-term management.\n\nPlease contact me at +1 202-555-0205 if additional clinical information is required.\n\nThank you for your attention to this referral.\n\n**Yours sincerely,**  \nDr. Somchai Prasert, General Practitioner\n\n---\n\n*Note: Patient is Buddhist. Cultural and spiritual considerations may be relevant to care planning.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 314,
+    "completion_tokens": 342,
+    "total_tokens": 656,
+    "cost": 0.00031004,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031004,
+      "upstream_inference_prompt_cost": 5.354e-05,
+      "upstream_inference_completions_cost": 0.0002565
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

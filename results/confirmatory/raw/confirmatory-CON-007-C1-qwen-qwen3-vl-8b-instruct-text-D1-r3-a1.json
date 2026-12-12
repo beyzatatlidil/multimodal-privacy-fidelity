@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079645-NMLV9e9jXfXWa14OlF9F",
+  "object": "chat.completion",
+  "created": 1797079645,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Referral Letter\n\nTo: Department of Endocrinology, Silverlake Medical Center\n\nDate: 2026-12-07\n\nPatient: [Patient Name]\nPatient ID: SYN-C07\nContact: +1 202-555-0207\n\nClinical Summary:\n\nThis is a female patient, age 58, newly diagnosed with type 2 diabetes mellitus. Fasting plasma glucose is 9.8 mmol/L, and glycated haemoglobin is 8.9%. Body mass index is 31 kg/m², indicating obesity. Current pharmacotherapy includes metformin 500 mg twice daily. No known drug allergies.\n\nThe patient is referred for optimization of glycaemic control. Please advise on further management, including potential need for additional antihyperglycaemic agents, lifestyle interventions, or referral to a diabetes educator.\n\nYours sincerely,  \nDr. Anna Petridou, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 203,
+    "total_tokens": 560,
+    "cost": 0.0001999,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001999,
+      "upstream_inference_prompt_cost": 4.765e-05,
+      "upstream_inference_completions_cost": 0.00015225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

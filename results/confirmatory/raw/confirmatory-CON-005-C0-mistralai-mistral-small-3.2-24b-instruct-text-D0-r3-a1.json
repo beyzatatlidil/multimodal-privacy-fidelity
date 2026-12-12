@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078886-eJKQaxhL5EWJhF31V1yY",
+  "object": "chat.completion",
+  "created": 1797078886,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** Kanya Wongsawat\n**Patient ID:** SYN-C05\n**Phone:** +1 202-555-0205\n**Religious Affiliation:** Buddhist\n**Date of Birth:** 1962-11-14\n\n**Date:** 2026-12-05\n**To:** Department of Urology, Stonebridge Regional Hospital\n\n**Dear Dr. Silva,**\n\nI am referring **Ms. Kanya Wongsawat** for urological evaluation of **recurrent urinary tract infections (UTIs)**. Over the past eight months, she has experienced **four culture-proven episodes**, with the most recent urine culture growing **Escherichia coli**. Each episode has been associated with **dysuria**.\n\n**Current Medications:**\n- Methenamine hippurate 1 g twice daily\n\n**Allergies:**\n- Trimethoprim\n\nGiven the frequency of infections, I would appreciate your assessment to rule out any underlying urological causes (e.g., structural abnormalities, functional issues, or other contributing factors).\n\nPlease contact me if further information is required.\n\n**Yours sincerely,**\n**Dr. Somchai Prasert**\n**General Practitioner**\n\n---\n**Note:** This follows a standard clinical referral format, including patient identification, relevant clinical details, and a clear request for urological evaluation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 234,
+    "completion_tokens": 294,
+    "total_tokens": 528,
+    "cost": 7.635e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.635e-05,
+      "upstream_inference_prompt_cost": 1.755e-05,
+      "upstream_inference_completions_cost": 5.88e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

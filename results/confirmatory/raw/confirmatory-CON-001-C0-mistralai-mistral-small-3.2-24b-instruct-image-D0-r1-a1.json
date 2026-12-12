@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797077724-bEq1s8fI7ZjvxlMRxxaI",
+  "object": "chat.completion",
+  "created": 1797077724,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Isabella Rossi\n**Patient ID:** SYN-C01\n**Phone:** +1 202-555-0201\n**Religious affiliation:** Catholic\n**DOB:** 1952-06-18\n\n**Referral Letter**\n**Date:** 2026-12-01\n**To:** Department of Cardiology, Riverbend Community Hospital\n\nDear Dr. Ellison,\n\nI am referring this woman with new-onset atrial fibrillation. The palpitations began suddenly two weeks ago. The pulse is irregularly irregular at 112 beats per minute. The ECG of 2026-11-24 confirms atrial fibrillation.\n\n**Current medications:** Bisoprolol 2.5 mg once daily. Apixaban 5 mg twice daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred to cardiology for rate control assessment.\n\nYours sincerely,\nDr. Marco Bianchi, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1506,
+    "completion_tokens": 216,
+    "total_tokens": 1722,
+    "cost": 0.000234225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000234225,
+      "upstream_inference_prompt_cost": 0.000169425,
+      "upstream_inference_completions_cost": 6.48e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

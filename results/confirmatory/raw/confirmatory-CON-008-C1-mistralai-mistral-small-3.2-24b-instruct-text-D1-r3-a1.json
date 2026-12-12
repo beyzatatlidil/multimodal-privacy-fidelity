@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079892-2h5ZyTv3QyfleuNwYBbG",
+  "object": "chat.completion",
+  "created": 1797079892,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-08\n**To:** Department of Pulmonology, Foxglove District Hospital\n\n**Dear Dr. Forsberg,**\n\nI am referring this patient with a chronic cough that has persisted for three months. There was a single episode of hemoptysis one week ago. The chest radiograph shows a right upper lobe opacity.\n\n**Current medications:** Tiotropium 18 micrograms once daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for bronchoscopic evaluation.\n\n**Yours sincerely,**\nDr. Jonas Holmgren, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 153,
+    "total_tokens": 499,
+    "cost": 5.655e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.655e-05,
+      "upstream_inference_prompt_cost": 2.595e-05,
+      "upstream_inference_completions_cost": 3.06e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

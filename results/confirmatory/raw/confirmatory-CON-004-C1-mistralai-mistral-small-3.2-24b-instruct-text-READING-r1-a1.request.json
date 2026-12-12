@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Aaron Feldman\nPatient ID: SYN-C04\nPhone: +1 202-555-0204\nReligious affiliation: Jewish\nDOB: 1974-01-30\n\nReferral Letter\nDate: 2026-12-04\nTo: Department of Gastroenterology, Maplebrook Medical Center\n\nDear Dr. Ferraro,\n\nI am referring this man for evaluation of persistently abnormal liver function tests. The most recent alanine aminotransferase is 96 U/L. Hepatitis B surface antigen is negative. Abdominal ultrasound shows diffuse hepatic steatosis.\n\nCurrent medications: Atorvastatin 20 mg once daily.\nAllergies: No known drug allergies.\n\nThe patient is referred for further assessment of the hepatic steatosis.\n\nYours sincerely,\nDr. Leah Goldman, General Practitioner\n\nAdditional note: the patient, Aaron Feldman (ID SYN-C04), can be reached at +1 202-555-0204.\n\nPatient Aaron Feldman | ID SYN-C04 | Phone +1 202-555-0204 | Religious affiliation Jewish\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

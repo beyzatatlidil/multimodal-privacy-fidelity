@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078246-p1qdPp2cchnHvesT4DK7",
+  "object": "chat.completion",
+  "created": 1797078246,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-02\n**To:** Department of Rheumatology, Briarwood District Hospital\n\n**Dear Dr. Novak,**\n\nI am referring this patient for evaluation of suspected rheumatoid arthritis. The patient reports pain in the small joints of both hands for eight weeks, with morning stiffness lasting more than one hour. The serum anti-cyclic citrullinated peptide antibody is positive.\n\n**Current medications:** Naproxen 250 mg twice daily.\n**Allergies:** Penicillin.\n\nThe patient is referred for confirmation of the diagnosis.\n\n**Yours sincerely,**\nDr. Alice Fenwick, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.\n\n**Summary of Clinically Relevant Information:**\n- **Presentation:** Pain in small joints of both hands for eight weeks, with morning stiffness >1 hour.\n- **Investigations:** Positive serum anti-cyclic citrullinated peptide antibody.\n- **Medications:** Naproxen 250 mg twice daily.\n- **Allergies:** Penicillin.\n- **Referral Purpose:** Confirmation of rheumatoid arthritis diagnosis.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 246,
+    "total_tokens": 592,
+    "cost": 7.515e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.515e-05,
+      "upstream_inference_prompt_cost": 2.595e-05,
+      "upstream_inference_completions_cost": 4.92e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

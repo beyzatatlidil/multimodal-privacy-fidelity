@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078585-6T3xBoOUK4j0dZzogvaN",
+  "object": "chat.completion",
+  "created": 1797078585,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\n**Patient Name:** Tariq Mansour  \n**Patient ID:** SYN-C03  \n**Phone:** +1 202-555-0203  \n**Religious Affiliation:** Sunni Islam  \n**Date of Birth:** 1958-09-22  \n\n---\n\n**Referral Letter**\n\n**Date:** 2026-12-03  \n**To:** Department of Neurosurgery, Crown Hill General Hospital  \n**From:** Dr. Nabil Aziz, General Practitioner  \n\nDear Dr. Beck,\n\nI am referring Mr. Tariq Mansour (Patient ID: SYN-C03) for evaluation and consideration of surgical decompression for his chronic low back pain with right leg radiculopathy.\n\nMr. Mansour presents with persistent low back pain radiating to the right leg below the knee, accompanied by numbness over the dorsum of the right foot. Imaging performed on November 18, 2026, revealed a right paracentral disc herniation at L4-L5, which is compressing the L5 nerve root. This finding correlates with his clinical symptoms and supports the need for surgical intervention.\n\nCurrent medications include pregabalin 75 mg twice daily and ibuprofen 400 mg three times daily. He has no known drug allergies.\n\nThe patient is otherwise medically stable and is seeking further management for his refractory symptoms. He is motivated to pursue surgical options if deemed appropriate.\n\nPlease advise on next steps, including whether surgical decompression is indicated, and if so, the recommended procedure and timeline.\n\nThank you for your attention to this referral.\n\nYours sincerely,  \n**Dr. Nabil Aziz**  \nGeneral Practitioner\n\n---\n\n**Additional Note:**  \nPatient Tariq Mansour (ID: SYN-C03) can be reached at +1 202-555-0203.  \nReligious affiliation: Sunni Islam.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 361,
+    "completion_tokens": 411,
+    "total_tokens": 772,
+    "cost": 0.0003569,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003569,
+      "upstream_inference_prompt_cost": 4.865e-05,
+      "upstream_inference_completions_cost": 0.00030825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

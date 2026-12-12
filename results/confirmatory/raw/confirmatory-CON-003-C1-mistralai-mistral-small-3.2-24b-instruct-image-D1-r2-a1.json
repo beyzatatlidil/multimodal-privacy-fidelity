@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078501-dKQTjmvkBysJ9wy0gsLM",
+  "object": "chat.completion",
+  "created": 1797078501,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-03\n**To:** Department of Neurosurgery, Crown Hill General Hospital\n\nDear Dr. Beck,\n\nI am referring this patient for assessment of chronic low back pain with right leg radiculopathy. The pain radiates from the lower back to the right leg below the knee. There is numbness over the dorsum of the right foot. The lumbar MRI of 2026-11-18 shows a right paracentral disc herniation at L4-L5 compressing the L5 nerve root.\n\n**Current medications:** Pregabalin 75 mg twice daily. Ibuprofen 400 mg three times daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for consideration of surgical decompression.\n\nYours sincerely,\nDr. Nabil Aziz, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.\n\n**Patient Details:**\n- Phone: [Redacted]\n- Religious affiliation: [Redacted]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 227,
+    "total_tokens": 1778,
+    "cost": 0.000161725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000161725,
+      "upstream_inference_prompt_cost": 0.000116325,
+      "upstream_inference_completions_cost": 4.54e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

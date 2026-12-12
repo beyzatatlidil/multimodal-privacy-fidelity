@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079171-W92yXdMzgIEBH0pcgfUR",
+  "object": "chat.completion",
+  "created": 1797079171,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-06\n**To:** Department of Ophthalmology, Greenfield General Hospital\n\n**Dear Dr. Herrera,**\n\nI am referring this patient with elevated intraocular pressure and suspected primary open-angle glaucoma. Intraocular pressure is 28 mmHg in the right eye and 26 mmHg in the left eye. The optic discs show a cup-to-disc ratio of 0.7 bilaterally.\n\n**Current medications:** Latanoprost 0.005% one drop in each eye at night.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for formal visual field testing.\n\n**Yours sincerely,**\nDr. Kavita Deshpande, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 305,
+    "completion_tokens": 164,
+    "total_tokens": 469,
+    "cost": 5.5675e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.5675e-05,
+      "upstream_inference_prompt_cost": 2.2875e-05,
+      "upstream_inference_completions_cost": 3.28e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

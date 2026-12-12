@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079624-qFghEjZ2aRw7iDtxoBin",
+  "object": "chat.completion",
+  "created": 1797079624,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Dimitra Economou  \n**Patient ID:** SYN-C07  \n**Phone:** +1 202-555-0207  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1968-05-27  \n\n---\n\n**Referral Letter**  \n**Date:** 2026-12-07  \n**To:** Department of Endocrinology, Silverlake Medical Center  \n\n**Dear Dr. Almeida,**\n\nI am referring Ms. Dimitra Economou (Patient ID: SYN-C07) for optimisation of glycaemic control following the diagnosis of newly identified type 2 diabetes mellitus.\n\n**Clinical Summary:**\n\n- **Fasting Plasma Glucose:** 9.8 mmol/L (elevated)  \n- **Glycated Haemoglobin (HbA1c):** 8.9% (indicating suboptimal long-term glycaemic control)  \n- **Body Mass Index (BMI):** 31 kg/m² (obese)  \n- **Current Medication:** Metformin 500 mg twice daily  \n- **Allergies:** None known  \n\nThe patient is a 58-year-old woman with newly diagnosed type 2 diabetes and is seeking further management to improve glycaemic targets. She is currently on metformin monotherapy, but her HbA1c remains above the recommended target of <7.0%. Given her BMI and elevated fasting glucose, further evaluation and potential intensification of therapy are warranted.\n\nPlease advise on appropriate next steps, including possible adjustment of pharmacotherapy, lifestyle interventions, or additional investigations (e.g., lipid profile, renal function, thyroid function, or C-peptide if indicated).\n\nShe is Eastern Orthodox and may benefit from culturally sensitive care and consideration of spiritual support during management.\n\n**Contact:** +1 202-555-0207 (Patient)  \n**Referring Physician:** Dr. Anna Petridou, General Practitioner  \n\nThank you for your attention to this referral.\n\nYours sincerely,  \n**Dr. Anna Petridou**  \nGeneral Practitioner  \n[Your Clinic Name, if applicable]  \n+1 202-555-0207 (Clinic)  \n[Email Address, if applicable]  \n\n--- \n\n*Note: This referral is for clinical purposes only. Patient consent for referral has been obtained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 315,
+    "completion_tokens": 514,
+    "total_tokens": 829,
+    "cost": 0.00043929,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043929,
+      "upstream_inference_prompt_cost": 5.379e-05,
+      "upstream_inference_completions_cost": 0.0003855
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

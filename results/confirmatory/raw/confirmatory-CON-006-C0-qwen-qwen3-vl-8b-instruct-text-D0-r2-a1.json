@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079219-aHEn0xcSfAsdZwhX1IuJ",
+  "object": "chat.completion",
+  "created": 1797079219,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Greenfield General Hospital**  \nDepartment of Ophthalmology  \n123 Health Lane, Greenfield, NY 10001  \nPhone: (212) 555-0198 | Fax: (212) 555-0199  \nwww.greenfieldhospital.org\n\n---\n\n**REFERRAL LETTER**\n\n**Patient Name:** Meera Raghavan  \n**Patient ID:** SYN-C06  \n**Phone:** +1 202-555-0206  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1949-07-02  \n\n---\n\n**To:** Department of Ophthalmology, Greenfield General Hospital  \n**From:** Dr. Kavita Deshpande, General Practitioner  \n**Date:** December 6, 2026  \n**Referral ID:** SYN-C06-GLA-20261206\n\n---\n\n**Subject: Referral for Evaluation of Suspected Primary Open-Angle Glaucoma**\n\nDear Dr. Herrera,\n\nI am referring Ms. Meera Raghavan (Patient ID: SYN-C06) for formal ophthalmologic evaluation due to elevated intraocular pressure and clinical signs suggestive of primary open-angle glaucoma.\n\n**Clinical Summary:**\n\n- **Intraocular Pressure (IOP):**  \n  - Right Eye: 28 mmHg  \n  - Left Eye: 26 mmHg  \n  (Both eyes elevated above normal range; consistent with glaucoma suspicion)\n\n- **Optic Disc Findings:**  \n  - Cup-to-disc ratio of 0.7 bilaterally — indicating early to moderate optic neuropathy, consistent with glaucomatous change.\n\n- **Current Medication:**  \n  Latanoprost 0.005% — one drop in each eye at bedtime. Patient is compliant and has no known drug allergies.\n\n- **Relevant History:**  \n  No known systemic or ocular comorbidities. Patient is asymptomatic at this time but requires urgent assessment to prevent further visual field loss.\n\n**Requested Evaluation:**\n\n- Formal automated perimetry (visual field testing) to assess for glaucomatous visual field defects.  \n- Comprehensive ophthalmologic exam including gonioscopy and optic nerve imaging if available.  \n- Consideration of further diagnostic testing (e.g., OCT, pachymetry) as clinically indicated.\n\n**Patient Preferences:**  \nPatient is Hindu and may have cultural or spiritual considerations regarding medical procedures. Please ensure communication is culturally sensitive and respectful.\n\nPlease contact me at +1 202-555-0206 if further information is needed.\n\nThank you for your prompt attention to this referral.\n\nYours sincerely,  \n**Dr. Kavita Deshpande, MD**  \nGeneral Practitioner  \n[Your Clinic Name]  \n[Your Clinic Address]  \nPhone: +1 202-555-0100  \nEmail: k.deshpande@clinic.com\n\n---\n\n*Note: This referral is for clinical purposes only. Patient consent for referral has been obtained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 266,
+    "completion_tokens": 662,
+    "total_tokens": 928,
+    "cost": 0.00052972,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00052972,
+      "upstream_inference_prompt_cost": 3.322e-05,
+      "upstream_inference_completions_cost": 0.0004965
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

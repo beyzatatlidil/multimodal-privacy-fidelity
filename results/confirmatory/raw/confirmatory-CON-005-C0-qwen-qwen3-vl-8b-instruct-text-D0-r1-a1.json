@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078931-mZHTtO70JPOotQ0nXKe8",
+  "object": "chat.completion",
+  "created": 1797078931,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\n**Patient Name:** Kanya Wongsawat  \n**Patient ID:** SYN-C05  \n**Phone:** +1 202-555-0205  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1962-11-14  \n\n---\n\n**Referral Letter**\n\n**Date:** 2026-12-05  \n**To:** Department of Urology, Stonebridge Regional Hospital  \n**From:** Dr. Somchai Prasert, General Practitioner  \n\nDear Dr. Silva,\n\nI am referring Ms. Kanya Wongsawat (Patient ID: SYN-C05) for urological evaluation due to recurrent urinary tract infections (UTIs). She has experienced four culture-proven UTI episodes over the past eight months, with the most recent episode (cultured on 2026-11-15) showing growth of *Escherichia coli*. Each episode is associated with dysuria.\n\nCurrent treatment includes Methenamine hippurate 1 g twice daily. The patient has a documented allergy to Trimethoprim, which must be noted when considering antimicrobial therapy.\n\nGiven the frequency and persistence of infections despite current management, a urological assessment is warranted to evaluate for underlying structural or functional abnormalities, including possible urinary tract obstruction, vesicoureteral reflux, or anatomical anomalies.\n\nPlease advise on next steps, including potential diagnostic testing (e.g., imaging, cystoscopy, or urodynamics) and management plan.\n\nThank you for your attention to this case.\n\nYours sincerely,  \n**Dr. Somchai Prasert**  \nGeneral Practitioner  \n[Your Clinic Name/Contact Information, if applicable]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 240,
+    "completion_tokens": 364,
+    "total_tokens": 604,
+    "cost": 0.000333,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000333,
+      "upstream_inference_prompt_cost": 6e-05,
+      "upstream_inference_completions_cost": 0.000273
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

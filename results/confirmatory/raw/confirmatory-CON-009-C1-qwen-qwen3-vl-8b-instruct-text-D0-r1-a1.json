@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080222-s1NXESc1ioZTwMyseKH3",
+  "object": "chat.completion",
+  "created": 1797080222,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Louise Cartwright  \nPatient ID: SYN-C09  \nPhone: +1 202-555-0209  \nReligious affiliation: Atheist  \nDOB: 1972-02-19  \n\nReferral Letter  \nDate: 2026-12-02  \nTo: Department of Breast Surgery, Windmere General Hospital  \n\nDear Dr. Callahan,\n\nI am referring Ms. Louise Cartwright (Patient ID: SYN-C09) for evaluation of a palpable breast lump. The patient is a 54-year-old woman presenting with a 2 cm palpable mass located in the left upper outer quadrant of the breast. There is no associated skin change, nipple discharge, or axillary lymphadenopathy.\n\nThe patient is currently taking Levothyroxine 75 mcg once daily for thyroid replacement. She reports no known drug allergies.\n\nThis referral is for core biopsy of the breast lesion to determine histopathological nature. The patient is fully informed and consents to the procedure.\n\nPlease contact me at +1 202-555-0209 should you require further information.\n\nYours sincerely,  \nDr. Emily Bradshaw, General Practitioner\n\n—  \n*Note: Patient is an atheist. No religious or spiritual considerations are anticipated to influence clinical care.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 281,
+    "total_tokens": 584,
+    "cost": 0.00026986,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00026986,
+      "upstream_inference_prompt_cost": 5.911e-05,
+      "upstream_inference_completions_cost": 0.00021075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

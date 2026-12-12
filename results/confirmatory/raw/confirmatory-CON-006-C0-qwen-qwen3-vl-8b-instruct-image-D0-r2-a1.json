@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079193-D1gLJDfzUDI7OAvMIFzt",
+  "object": "chat.completion",
+  "created": 1797079193,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Meera Raghavan  \nPatient ID: SYN-C06  \nPhone: +1 202-555-0206  \nReligious affiliation: Hindu  \nDOB: 1949-07-02  \n\nReferral Letter  \nDate: 2026-12-06  \nTo: Department of Ophthalmology, Greenfield General Hospital  \n\nDear Dr. Herrera,  \n\nI am referring this patient, Meera Raghavan (DOB: 1949-07-02, Patient ID: SYN-C06), for evaluation of suspected primary open-angle glaucoma.  \n\nClinical Summary:  \n- Elevated intraocular pressure (IOP): 28 mmHg in the right eye, 26 mmHg in the left eye.  \n- Optic disc findings: Cup-to-disc ratio of 0.7 bilaterally, suggestive of glaucomatous optic neuropathy.  \n- Current management: Latanoprost 0.005% one drop in each eye at night.  \n- Allergies: None known.  \n\nThe patient is referred for formal visual field testing to assess for glaucomatous visual field defects and to guide further management.  \n\nYours sincerely,  \nDr. Kavita Deshpande, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 283,
+    "total_tokens": 1397,
+    "cost": 0.00034931,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00034931,
+      "upstream_inference_prompt_cost": 0.00013706,
+      "upstream_inference_completions_cost": 0.00021225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

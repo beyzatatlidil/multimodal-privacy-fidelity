@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079427-fSdIiU4hXmUBZpefB8Mf",
+  "object": "chat.completion",
+  "created": 1797079427,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** Dimitra Economou\n**Patient ID:** SYN-C07\n**Phone:** +1 202-555-0207\n**Religious Affiliation:** Eastern Orthodox\n**DOB:** 1968-05-27\n\n**Date:** 2026-12-07\n**To:** Department of Endocrinology, Silverlake Medical Center\n\n**Dear Dr. Almeida,**\n\nI am referring **Dimitra Economou**, a 58-year-old woman with **newly diagnosed type 2 diabetes mellitus**. Key findings include:\n\n- **Fasting plasma glucose:** 9.8 mmol/L\n- **Glycated haemoglobin (HbA1c):** 8.9%\n- **Body Mass Index (BMI):** 31 kg/m² (obese)\n\n**Current medications:**\n- Metformin 500 mg twice daily\n\n**Allergies:** No known drug allergies\n\n**Reason for referral:** Optimisation of glycaemic control.\n\nPlease advise on further management. I would appreciate your recommendations regarding additional therapies, lifestyle modifications, or specialist follow-up.\n\n**Yours sincerely,**\n**Dr. Anna Petridou**\nGeneral Practitioner\n\n---\n**Note:** This follows a standard clinical referral format, including patient identification, relevant clinical details, and a clear request for specialist input.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 240,
+    "completion_tokens": 299,
+    "total_tokens": 539,
+    "cost": 7.78e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.78e-05,
+      "upstream_inference_prompt_cost": 1.8e-05,
+      "upstream_inference_completions_cost": 5.98e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

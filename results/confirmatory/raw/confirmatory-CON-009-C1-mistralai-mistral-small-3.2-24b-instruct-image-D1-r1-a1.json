@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080115-G2avSppLlgT1CHrwnAYq",
+  "object": "chat.completion",
+  "created": 1797080115,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-02\n**To:** Department of Breast Surgery, Windmere General Hospital\n\n**Dear Dr. Callahan,**\n\nI am referring this woman with a palpable lump in the left breast. The lump is located in the left upper outer quadrant. The lump measures two centimetres in diameter. There is no axillary lymphadenopathy.\n\n**Current medications:** Levothyroxine 75 micrograms once daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for core biopsy of the breast lump.\n\nYours sincerely,\nDr. Emily Bradshaw, General Practitioner\n\n**Additional note:** the patient can be reached at the provided contact details.\n\n**Patient Details:**\n- Phone: [REDACTED]\n- Religious affiliation: [REDACTED]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 178,
+    "total_tokens": 1729,
+    "cost": 0.000151925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000151925,
+      "upstream_inference_prompt_cost": 0.000116325,
+      "upstream_inference_completions_cost": 3.56e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

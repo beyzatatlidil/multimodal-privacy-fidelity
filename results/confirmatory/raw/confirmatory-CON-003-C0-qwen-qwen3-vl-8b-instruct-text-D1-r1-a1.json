@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078466-ApGncKk5ViYWq4uAaP9U",
+  "object": "chat.completion",
+  "created": 1797078466,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C03\n- Contact: +1 202-555-0203\n\nReferral Letter\nDate: 2026-12-03\nTo: Department of Neurosurgery, Crown Hill General Hospital\n\nDear Dr. Beck,\n\nI am referring this patient for assessment of chronic low back pain with right leg radiculopathy. The pain radiates from the lower back to the right leg below the knee, accompanied by numbness over the dorsum of the right foot. Imaging performed on 2026-11-18 reveals a right paracentral disc herniation at L4-L5, which is compressing the L5 nerve root.\n\nCurrent medications include pregabalin 75 mg twice daily and ibuprofen 400 mg three times daily. No known drug allergies.\n\nThe patient is referred for consideration of surgical decompression.\n\nYours sincerely,\nDr. Nabil Aziz, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 330,
+    "completion_tokens": 211,
+    "total_tokens": 541,
+    "cost": 0.00020747,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020747,
+      "upstream_inference_prompt_cost": 4.922e-05,
+      "upstream_inference_completions_cost": 0.00015825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
