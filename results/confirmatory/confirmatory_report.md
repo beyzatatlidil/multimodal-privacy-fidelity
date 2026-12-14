@@ -2,6 +2,15 @@
 
 Frozen protocol commit `3ea43c3`. Run on OpenRouter with pins active.
 
+## Robustness block (E2) — COMPLETE
+
+- 8 confirmatory C1 cases (2 per type), degraded images, both models, D0/D1,
+  K=3 + reading: **112/112 keys complete** (2,352 ok records overall incl. core).
+- Degraded reading: 16/16 all-four (100%) — the preset (2x downsample + blur
+  1.2) did NOT reduce reading accuracy on this subset; interpret E2 contrasts
+  accordingly (severity calibration is a possible sensitivity check).
+- Cost of the block: $0.034; total confirmatory (core + robustness): $0.564.
+
 ## Final state (2,316 attempt records, all schema-valid)
 
 - **2,240/2,240 logical keys complete**; every key has an `ok` attempt.
