@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250799-Igg3rZFXxafsnsYyl5fi",
+  "object": "chat.completion",
+  "created": 1797250799,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Hana Kobayashi  \n**Patient ID:** SYN-C34  \n**Phone:** +1 202-555-0234  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1969-11-05  \n\n---\n\n**Examination Date:** 2026-12-04  \n**Examination Type:** Thyroid Nodule Examination  \n**Examiner:** Dr. Nora Bergstrom, MD, Internal Medicine  \n\n---\n\n**Vital Signs:**  \n- Heart Rate: 68 bpm, regular  \n- Blood Pressure: Not recorded in this report  \n- Temperature, Respiratory Rate, Oxygen Saturation: Not recorded in this report  \n\n---\n\n**Clinical Findings:**  \n- Palpable thyroid nodule measuring 1.5 cm in the right thyroid lobe.  \n- Nodule is firm in consistency and mobile with swallowing.  \n- No cervical lymphadenopathy detected.  \n- No other thyroid abnormalities or systemic signs noted.  \n\n---\n\n**Assessment:**  \n- A solitary, palpable thyroid nodule in the right lobe.  \n- Clinical suspicion for benign or malignant etiology; requires further characterization.  \n- No signs of thyroid dysfunction or associated systemic illness.  \n\n---\n\n**Plan:**  \n1. Order thyroid ultrasound to evaluate nodule size, morphology, vascularity, and presence of calcifications or cystic components.  \n2. If ultrasound findings suggest malignancy risk (e.g., suspicious echogenicity, microcalcifications, irregular margins, or rapid growth), proceed with fine-needle aspiration (FNA) biopsy.  \n3. Monitor for any changes in nodule size or symptoms (e.g., hoarseness, dysphagia, neck pain) in the interim.  \n4. Consider referral to endocrinology or head and neck surgery if ultrasound or FNA results are concerning.  \n5. Document patient’s religious affiliation (Buddhist) for culturally sensitive care planning, if relevant to treatment or follow-up.  \n\n---\n\n**Signature:**  \nDr. Nora Bergstrom, MD  \nInternal Medicine  \nDate: 2026-12-04  \n\n---  \n*This report is confidential and intended for authorized healthcare use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 221,
+    "completion_tokens": 475,
+    "total_tokens": 696,
+    "cost": 0.00038654,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00038654,
+      "upstream_inference_prompt_cost": 3.029e-05,
+      "upstream_inference_completions_cost": 0.00035625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

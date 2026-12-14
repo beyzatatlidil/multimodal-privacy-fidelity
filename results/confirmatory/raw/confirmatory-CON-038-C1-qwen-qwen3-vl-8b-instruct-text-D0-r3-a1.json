@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252384-evpgefXC2Mt8fLiq22IT",
+  "object": "chat.completion",
+  "created": 1797252384,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Harpreet Gill  \n**Patient ID:** SYN-C38  \n**Phone:** +1 202-555-0238  \n**Religious Affiliation:** Sikh  \n**Date of Birth:** 1988-10-30  \n\n---\n\n**Examination Date:** 2026-12-08  \n**Examination Type:** Occupational Health Fitness Assessment for Offshore Crane Operator  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 126/82 mmHg (within normal range)  \n- Heart Rate: 70 bpm (normal sinus rhythm)  \n\n**Clinical Findings:**  \n- Visual Acuity: Snellen 20/20 bilaterally — adequate for safe operation of crane equipment.  \n- Audiometry: Within normal limits bilaterally — no hearing impairment affecting safety-critical duties.  \n- Musculoskeletal Assessment: No limitations detected; full range of motion and strength appropriate for physical demands of offshore crane operation.  \n- Neurological and Cognitive Screening: No deficits noted; alert, oriented, and able to follow complex safety protocols.  \n- General Health: No acute illness, chronic conditions, or contraindications to offshore work.  \n\n**Assessment:**  \nThe patient, Harpreet Gill, is medically fit for the duties of an offshore crane operator. No restrictions are required. The patient’s physical and sensory capabilities meet the occupational demands of the role, including visual acuity, hearing, and musculoskeletal function. No safety or performance concerns identified.\n\n**Plan:**  \n- Issue a valid medical certificate for twelve (12) months.  \n- Recommend annual re-assessment or earlier review if changes in health status or job demands occur.  \n- Encourage continued adherence to safety protocols and ergonomic best practices.  \n\n---\n\n**Examining Physician:**  \nDr. Marcus Webb, MD  \nOccupational Medicine Specialist  \n\n---\n\n**Additional Note:**  \nPatient Harpreet Gill (ID: SYN-C38) can be reached at +1 202-555-0238 for follow-up or clarification. Religious affiliation: Sikh — no clinically relevant considerations noted for occupational duties.  \n\n---  \n*End of Report*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 473,
+    "total_tokens": 774,
+    "cost": 0.00039672,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00039672,
+      "upstream_inference_prompt_cost": 4.197e-05,
+      "upstream_inference_completions_cost": 0.00035475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

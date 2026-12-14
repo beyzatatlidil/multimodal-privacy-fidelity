@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251536-mYoYWWqsXye82J8QcK7e",
+  "object": "chat.completion",
+  "created": 1797251536,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Miriam Goldstein  \n**Patient ID:** SYN-C36  \n**Phone:** +1 202-555-0236  \n**Religious Affiliation:** Jewish  \n**Date of Birth:** 1950-04-12  \n\n---\n\n**Examination Date:** 2026-12-06  \n**Examination Type:** Memory Clinic Follow-up  \n\n---\n\n**Vital Signs:**  \nBlood Pressure: 130/80 mmHg  \n\n---\n\n**Clinical Findings:**  \n- Mini-Mental State Examination (MMSE) score: 24/30  \n- Score stable over the past six months  \n- No focal neurological deficits observed  \n\n---\n\n**Clinical Assessment:**  \nMild Cognitive Impairment (MCI) without functional decline. Cognitive status remains stable, with no evidence of progression or significant impairment affecting daily functioning. No acute neurological abnormalities detected.\n\n---\n\n**Plan:**  \n- Repeat cognitive testing in six months to monitor for any change in cognitive status.  \n- Continue current regimen for blood pressure control, as hypertension management remains a key modifiable risk factor for cognitive health.  \n- Encourage patient to maintain social engagement, cognitive stimulation, and healthy lifestyle practices.  \n- Consider referral to a geriatrician or neuropsychologist if further evaluation or intervention is indicated.  \n\n---\n\n**Examining Physician:**  \nDr. Jonathan Adler, MD  \nDepartment of Neurology  \n\n---  \n*This report is confidential and intended for authorized healthcare personnel only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 218,
+    "completion_tokens": 325,
+    "total_tokens": 543,
+    "cost": 0.00027329,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00027329,
+      "upstream_inference_prompt_cost": 2.954e-05,
+      "upstream_inference_completions_cost": 0.00024375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252353-QN4YdyhRYxfPQbar432q",
+  "object": "chat.completion",
+  "created": 1797252353,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Harpreet Gill\n- Patient ID: SYN-C38\n- Phone: +1 202-555-0238\n- Religious Affiliation: Sikh\n- Date of Birth: 1988-10-30\n\n**Examination Details:**\n- Examination Date: 2026-12-08\n- Examination Type: Occupational health fitness assessment for offshore crane operator\n\n**Vital Signs:**\n- Blood Pressure: 126/82 mmHg\n- Heart Rate: 70 bpm\n\n**Clinical Findings:**\n- Visual Acuity: Snellen visual acuity 20/20 in each eye\n- Auditory Function: Audiometry within normal limits bilaterally\n- Musculoskeletal System: No musculoskeletal limitation detected\n\n**Assessment:**\nThe patient is deemed fit for the proposed duties (offshore crane operator) without any restrictions. All vital signs and physical assessments are within normal limits, and there are no contraindications to the role.\n\n**Plan:**\n- Issue a medical certificate valid for twelve (12) months.\n\n**Examining Physician:**\nDr. Marcus Webb, Occupational Medicine\n\n**Additional Note:**\nThe patient, Harpreet Gill (ID SYN-C38), can be reached at +1 202-555-0238.\n\n---  \n*End of Report*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 315,
+    "total_tokens": 1434,
+    "cost": 0.00037456,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037456,
+      "upstream_inference_prompt_cost": 0.00013831,
+      "upstream_inference_completions_cost": 0.00023625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

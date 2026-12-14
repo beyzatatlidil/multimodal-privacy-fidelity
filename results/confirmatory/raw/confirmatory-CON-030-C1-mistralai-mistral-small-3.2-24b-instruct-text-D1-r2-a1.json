@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249483-DtE938cZoRKsgWmbQgfg",
+  "object": "chat.completion",
+  "created": 1797249483,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-01\n\n**Diagnoses:** Symptomatic iron deficiency anemia.\n\n**Treatment:**\n- Two units of packed red blood cells transfused during admission.\n- Hemoglobin improved from 6.8 g/dL to 9.1 g/dL.\n\n**Discharge Medications:**\n- Ferrous sulfate 325 mg daily.\n\n**Follow-Up:**\n- Hematology clinic review in two weeks.\n\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n\n**Additional Note:** The patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 149,
+    "total_tokens": 496,
+    "cost": 5.5825e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.5825e-05,
+      "upstream_inference_prompt_cost": 2.6025e-05,
+      "upstream_inference_completions_cost": 2.98e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

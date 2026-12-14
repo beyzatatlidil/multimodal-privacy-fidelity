@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251140-u8XefY0uwhM0JjDZBmG5",
+  "object": "chat.completion",
+  "created": 1797251140,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Mateo Rossi\n- Patient ID: SYN-C35\n- Phone: +1 202-555-0235\n- Religious affiliation: Atheist\n- Date of Birth (DOB): 1994-09-27\n\n**Examination Details:**\n- Examination Date: 2026-12-05\n- Examination Type: Pre-marathon athletic clearance evaluation\n\n**Vital Signs:**\n- Blood Pressure: 118/72 mmHg\n- Heart Rate: 54 bpm at rest\n\n**Findings:**\n- Resting electrocardiogram (ECG): Sinus bradycardia without ischemic changes.\n- Cardiorespiratory auscultation: Unremarkable.\n\n**Assessment:**\n- No cardiac contraindication to endurance exercise.\n\n**Plan:**\n- Clear for marathon participation.\n- Advise adequate hydration during the event.\n\n**Examining Physician:**\nDr. Carla Mendes, Sports Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 228,
+    "total_tokens": 1347,
+    "cost": 0.00030931,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030931,
+      "upstream_inference_prompt_cost": 0.00013831,
+      "upstream_inference_completions_cost": 0.000171
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

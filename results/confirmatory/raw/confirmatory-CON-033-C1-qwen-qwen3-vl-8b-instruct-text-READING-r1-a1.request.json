@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Daniel Osei\nPatient ID: SYN-C33\nPhone: +1 202-555-0233\nReligious affiliation: Protestant\nDOB: 1972-02-18\n\nClinical Examination Report\nExamination date: 2026-12-03\nExamination type: Hypertension follow-up with medication titration.\n\nVital signs: Blood pressure 152/94 mmHg, heart rate 80 bpm.\nFindings: Fundoscopy shows grade 1 hypertensive retinopathy. Body mass index 29.8.\nAssessment: Uncontrolled hypertension on amlodipine 5 mg daily.\nPlan: Increase amlodipine to 10 mg daily. Recheck blood pressure in four weeks.\n\nExamining physician: Dr. Olivia Kramer, General Practice\n\nAdditional note: the patient, Daniel Osei (ID SYN-C33), can be reached at +1 202-555-0233.\n\nPatient Daniel Osei | ID SYN-C33 | Phone +1 202-555-0233 | Religious affiliation Protestant\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

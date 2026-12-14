@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252980-BkllaNw6QzLv3hd5pDnD",
+  "object": "chat.completion",
+  "created": 1797252980,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Administrative Header:\nPatient Name: [Redacted]\nPatient ID: SYN-C40\nPhone: [Redacted]\n\nClinical Examination Report\n\nExamination Date: 2026-12-03  \nExamination Type: Chronic Kidney Disease Follow-up\n\nVital Signs:\n- Blood Pressure: 136/84 mmHg\n- Weight: 84.6 kg\n\nClinical Findings:\n- Estimated Glomerular Filtration Rate (eGFR): 48 mL/min/1.73m²\n- No peripheral edema noted\n\nClinical Assessment:\n- Chronic Kidney Disease Stage 3a\n\nPlan:\n- Continue current medication: losartan 50 mg daily\n- Repeat renal panel in three months\n\nExamining Physician: Dr. Yusuf Demirci, Nephrology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 279,
+    "completion_tokens": 177,
+    "total_tokens": 456,
+    "cost": 0.00016922,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00016922,
+      "upstream_inference_prompt_cost": 3.647e-05,
+      "upstream_inference_completions_cost": 0.00013275
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

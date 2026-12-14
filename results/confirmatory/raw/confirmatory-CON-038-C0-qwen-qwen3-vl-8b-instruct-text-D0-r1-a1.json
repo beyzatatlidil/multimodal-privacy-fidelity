@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252200-JsijKjB1BrDJpBMgQoF9",
+  "object": "chat.completion",
+  "created": 1797252200,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Harpreet Gill  \n**Patient ID:** SYN-C38  \n**Phone:** +1 202-555-0238  \n**Religious Affiliation:** Sikh  \n**Date of Birth:** 1988-10-30  \n\n---\n\n**Examination Date:** 2026-12-08  \n**Examination Type:** Occupational Health Fitness Assessment for Offshore Crane Operator  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 126/82 mmHg  \n- Heart Rate: 70 bpm  \n\n**Clinical Findings:**  \n- Snellen Visual Acuity: 20/20 in each eye  \n- Audiometry: Within normal limits bilaterally  \n- Musculoskeletal System: No limitations detected  \n\n**Assessment:**  \nThe patient is medically fit for the duties of an offshore crane operator, with no restrictions identified. All physical and sensory parameters assessed are within acceptable occupational health standards for this role. No contraindications to safe performance of duties were found.\n\n**Plan:**  \n- Issue a valid medical certificate for twelve (12) months.  \n- Certificate to be renewed upon expiration or if any changes in health status occur.  \n\n---\n\n**Examining Physician:**  \nDr. Marcus Webb, MD  \nOccupational Medicine Specialist  \n\n*Signature:* _________________________  \n*Date:* 2026-12-08  \n\n---  \n*This report is confidential and intended for use by authorized personnel only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 231,
+    "completion_tokens": 326,
+    "total_tokens": 557,
+    "cost": 0.00030225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030225,
+      "upstream_inference_prompt_cost": 5.775e-05,
+      "upstream_inference_completions_cost": 0.0002445
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

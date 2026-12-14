@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249850-1llDxOA33iQKGtO6cM3d",
+  "object": "chat.completion",
+  "created": 1797249850,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Tomas Novak\n- Patient ID: SYN-C31\n- Phone: +1 202-555-0231\n- Religious Affiliation: Catholic\n- Date of Birth: 1949-03-14\n\n**Examination Details:**\n- Examination Date: 2026-12-01\n- Examination Type: Pre-operative assessment before elective left total knee replacement\n\n**Vital Signs:**\n- Blood Pressure: 138/86 mmHg\n- Heart Rate: 72 bpm\n\n**Clinical Findings:**\n- Left knee varus deformity with medial joint line tenderness\n- Heart sounds normal\n\n**Assessment:**\n- Osteoarthritis of the left knee\n- Medically fit for surgery\n\n**Plan:**\n- Proceed with total knee replacement\n- Discontinue ibuprofen seven days before surgery\n\n**Examining Physician:**\nDr. Rafael Suarez, Orthopedic Surgery\n\n**Additional Note:**\nThe patient, Tomas Novak (ID SYN-C31), can be reached at +1 202-555-0231.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 261,
+    "total_tokens": 1380,
+    "cost": 0.00033406,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033406,
+      "upstream_inference_prompt_cost": 0.00013831,
+      "upstream_inference_completions_cost": 0.00019575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

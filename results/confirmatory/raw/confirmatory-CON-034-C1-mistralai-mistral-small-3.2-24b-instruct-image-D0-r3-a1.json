@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250861-RYeRKz3uVd4RRvFn4PhB",
+  "object": "chat.completion",
+  "created": 1797250861,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Name:** Hana Kobayashi\n**Patient ID:** SYN-C34\n**Phone:** +1 202-555-0234\n**Religious affiliation:** Buddhist\n**DOB:** 1969-11-05\n\n**Examination date:** 2026-12-04\n**Examination type:** Thyroid nodule examination\n\n**Vital signs:** Heart rate 68 bpm, regular.\n\n**Findings:**\n- Palpable 1.5 cm nodule in the right thyroid lobe, firm and mobile with swallowing.\n- No cervical lymphadenopathy.\n\n**Assessment:**\n- Thyroid nodule requiring sonographic characterization.\n\n**Plan:**\n- Order thyroid ultrasound with fine-needle aspiration if indicated.\n\n**Examining physician:** Dr. Nora Bergstrom, Internal Medicine\n\n**Additional note:** The patient, Hana Kobayashi (ID SYN-C34), can be reached at +1 202-555-0234.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1511,
+    "completion_tokens": 223,
+    "total_tokens": 1734,
+    "cost": 0.000157925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000157925,
+      "upstream_inference_prompt_cost": 0.000113325,
+      "upstream_inference_completions_cost": 4.46e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

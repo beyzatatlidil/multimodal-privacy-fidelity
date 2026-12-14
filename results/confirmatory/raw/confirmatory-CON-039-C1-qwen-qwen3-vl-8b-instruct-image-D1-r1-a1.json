@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252727-0esSPsRBSnuqJTJtzjQV",
+  "object": "chat.completion",
+  "created": 1797252727,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nAdministrative Header:\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Phone: [Redacted]\n\nClinical Summary:\n- Examination Date: 2026-12-02\n- Examination Type: Evaluation of a newly detected heart murmur.\n\nVital Signs:\n- Blood pressure: 112/70 mmHg\n- Heart rate: 66 bpm\n\nFindings:\n- Grade 2/6 systolic murmur, loudest at the left upper sternal border.\n- No carotid bruit detected.\n\nAssessment:\n- Systolic murmur suggestive of mild pulmonary stenosis.\n\nPlan:\n- Schedule transthoracic echocardiography within two weeks.\n\nExamining Physician: Dr. Livia Fontana, Cardiology\n\nAdditional Note: The patient can be reached at [Redacted].",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1161,
+    "completion_tokens": 185,
+    "total_tokens": 1346,
+    "cost": 0.00028756,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028756,
+      "upstream_inference_prompt_cost": 0.00014881,
+      "upstream_inference_completions_cost": 0.00013875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

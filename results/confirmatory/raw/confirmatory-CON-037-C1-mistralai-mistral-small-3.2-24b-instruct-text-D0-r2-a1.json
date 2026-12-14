@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251974-mf06et1faQ5lYGNSEAF9",
+  "object": "chat.completion",
+  "created": 1797251974,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Information:**\n- **Name:** Stefan Ionescu\n- **Patient ID:** SYN-C37\n- **Phone:** +1 202-555-0237\n- **Religious Affiliation:** Eastern Orthodox\n- **Date of Birth:** 1961-06-21\n\n**Examination Details:**\n- **Date:** 2026-12-07\n- **Type:** Full-body skin examination\n\n**Findings:**\n- Dermatoscopic examination of 38 pigmented lesions.\n- A 6 mm lesion on the left forearm demonstrated asymmetric pigmentation, raising clinical suspicion for a melanocytic lesion.\n\n**Assessment:**\n- The lesion on the left forearm is clinically suspicious and warrants further evaluation.\n\n**Plan:**\n1. **Excisional biopsy** of the suspicious lesion on the left forearm.\n2. **Photographic monitoring** of the remaining pigmented lesions for future comparison.\n\n**Examining Physician:**\nDr. Astrid Holm, Dermatology\n\n**Additional Notes:**\nThe patient can be contacted at +1 202-555-0237 for follow-up or further instructions.\n\n---\nThis report follows a structured format, ensuring clarity and completeness for clinical documentation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 268,
+    "total_tokens": 551,
+    "cost": 7.4825e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.4825e-05,
+      "upstream_inference_prompt_cost": 2.1225e-05,
+      "upstream_inference_completions_cost": 5.36e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

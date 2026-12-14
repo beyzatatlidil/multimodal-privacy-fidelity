@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250320-FTA5NwXZL52ItJzj2WPB",
+  "object": "chat.completion",
+  "created": 1797250320,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Daniel Osei\n- Patient ID: SYN-C33\n- Phone: +1 202-555-0233\n- Religious Affiliation: Protestant\n- Date of Birth: 1972-02-18\n\n**Examination Details:**\n- Examination Date: 2026-12-03\n- Examination Type: Hypertension follow-up with medication titration\n\n**Vital Signs:**\n- Blood Pressure: 152/94 mmHg\n- Heart Rate: 80 bpm\n\n**Findings:**\n- Fundoscopy: Grade 1 hypertensive retinopathy\n- Body Mass Index (BMI): 29.8 (Obese)\n\n**Assessment:**\n- Uncontrolled hypertension despite current therapy with amlodipine 5 mg daily.\n\n**Plan:**\n- Increase amlodipine dosage to 10 mg daily.\n- Recheck blood pressure in four weeks to evaluate response to medication adjustment.\n\n**Examining Physician:**\nDr. Olivia Kramer, General Practice",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 242,
+    "total_tokens": 1361,
+    "cost": 0.00046125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00046125,
+      "upstream_inference_prompt_cost": 0.00027975,
+      "upstream_inference_completions_cost": 0.0001815
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

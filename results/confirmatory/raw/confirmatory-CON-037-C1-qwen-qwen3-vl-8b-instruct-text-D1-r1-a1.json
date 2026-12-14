@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252057-We7Gi4QHo0SLuLt8r36v",
+  "object": "chat.completion",
+  "created": 1797252057,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C37\n- Contact: +1 202-555-0237\n\nExamination Date: 2026-12-07  \nExamination Type: Full-body skin examination\n\nFindings:\nDermatoscopic evaluation of 38 pigmented lesions revealed one 6 mm lesion on the left forearm exhibiting asymmetric pigmentation.\n\nAssessment:\nClinically suspicious melanocytic lesion located on the left forearm.\n\nPlan:\n- Excisional biopsy of the left forearm lesion.\n- Photographic monitoring of remaining pigmented lesions for future comparison.\n\nExamining Physician: Dr. Astrid Holm, Dermatology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 155,
+    "total_tokens": 484,
+    "cost": 0.00016522,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00016522,
+      "upstream_inference_prompt_cost": 4.897e-05,
+      "upstream_inference_completions_cost": 0.00011625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

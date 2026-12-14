@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252146-MjLQ5iEmTdonux2uoHWQ",
+  "object": "chat.completion",
+  "created": 1797252146,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Information:**\n- **Name:** Harpreet Gill\n- **Patient ID:** SYN-C38\n- **Phone:** +1 202-555-0238\n- **Religious Affiliation:** Sikh\n- **Date of Birth:** 1988-10-30\n\n**Examination Details:**\n- **Date:** 2026-12-08\n- **Type:** Occupational Health Fitness Assessment for Offshore Crane Operator\n\n**Vital Signs:**\n- Blood Pressure: 126/82 mmHg\n- Heart Rate: 70 bpm\n\n**Findings:**\n- **Visual Acuity:** Snellen 20/20 in each eye.\n- **Audiometry:** Within normal limits bilaterally.\n- **Musculoskeletal:** No limitations detected.\n\n**Assessment:**\nThe patient is **fit for the proposed duties without restrictions**.\n\n**Plan:**\n- Issue a **medical certificate valid for twelve months**.\n\n**Examining Physician:**\nDr. Marcus Webb, Occupational Medicine\n\n---\n*This report is intended for occupational health and employment purposes only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 228,
+    "completion_tokens": 253,
+    "total_tokens": 481,
+    "cost": 6.77e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.77e-05,
+      "upstream_inference_prompt_cost": 1.71e-05,
+      "upstream_inference_completions_cost": 5.06e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

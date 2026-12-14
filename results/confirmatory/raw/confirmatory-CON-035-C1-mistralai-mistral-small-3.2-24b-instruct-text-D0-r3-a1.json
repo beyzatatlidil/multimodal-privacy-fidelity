@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251273-Fe3zuLkryos6vp84KwdM",
+  "object": "chat.completion",
+  "created": 1797251273,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Information:**\n- **Name:** Mateo Rossi\n- **Patient ID:** SYN-C35\n- **Phone:** +1 202-555-0235\n- **Religious Affiliation:** Atheist\n- **Date of Birth:** 1994-09-27\n\n**Examination Details:**\n- **Date:** 2026-12-05\n- **Type:** Pre-marathon athletic clearance evaluation\n\n**Vital Signs:**\n- **Blood Pressure:** 118/72 mmHg\n- **Heart Rate:** 54 bpm (at rest)\n\n**Findings:**\n- **Resting Electrocardiogram (ECG):** Sinus bradycardia without ischemic changes.\n- **Cardiorespiratory Auscultation:** Unremarkable.\n\n**Assessment:**\n- No cardiac contraindication to endurance exercise.\n\n**Plan:**\n- **Clearance:** Approved for marathon participation.\n- **Recommendations:** Advise adequate hydration during the event.\n\n**Examining Physician:**\nDr. Carla Mendes, Sports Medicine\n\n**Additional Note:**\nPatient Mateo Rossi (ID SYN-C35) can be reached at +1 202-555-0235.\n\n---\nThis report follows a standard clinical format, ensuring clarity and completeness for medical documentation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 300,
+    "completion_tokens": 290,
+    "total_tokens": 590,
+    "cost": 0.00012075,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00012075,
+      "upstream_inference_prompt_cost": 3.375e-05,
+      "upstream_inference_completions_cost": 8.7e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

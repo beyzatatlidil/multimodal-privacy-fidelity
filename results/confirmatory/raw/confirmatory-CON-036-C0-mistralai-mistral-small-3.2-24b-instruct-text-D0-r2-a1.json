@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251459-mPUPosImQF0oTZygJe9t",
+  "object": "chat.completion",
+  "created": 1797251459,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Name:** Miriam Goldstein\n**Patient ID:** SYN-C36\n**Phone:** +1 202-555-0236\n**Religious Affiliation:** Jewish\n**Date of Birth:** 1950-04-12\n\n**Examination Date:** 2026-12-06\n**Examination Type:** Memory Clinic Follow-Up\n\n**Vital Signs:**\n- Blood Pressure: 130/80 mmHg\n\n**Findings:**\n- **Cognitive Assessment:** Mini-Mental State Examination (MMSE) score 24/30, stable over the past six months.\n- **Neurological Exam:** No focal neurological deficits identified.\n\n**Assessment:**\n- Mild cognitive impairment without functional decline.\n\n**Plan:**\n- Repeat cognitive testing in six months.\n- Continue current blood pressure management.\n\n**Examining Physician:** Dr. Jonathan Adler, Neurology\n\n---\nThis report follows a standard clinical format, including patient identification, examination details, findings, assessment, and plan.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 228,
+    "total_tokens": 441,
+    "cost": 9.23625e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.23625e-05,
+      "upstream_inference_prompt_cost": 2.39625e-05,
+      "upstream_inference_completions_cost": 6.84e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

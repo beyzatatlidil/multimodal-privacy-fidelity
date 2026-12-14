@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250342-ltaGrYMVBm2mw0uPWSa9",
+  "object": "chat.completion",
+  "created": 1797250342,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Daniel Osei  \n**Patient ID:** SYN-C33  \n**Phone:** +1 202-555-0233  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1972-02-18  \n\n---\n\n**Examination Date:** 2026-12-03  \n**Examination Type:** Hypertension Follow-up with Medication Titration  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 152/94 mmHg  \n- Heart Rate: 80 bpm  \n\n**Clinical Findings:**  \n- Fundoscopy: Grade 1 hypertensive retinopathy  \n- Body Mass Index (BMI): 29.8 (Obese class I)  \n\n**Assessment:**  \n- Uncontrolled hypertension despite current therapy with amlodipine 5 mg daily  \n- Persistent target organ damage (retinopathy) indicating need for intensified management  \n- BMI > 25 suggests contribution of obesity to hypertension control challenges  \n\n**Plan:**  \n- Increase amlodipine dosage to 10 mg daily  \n- Schedule follow-up blood pressure check in four weeks  \n- Recommend lifestyle modifications (diet, physical activity, weight reduction)  \n- Consider referral to dietitian or weight management program  \n- Monitor for adverse effects of increased dose (edema, dizziness, palpitations)  \n- Reassess need for adjunctive antihypertensive therapy if BP remains uncontrolled  \n\n**Examining Physician:** Dr. Olivia Kramer, General Practice  \n\n---  \n*This report is confidential and intended for authorized healthcare use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "completion_tokens": 351,
+    "total_tokens": 592,
+    "cost": 0.0003235,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003235,
+      "upstream_inference_prompt_cost": 6.025e-05,
+      "upstream_inference_completions_cost": 0.00026325
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

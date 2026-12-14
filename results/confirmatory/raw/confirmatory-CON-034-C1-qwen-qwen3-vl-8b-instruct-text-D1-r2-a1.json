@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251011-jw2qPulp1ASKOu28Ew9N",
+  "object": "chat.completion",
+  "created": 1797251011,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification Header:\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Contact: [Redacted]\n\nClinical Examination Report\n\nExamination Date: 2026-12-04  \nExamination Type: Thyroid nodule examination\n\nVital Signs:  \nHeart rate: 68 bpm, regular\n\nClinical Findings:  \nA palpable nodule measuring 1.5 cm is present in the right thyroid lobe. The nodule is firm and mobile, with movement noted during swallowing. No cervical lymphadenopathy is detected.\n\nClinical Assessment:  \nThyroid nodule requiring sonographic characterization to evaluate morphology, vascularity, and potential malignancy risk.\n\nPlan:  \nOrder thyroid ultrasound for detailed characterization. If ultrasound findings suggest concern for malignancy or indeterminate features, proceed with fine-needle aspiration biopsy.\n\nExamining Physician: Dr. Nora Bergstrom, Internal Medicine\n\nNote: Patient can be contacted via provided contact information.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 202,
+    "total_tokens": 537,
+    "cost": 0.00019365,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00019365,
+      "upstream_inference_prompt_cost": 4.215e-05,
+      "upstream_inference_completions_cost": 0.0001515
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

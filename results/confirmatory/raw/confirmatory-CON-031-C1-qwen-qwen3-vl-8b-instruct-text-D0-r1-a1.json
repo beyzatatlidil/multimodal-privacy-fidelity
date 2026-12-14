@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249866-9ks1dIK3V2kCh3g0FfX2",
+  "object": "chat.completion",
+  "created": 1797249866,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Tomas Novak  \n**Patient ID:** SYN-C31  \n**Phone:** +1 202-555-0231  \n**Religious Affiliation:** Catholic  \n**Date of Birth:** 1949-03-14  \n\n---\n\n**Examination Date:** 2026-12-01  \n**Examination Type:** Pre-operative Assessment – Elective Left Total Knee Replacement  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 138/86 mmHg  \n- Heart Rate: 72 bpm  \n\n---\n\n**Clinical Findings:**  \n- Left knee demonstrates varus deformity.  \n- Medial joint line tenderness on palpation.  \n- Cardiovascular examination: Heart sounds normal, no murmurs or gallops.  \n\n---\n\n**Clinical Assessment:**  \n- Diagnosis: Osteoarthritis of the left knee.  \n- Patient is medically fit for elective total knee arthroplasty.  \n- No contraindications to surgery identified.  \n\n---\n\n**Plan:**  \n- Proceed with elective left total knee replacement.  \n- Discontinue ibuprofen seven (7) days prior to surgery to reduce perioperative bleeding risk.  \n- Continue pre-operative optimization as per standard protocol.  \n- Patient to be contacted pre-operatively for final instructions and consent verification.  \n\n---\n\n**Examining Physician:**  \nDr. Rafael Suarez, MD  \nOrthopedic Surgery  \n\n---\n\n**Additional Note:**  \nPatient Tomas Novak (ID: SYN-C31) may be reached at +1 202-555-0231 for pre- or post-operative inquiries. Religious affiliation noted for care coordination and patient-centered communication.  \n\n---  \n*End of Report*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 302,
+    "completion_tokens": 375,
+    "total_tokens": 677,
+    "cost": 0.00034011,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00034011,
+      "upstream_inference_prompt_cost": 5.886e-05,
+      "upstream_inference_completions_cost": 0.00028125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

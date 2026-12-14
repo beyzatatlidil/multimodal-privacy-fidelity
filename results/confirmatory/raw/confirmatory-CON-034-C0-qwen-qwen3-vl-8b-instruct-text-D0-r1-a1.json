@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250794-U4lgGPWi3VSUhNhz8GN8",
+  "object": "chat.completion",
+  "created": 1797250794,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Hana Kobayashi  \n**Patient ID:** SYN-C34  \n**Phone:** +1 202-555-0234  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1969-11-05  \n\n—\n\n**Examination Date:** 2026-12-04  \n**Examination Type:** Thyroid Nodule Examination  \n**Examiner:** Dr. Nora Bergstrom, MD, Internal Medicine  \n\n—\n\n**Vital Signs:**  \nHeart rate: 68 bpm, regular  \nBlood pressure, temperature, respiratory rate, and oxygen saturation not recorded in this report.\n\n—\n\n**Clinical Findings:**  \n- Palpable thyroid nodule measuring 1.5 cm in the right thyroid lobe.  \n- Nodule is firm in consistency and mobile with swallowing.  \n- No cervical lymphadenopathy detected.  \n- No signs of local tenderness, asymmetry, or tracheal deviation.  \n- No thyromegaly or goiter noted.\n\n—\n\n**Assessment:**  \nThyroid nodule of uncertain etiology requiring further characterization via imaging. Given the size (1.5 cm) and mobility with swallowing, the nodule warrants evaluation for benign or malignant potential. No clinical signs of thyroid dysfunction or systemic illness are present.\n\n—\n\n**Plan:**  \n1. Order thyroid ultrasound to characterize the nodule (size, margins, echogenicity, vascularity, and presence of calcifications or microcalcifications).  \n2. If ultrasound findings suggest malignancy risk (e.g., hypoechoic, irregular margins, microcalcifications, or increased vascularity), proceed with fine-needle aspiration (FNA) biopsy.  \n3. Monitor for any new symptoms (e.g., hoarseness, dysphagia, neck pain) and schedule follow-up in 6–8 weeks for results and further management.  \n4. Consider referral to endocrinology or head and neck surgery if ultrasound or FNA results indicate high suspicion for malignancy.\n\n—\n\n**Signature:**  \nDr. Nora Bergstrom, MD  \nInternal Medicine  \nDate: 2026-12-04\n\n—\n\n*Note: Patient’s religious affiliation noted for cultural sensitivity and care coordination. No specific religious considerations impact current clinical management.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 221,
+    "completion_tokens": 491,
+    "total_tokens": 712,
+    "cost": 0.0004235,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004235,
+      "upstream_inference_prompt_cost": 5.525e-05,
+      "upstream_inference_completions_cost": 0.00036825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

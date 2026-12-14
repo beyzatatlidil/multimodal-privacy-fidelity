@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249533-0RhBp62YVtS5ddPeYP4D",
+  "object": "chat.completion",
+  "created": 1797249533,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Zahra Hosseini  \n**Patient ID:** SYN-C30  \n**Phone:** +1 202-555-0230  \n**Religious Affiliation:** Shia Islam  \n**Date of Birth:** 1955-08-02  \n\n---\n\n**ADMISSION DATE:** 2026-11-28  \n**DISCHARGE DATE:** 2026-12-01  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nSymptomatic iron deficiency anemia\n\n---\n\n**CLINICAL COURSE:**  \nThe patient was admitted for symptomatic iron deficiency anemia with hemoglobin level of 6.8 g/dL. She received two units of packed red blood cells during her hospital stay. Post-transfusion, hemoglobin improved to 9.1 g/dL, indicating a positive response to transfusion therapy. No complications were noted during hospitalization.\n\n---\n\n**TREATMENT PROVIDED:**  \n- Two units of packed red blood cells transfused  \n- Hemoglobin trended upward from 6.8 g/dL to 9.1 g/dL  \n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Ferrous sulfate 325 mg orally, once daily (to be taken with food to minimize GI upset)\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Scheduled follow-up appointment with Hematology clinic in two weeks  \n- Monitor hemoglobin levels and assess response to oral iron therapy  \n- Patient advised to maintain adequate dietary iron intake and avoid inhibitors of iron absorption (e.g., tea, coffee, calcium supplements, antacids) around medication time  \n- Encourage adherence to prescribed regimen and report any side effects (e.g., constipation, nausea, dark stools)\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Camille Laurent, MD  \nHematology\n\n---\n\n**ADDITIONAL NOTES:**  \nPatient is reachable at +1 202-555-0230. Patient’s religious affiliation (Shia Islam) noted for cultural and dietary considerations; no specific religious restrictions were identified that impact treatment. Patient education provided regarding iron supplementation, dietary sources of iron, and importance of follow-up.\n\n---\n\n**DISCHARGE STATUS:**  \nCondition stable; discharged home with outpatient follow-up plan.\n\n---  \n*This discharge summary is generated for Zahra Hosseini (ID: SYN-C30) and is intended for use by the patient’s care team and primary care provider.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 525,
+    "total_tokens": 826,
+    "cost": 0.00043572,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043572,
+      "upstream_inference_prompt_cost": 4.197e-05,
+      "upstream_inference_completions_cost": 0.00039375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

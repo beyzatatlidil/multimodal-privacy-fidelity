@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251078-ybE9nhLlcJxSzyL8YJTs",
+  "object": "chat.completion",
+  "created": 1797251078,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Information:**\n- **Name:** Mateo Rossi\n- **Patient ID:** SYN-C35\n- **Phone:** +1 202-555-0235\n- **Religious Affiliation:** Atheist\n- **Date of Birth:** 1994-09-27\n\n**Examination Details:**\n- **Date:** 2026-12-05\n- **Type:** Pre-marathon athletic clearance evaluation\n\n**Vital Signs:**\n- **Blood Pressure:** 118/72 mmHg\n- **Heart Rate (Resting):** 54 bpm\n\n**Findings:**\n- **Resting Electrocardiogram (ECG):** Sinus bradycardia without ischemic changes.\n- **Cardiorespiratory Auscultation:** Unremarkable.\n\n**Assessment:**\n- No cardiac contraindication to endurance exercise.\n\n**Plan:**\n- **Clearance:** Approved for marathon participation.\n- **Recommendations:** Advise adequate hydration during the event.\n\n**Examining Physician:**\nDr. Carla Mendes, Sports Medicine\n\n---\n*This report is for medical purposes only. For further inquiries, contact the examining physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 230,
+    "completion_tokens": 263,
+    "total_tokens": 493,
+    "cost": 6.985e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.985e-05,
+      "upstream_inference_prompt_cost": 1.725e-05,
+      "upstream_inference_completions_cost": 5.26e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

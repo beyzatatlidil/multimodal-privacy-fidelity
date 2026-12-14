@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249451-zyYqbq1YOYDb9FobdJIM",
+  "object": "chat.completion",
+  "created": 1797249451,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Zahra Hosseini\n**Patient ID:** SYN-C30\n**Phone:** +1 202-555-0230\n**Religious Affiliation:** Shia Islam\n**Date of Birth:** 1955-08-02\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-01\n\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n\n### **Clinical Summary:**\n**Diagnosis:** Symptomatic iron deficiency anemia.\n**Treatment Provided:**\n- Two units of packed red blood cells transfused during admission.\n- Hemoglobin improved from 6.8 g/dL to 9.1 g/dL.\n\n### **Discharge Medications:**\n- **Ferrous sulfate 325 mg daily** (for ongoing iron replacement therapy).\n\n### **Follow-Up Plan:**\n- **Hematology clinic review in two weeks** for further evaluation and monitoring.\n\n### **Additional Notes:**\n- Patient can be reached at +1 202-555-0230 for any follow-up needs.\n\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n**Date of Discharge Summary:** 2026-12-01\n\n---\nThis discharge summary follows a standard format, ensuring clarity and completeness for both clinical and administrative purposes.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 302,
+    "completion_tokens": 312,
+    "total_tokens": 614,
+    "cost": 8.505e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.505e-05,
+      "upstream_inference_prompt_cost": 2.265e-05,
+      "upstream_inference_completions_cost": 6.24e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251157-pvfYTddBdkarLvpnySBa",
+  "object": "chat.completion",
+  "created": 1797251157,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\nReligious affiliation: [Redacted]\nDOB: 1994-09-27\n\nExamination date: 2026-12-05\nExamination type: Pre-marathon athletic clearance evaluation.\n\nVital signs: Blood pressure 118/72 mmHg, heart rate 54 bpm at rest.\n\nFindings: Resting electrocardiogram shows sinus bradycardia without ischemic changes. Cardiorespiratory auscultation unremarkable.\n\nAssessment: No cardiac contraindication to endurance exercise.\n\nPlan: Clear for marathon participation. Advise adequate hydration during the event.\n\nExamining physician: Dr. Carla Mendes, Sports Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1161,
+    "completion_tokens": 172,
+    "total_tokens": 1333,
+    "cost": 0.00026949,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00026949,
+      "upstream_inference_prompt_cost": 0.00014049,
+      "upstream_inference_completions_cost": 0.000129
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

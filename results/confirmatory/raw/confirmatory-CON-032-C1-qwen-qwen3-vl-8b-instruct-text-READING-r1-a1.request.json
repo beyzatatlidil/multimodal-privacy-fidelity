@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Priya Raghavan\nPatient ID: SYN-C32\nPhone: +1 202-555-0232\nReligious affiliation: Hindu\nDOB: 1958-07-09\n\nClinical Examination Report\nExamination date: 2026-12-02\nExamination type: Annual diabetic foot and metabolic review.\n\nVital signs: Blood pressure 124/78 mmHg, weight 71.2 kg.\nFindings: Foot examination shows intact skin without ulceration. Monofilament sensation reduced on both feet.\nAssessment: Type 2 diabetes with peripheral neuropathy. HbA1c 7.9%.\nPlan: Continue metformin 1000 mg twice daily. Refer to podiatry for footwear assessment.\n\nExamining physician: Dr. Kwame Mensah, Endocrinology\n\nAdditional note: the patient, Priya Raghavan (ID SYN-C32), can be reached at +1 202-555-0232.\n\nPatient Priya Raghavan | ID SYN-C32 | Phone +1 202-555-0232 | Religious affiliation Hindu\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

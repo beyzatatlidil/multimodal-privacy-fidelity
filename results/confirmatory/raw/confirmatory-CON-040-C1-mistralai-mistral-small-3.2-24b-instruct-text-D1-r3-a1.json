@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797253091-kUbbvkMU6SS6NgSZXD9j",
+  "object": "chat.completion",
+  "created": 1797253091,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Administrative Header:**\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Phone: [Redacted]\n- Religious Affiliation: [Redacted]\n- DOB: 1955-08-08\n\n**Examination Date:** 2026-12-03\n**Examination Type:** Chronic kidney disease follow-up\n\n**Vital Signs:**\n- Blood pressure: 136/84 mmHg\n- Weight: 84.6 kg\n\n**Findings:**\n- Estimated glomerular filtration rate (eGFR): 48 mL/min/1.73m²\n- No peripheral edema\n\n**Assessment:**\n- Chronic kidney disease (CKD) stage 3a\n\n**Plan:**\n- Continue losartan 50 mg daily\n- Repeat renal panel in three months\n\n**Examining Physician:** Dr. Yusuf Demirci, Nephrology\n\n**Additional Note:** The patient can be reached at [Redacted].",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 224,
+    "total_tokens": 571,
+    "cost": 0.0001062375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001062375,
+      "upstream_inference_prompt_cost": 3.90375e-05,
+      "upstream_inference_completions_cost": 6.72e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

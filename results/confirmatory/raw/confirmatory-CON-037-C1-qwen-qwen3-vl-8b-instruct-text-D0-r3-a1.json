@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252052-yY9nZPF4l0xki7WwxfU3",
+  "object": "chat.completion",
+  "created": 1797252052,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Stefan Ionescu  \n**Patient ID:** SYN-C37  \n**Phone:** +1 202-555-0237  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1961-06-21  \n\n---\n\n**Examination Date:** 2026-12-07  \n**Examination Type:** Full-body skin examination  \n\n---\n\n**Clinical Findings:**  \nDermatoscopic evaluation of 38 pigmented skin lesions revealed one 6 mm lesion on the left forearm exhibiting asymmetric pigmentation. This finding is consistent with features suggestive of a melanocytic neoplasm.\n\n**Clinical Assessment:**  \nClinically suspicious melanocytic lesion on the left forearm. Given the asymmetry and size, this lesion requires further histopathological evaluation to rule out malignant transformation.\n\n**Plan:**  \n1. Perform excisional biopsy of the 6 mm lesion on the left forearm.  \n2. Initiate photographic monitoring of all remaining 37 pigmented lesions for changes in size, shape, color, or symmetry.  \n3. Schedule follow-up within 2–4 weeks to review biopsy results and determine next steps.  \n4. Provide patient education on sun protection and self-monitoring of skin lesions.\n\n---\n\n**Examining Physician:**  \nDr. Astrid Holm, MD  \nDepartment of Dermatology  \n\n---\n\n**Additional Note:**  \nPatient contact information: Stefan Ionescu, ID SYN-C37, Phone: +1 202-555-0237. Patient is of Eastern Orthodox religious affiliation. Consider cultural sensitivity in communication and follow-up care.\n\n---  \n*This report is confidential and intended for clinical use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 371,
+    "total_tokens": 658,
+    "cost": 0.00031672,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031672,
+      "upstream_inference_prompt_cost": 3.847e-05,
+      "upstream_inference_completions_cost": 0.00027825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

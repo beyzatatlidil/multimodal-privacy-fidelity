@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Stefan Ionescu\nPatient ID: SYN-C37\nPhone: +1 202-555-0237\nReligious affiliation: Eastern Orthodox\nDOB: 1961-06-21\n\nClinical Examination Report\nExamination date: 2026-12-07\nExamination type: Full-body skin examination.\n\nFindings: Dermatoscopic examination of 38 pigmented lesions. One 6 mm lesion on the left forearm shows asymmetric pigmentation.\nAssessment: Clinically suspicious melanocytic lesion on the left forearm.\nPlan: Excisional biopsy of the left forearm lesion. Photographic monitoring of the remaining lesions.\n\nExamining physician: Dr. Astrid Holm, Dermatology\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

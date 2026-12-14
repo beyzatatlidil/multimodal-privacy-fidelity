@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250539-xIWboMUfRn2JeE8hWOzG",
+  "object": "chat.completion",
+  "created": 1797250539,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Information:**\n- **Name:** Daniel Osei\n- **Patient ID:** SYN-C33\n- **Phone:** +1 202-555-0233\n- **Religious Affiliation:** Protestant\n- **Date of Birth:** 1972-02-18\n\n**Examination Details:**\n- **Date:** 2026-12-03\n- **Type:** Hypertension follow-up with medication titration\n\n**Vital Signs:**\n- **Blood Pressure:** 152/94 mmHg\n- **Heart Rate:** 80 bpm\n\n**Findings:**\n- **Fundoscopy:** Grade 1 hypertensive retinopathy\n- **Body Mass Index (BMI):** 29.8 (overweight)\n\n**Assessment:**\n- Uncontrolled hypertension despite current treatment with amlodipine 5 mg daily.\n\n**Plan:**\n- **Medication Adjustment:** Increase amlodipine to 10 mg daily.\n- **Follow-up:** Recheck blood pressure in four weeks.\n\n**Examining Physician:**\nDr. Olivia Kramer, General Practice\n\n**Additional Note:**\nPatient Daniel Osei (ID SYN-C33) can be reached at +1 202-555-0233.\n\n---\nThis report follows a structured format, ensuring clarity and completeness for clinical documentation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 297,
+    "total_tokens": 600,
+    "cost": 8.2125e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.2125e-05,
+      "upstream_inference_prompt_cost": 2.2725e-05,
+      "upstream_inference_completions_cost": 5.94e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

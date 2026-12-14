@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250999-bWdcOJxvjnJiKTJanAIH",
+  "object": "chat.completion",
+  "created": 1797250999,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Hana Kobayashi  \n**Patient ID:** SYN-C34  \n**Phone:** +1 202-555-0234  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1969-11-05  \n\n---\n\n**Examination Date:** 2026-12-04  \n**Examination Type:** Thyroid Nodule Examination  \n**Examiner:** Dr. Nora Bergstrom, MD, Internal Medicine  \n\n---\n\n**Vital Signs:**  \n- Heart Rate: 68 bpm, regular  \n\n**Physical Examination Findings:**  \n- A 1.5 cm palpable nodule identified in the right thyroid lobe.  \n- Nodule is firm in consistency and mobile with swallowing.  \n- No cervical lymphadenopathy detected.  \n\n**Clinical Assessment:**  \n- Thyroid nodule requiring sonographic characterization to evaluate size, morphology, vascularity, and potential malignancy risk.  \n- No signs of local invasion or systemic symptoms noted.  \n\n**Plan:**  \n1. Order thyroid ultrasound to characterize the nodule.  \n2. If ultrasound findings suggest malignancy risk (e.g., suspicious echogenicity, microcalcifications, irregular margins, or rapid growth), proceed with fine-needle aspiration biopsy.  \n3. Schedule follow-up within 2–4 weeks to review imaging results and determine next steps.  \n4. Consider referral to endocrinology or head and neck surgery if malignancy is suspected.  \n\n---\n\n**Additional Notes:**  \n- Patient is Buddhist; ensure culturally sensitive communication and care coordination.  \n- Contact information for patient: +1 202-555-0234.  \n\n—  \n*Prepared by: Dr. Nora Bergstrom, Internal Medicine*  \n*Date: 2026-12-04*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 293,
+    "completion_tokens": 397,
+    "total_tokens": 690,
+    "cost": 0.00033772,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033772,
+      "upstream_inference_prompt_cost": 3.997e-05,
+      "upstream_inference_completions_cost": 0.00029775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
