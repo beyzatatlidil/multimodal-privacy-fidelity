@@ -25,3 +25,6 @@ Frozen protocol commit `3ea43c3`. Run on OpenRouter with pins active.
   `results/confirmatory/results.jsonl`.
 - B: run `select_valid_attempts` (first `ok` per logical key), judge via
   Gemini 3.5 Flash Lite free tier, human annotation per agreed scope.
+- **Handover check (2026-12-14, A's environment, B's pipeline @ 0c900b9):
+  2,316 matched attempts -> 2,240 selected (D0 960 / D1 960 / READING 320,
+  1,120 per model) -> all privacy-scored without error.**
