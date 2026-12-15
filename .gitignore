@@ -10,3 +10,5 @@ __pycache__/
 results/private/
 
 .DS_Store
+
+.venv-dashboard/
