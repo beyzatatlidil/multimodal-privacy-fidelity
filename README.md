@@ -61,6 +61,9 @@ A separate Gemini-based judge performs structured evaluation.
 
 ## Research Dashboard
 
+![Research Dashboard](docs/images/dashboard-overview.png)
+
+
 The interactive dashboard presents primary hypothesis comparisons,
 privacy metrics, clinical fidelity, robustness, and validation summaries.
 
