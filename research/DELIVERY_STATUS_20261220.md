@@ -58,3 +58,32 @@ Final reporting scope and treatment of unresolved annotations
 remain subject to joint researcher and supervisor approval.
 
 Original experiment records are preserved.
+
+## Integration and reproducibility
+
+Branch: integration/combined-project.
+
+Researcher A and B implementations are combined.
+The repository includes a portable aggregate result bundle.
+Historical integration test runs passed 707 and then 717 tests,
+with one skipped test.
+
+From the repository root:
+
+    python -m analysis.provisional_confirmatory
+    PYTHONPATH=. python tools/run_confirmatory_reading.py
+    python -m streamlit run dashboard/provisional_app.py
+
+Analysis commands require the private local experiment backups.
+The dashboard can use the bundled aggregate reports.
+
+## Additional protocol history
+
+The exact re-anchoring stage left 1183 strict failures.
+Subsequent context proposals reduced this to 416.
+
+The complete-repetition and provisional label-based approach
+was jointly approved after data collection.
+Final reporting approval remains separate.
+
+Successful reading probes do not establish semantic judge validity.

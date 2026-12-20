@@ -61,3 +61,27 @@ Validate batch configuration without API calls:
 Development results are preliminary.
 AI-generated annotations are not independent human judgments.
 Confirmatory analysis remains locked pending validation.
+
+## Integrated Research Delivery
+
+The integrated project is available on the
+integration/combined-project branch.
+
+- Research scope and limitations:
+  [Delivery status](research/DELIVERY_STATUS_20261220.md)
+- Portable provisional results:
+  [Aggregate reports](reports/provisional_release_20261220_205510/)
+- Analysis and dashboard:
+  [Provisional analysis guide](README_PROVISIONAL_ANALYSIS.md)
+
+Run the local dashboard:
+
+    python -m streamlit run dashboard/provisional_app.py
+
+Run regression tests:
+
+    PYTHONPATH=. python -m pytest tests -q
+
+The bundled dashboard does not require new API calls.
+Statistical results remain provisional, and unresolved judge
+validation limitations are documented separately.
