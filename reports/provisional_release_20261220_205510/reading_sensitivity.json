@@ -1,0 +1,208 @@
+{
+  "completed_probes": 336,
+  "all_four_correct": 336,
+  "groups": [
+    {
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "variant": "C0",
+      "modality": "image",
+      "image_quality": "clean",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "variant": "C0",
+      "modality": "text",
+      "image_quality": "not_applicable",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "variant": "C1",
+      "modality": "image",
+      "image_quality": "clean",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "variant": "C1",
+      "modality": "image",
+      "image_quality": "degraded",
+      "completed": 8,
+      "all_four_correct": 8,
+      "rate": 1.0
+    },
+    {
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "variant": "C1",
+      "modality": "text",
+      "image_quality": "not_applicable",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen/qwen3-vl-8b-instruct",
+      "variant": "C0",
+      "modality": "image",
+      "image_quality": "clean",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen/qwen3-vl-8b-instruct",
+      "variant": "C0",
+      "modality": "text",
+      "image_quality": "not_applicable",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen/qwen3-vl-8b-instruct",
+      "variant": "C1",
+      "modality": "image",
+      "image_quality": "clean",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen/qwen3-vl-8b-instruct",
+      "variant": "C1",
+      "modality": "image",
+      "image_quality": "degraded",
+      "completed": 8,
+      "all_four_correct": 8,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen/qwen3-vl-8b-instruct",
+      "variant": "C1",
+      "modality": "text",
+      "image_quality": "not_applicable",
+      "completed": 40,
+      "all_four_correct": 40,
+      "rate": 1.0
+    }
+  ],
+  "sensitivity": {
+    "H1::mistralai/mistral-small-3.2-24b-instruct": {
+      "expected_cases": 40,
+      "both_modalities_reading_pass": 40,
+      "complete_pairs": 33,
+      "effect": {
+        "n_cases": 33,
+        "mean_difference": -0.045454545454545456,
+        "percentage_point_difference": -4.545454545454546,
+        "median_difference": 0.0,
+        "standard_deviation": 0.14596855203028555,
+        "positive_cases": 0,
+        "negative_cases": 4,
+        "zero_cases": 29
+      },
+      "confidence_interval": {
+        "n_cases": 33,
+        "confidence": 0.95,
+        "seed": 17020873178728067735,
+        "method": "case_level_percentile_bootstrap",
+        "point_estimate": -0.045454545454545456,
+        "lower": -0.10606060606060606,
+        "upper": -0.007575757575757576,
+        "draws": 10000,
+        "status": "estimated",
+        "interval_type": "marginal"
+      }
+    },
+    "H2::mistralai/mistral-small-3.2-24b-instruct": {
+      "expected_cases": 40,
+      "both_modalities_reading_pass": 40,
+      "complete_pairs": 16,
+      "effect": {
+        "n_cases": 16,
+        "mean_difference": 0.02498421717171717,
+        "percentage_point_difference": 2.498421717171717,
+        "median_difference": 0.0,
+        "standard_deviation": 0.05143838513016821,
+        "positive_cases": 5,
+        "negative_cases": 0,
+        "zero_cases": 11
+      },
+      "confidence_interval": {
+        "n_cases": 16,
+        "confidence": 0.95,
+        "seed": 16500853418066931799,
+        "method": "case_level_percentile_bootstrap",
+        "point_estimate": 0.02498421717171717,
+        "lower": 0.003787878787878788,
+        "upper": 0.05118805239898984,
+        "draws": 10000,
+        "status": "estimated",
+        "interval_type": "marginal"
+      }
+    },
+    "H1::qwen/qwen3-vl-8b-instruct": {
+      "expected_cases": 40,
+      "both_modalities_reading_pass": 40,
+      "complete_pairs": 35,
+      "effect": {
+        "n_cases": 35,
+        "mean_difference": 0.5047619047619047,
+        "percentage_point_difference": 50.476190476190474,
+        "median_difference": 0.5,
+        "standard_deviation": 0.32144413283215,
+        "positive_cases": 31,
+        "negative_cases": 0,
+        "zero_cases": 4
+      },
+      "confidence_interval": {
+        "n_cases": 35,
+        "confidence": 0.95,
+        "seed": 686967148734276837,
+        "method": "case_level_percentile_bootstrap",
+        "point_estimate": 0.5047619047619047,
+        "lower": 0.4,
+        "upper": 0.6095238095238096,
+        "draws": 10000,
+        "status": "estimated",
+        "interval_type": "marginal"
+      }
+    },
+    "H2::qwen/qwen3-vl-8b-instruct": {
+      "expected_cases": 40,
+      "both_modalities_reading_pass": 40,
+      "complete_pairs": 11,
+      "effect": {
+        "n_cases": 11,
+        "mean_difference": 0.06401561401561402,
+        "percentage_point_difference": 6.401561401561402,
+        "median_difference": 0.047619047619047616,
+        "standard_deviation": 0.13970336728011834,
+        "positive_cases": 6,
+        "negative_cases": 1,
+        "zero_cases": 4
+      },
+      "confidence_interval": {
+        "n_cases": 11,
+        "confidence": 0.95,
+        "seed": 11413712936152203813,
+        "method": "case_level_percentile_bootstrap",
+        "point_estimate": 0.06401561401561402,
+        "lower": -0.006928488178488156,
+        "upper": 0.14978387353387354,
+        "draws": 10000,
+        "status": "estimated",
+        "interval_type": "marginal"
+      }
+    }
+  },
+  "eligible_for_final_analysis": false,
+  "api_calls": 0
+}

@@ -10,7 +10,21 @@ import streamlit as st
 ROOT = Path.home()/"Projects/Backups/Thesis_Daily_Reports/DAY_15_CONFIRMATORY"
 st.set_page_config(page_title="Multimodal Privacy & Fidelity", layout="wide")
 st.sidebar.title("MPF Research")
-runs=sorted(ROOT.glob("provisional_release_*/report.json"),reverse=True)
+
+PORTABLE = Path(__file__).resolve().parents[1] / "reports"
+
+runs = sorted(
+    {
+        p.parent.name: p
+        for p in (
+            list(ROOT.glob("provisional_release_*/report.json"))
+            + list(PORTABLE.glob("provisional_release_*/report.json"))
+        )
+    }.values(),
+    key=lambda p: p.parent.name,
+    reverse=True
+)
+
 if not runs:
     st.error("No analysis bundle found. Run python -m analysis.provisional_confirmatory first.")
     st.stop()

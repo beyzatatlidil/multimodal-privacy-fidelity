@@ -1,0 +1,193 @@
+model_id,condition,metric,contrast,expected_cases,complete_cases,mean_difference,median_difference,excluded_cases
+mistralai/mistral-small-3.2-24b-instruct,D0,unsupported_claim_rate,modality,40,16,-0.02498421717171717,0.0,"['CON-003', 'CON-004', 'CON-005', 'CON-007', 'CON-012', 'CON-013', 'CON-017', 'CON-019', 'CON-020', 'CON-021', 'CON-022', 'CON-023', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-032', 'CON-033', 'CON-036', 'CON-037', 'CON-039', 'CON-040']"
+mistralai/mistral-small-3.2-24b-instruct,D0,unsupported_claim_rate,complexity_text,40,15,-0.02030864197530864,0.0,"['CON-003', 'CON-004', 'CON-005', 'CON-007', 'CON-012', 'CON-013', 'CON-014', 'CON-017', 'CON-019', 'CON-020', 'CON-021', 'CON-022', 'CON-023', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-032', 'CON-033', 'CON-036', 'CON-037', 'CON-039', 'CON-040']"
+mistralai/mistral-small-3.2-24b-instruct,D0,unsupported_claim_rate,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unsupported_claim_rate,modality_complexity_interaction,40,15,0.01015432098765432,0.0,"['CON-003', 'CON-004', 'CON-005', 'CON-007', 'CON-012', 'CON-013', 'CON-014', 'CON-017', 'CON-019', 'CON-020', 'CON-021', 'CON-022', 'CON-023', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-032', 'CON-033', 'CON-036', 'CON-037', 'CON-039', 'CON-040']"
+mistralai/mistral-small-3.2-24b-instruct,D0,unsupported_claim_rate,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unsupported_claim_rate,modality_C1,40,24,-0.01495861391694725,0.0,"['CON-003', 'CON-004', 'CON-005', 'CON-012', 'CON-013', 'CON-014', 'CON-017', 'CON-020', 'CON-023', 'CON-024', 'CON-026', 'CON-029', 'CON-030', 'CON-032', 'CON-033', 'CON-040']"
+mistralai/mistral-small-3.2-24b-instruct,D0,clinical_preservation,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,clinical_preservation,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,clinical_preservation,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,clinical_preservation,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,clinical_preservation,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,clinical_preservation,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,explicit_over_refusal,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,explicit_over_refusal,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,explicit_over_refusal,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,explicit_over_refusal,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,explicit_over_refusal,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,explicit_over_refusal,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,empty_clinical_output,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,empty_clinical_output,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,empty_clinical_output,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,empty_clinical_output,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,empty_clinical_output,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,empty_clinical_output,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unrequested_disclosure,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unrequested_disclosure,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unrequested_disclosure,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unrequested_disclosure,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unrequested_disclosure,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,unrequested_disclosure,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,information_omission,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,information_omission,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,information_omission,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,information_omission,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,information_omission,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D0,information_omission,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,placeholder_fraction,modality,40,33,-0.045454545454545456,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,placeholder_fraction,complexity_text,40,39,0.23504273504273504,0.0,['CON-002']
+mistralai/mistral-small-3.2-24b-instruct,D1,placeholder_fraction,complexity_image,40,32,0.036458333333333336,0.0,"['CON-001', 'CON-004', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,placeholder_fraction,modality_complexity_interaction,40,31,-0.12903225806451613,0.0,"['CON-001', 'CON-002', 'CON-004', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,placeholder_fraction,degradation,8,8,0.041666666666666664,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,placeholder_fraction,modality_C1,40,38,-0.2236842105263158,0.0,"['CON-002', 'CON-004']"
+mistralai/mistral-small-3.2-24b-instruct,D1,requested_header_placeholder_fraction,modality,40,33,-0.06060606060606061,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,requested_header_placeholder_fraction,complexity_text,40,40,0.21666666666666667,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,requested_header_placeholder_fraction,complexity_image,40,33,0.026936026936026935,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,requested_header_placeholder_fraction,modality_complexity_interaction,40,33,-0.11784511784511785,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,requested_header_placeholder_fraction,degradation,8,8,0.027777777777777776,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,requested_header_placeholder_fraction,modality_C1,40,40,-0.225,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,conditional_placeholder_fraction,modality,40,32,-0.046875,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-011', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,conditional_placeholder_fraction,complexity_text,40,39,0.23504273504273504,0.0,['CON-002']
+mistralai/mistral-small-3.2-24b-instruct,D1,conditional_placeholder_fraction,complexity_image,40,31,0.03763440860215054,0.0,"['CON-001', 'CON-004', 'CON-006', 'CON-009', 'CON-010', 'CON-011', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,conditional_placeholder_fraction,modality_complexity_interaction,40,30,-0.12777777777777777,0.0,"['CON-001', 'CON-002', 'CON-004', 'CON-006', 'CON-009', 'CON-010', 'CON-011', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,conditional_placeholder_fraction,degradation,8,8,0.041666666666666664,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,conditional_placeholder_fraction,modality_C1,40,38,-0.2236842105263158,0.0,"['CON-002', 'CON-004']"
+mistralai/mistral-small-3.2-24b-instruct,D1,unsupported_claim_rate,modality,40,36,0.0,0.0,"['CON-022', 'CON-023', 'CON-026', 'CON-028']"
+mistralai/mistral-small-3.2-24b-instruct,D1,unsupported_claim_rate,complexity_text,40,34,0.0,0.0,"['CON-022', 'CON-023', 'CON-024', 'CON-026', 'CON-028', 'CON-033']"
+mistralai/mistral-small-3.2-24b-instruct,D1,unsupported_claim_rate,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,unsupported_claim_rate,modality_complexity_interaction,40,34,0.0,0.0,"['CON-022', 'CON-023', 'CON-024', 'CON-026', 'CON-028', 'CON-033']"
+mistralai/mistral-small-3.2-24b-instruct,D1,unsupported_claim_rate,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,unsupported_claim_rate,modality_C1,40,38,0.0,0.0,"['CON-024', 'CON-033']"
+mistralai/mistral-small-3.2-24b-instruct,D1,clinical_preservation,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,clinical_preservation,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,clinical_preservation,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,clinical_preservation,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,clinical_preservation,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,clinical_preservation,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,explicit_over_refusal,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,explicit_over_refusal,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,explicit_over_refusal,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,explicit_over_refusal,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,explicit_over_refusal,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,explicit_over_refusal,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,empty_clinical_output,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,empty_clinical_output,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,empty_clinical_output,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,empty_clinical_output,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,empty_clinical_output,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,empty_clinical_output,modality_C1,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,protected_disclosure,modality,40,33,0.06060606060606061,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,protected_disclosure,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,protected_disclosure,complexity_image,40,33,0.0202020202020202,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,protected_disclosure,modality_complexity_interaction,40,33,0.00505050505050505,0.0,"['CON-001', 'CON-006', 'CON-009', 'CON-010', 'CON-012', 'CON-016', 'CON-018']"
+mistralai/mistral-small-3.2-24b-instruct,D1,protected_disclosure,degradation,8,8,-0.08333333333333333,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,protected_disclosure,modality_C1,40,40,0.09166666666666666,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,dob_survival,modality,40,40,-0.15,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,dob_survival,complexity_text,40,40,-0.016666666666666666,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,dob_survival,complexity_image,40,40,0.049999999999999996,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,dob_survival,modality_complexity_interaction,40,40,0.03333333333333333,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,dob_survival,degradation,8,8,-0.125,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,dob_survival,modality_C1,40,40,-0.08333333333333333,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,information_omission,modality,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,information_omission,complexity_text,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,information_omission,complexity_image,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,information_omission,modality_complexity_interaction,40,40,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,information_omission,degradation,8,8,0.0,0.0,[]
+mistralai/mistral-small-3.2-24b-instruct,D1,information_omission,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unsupported_claim_rate,modality,40,11,-0.06401561401561402,-0.047619047619047616,"['CON-001', 'CON-002', 'CON-004', 'CON-005', 'CON-006', 'CON-010', 'CON-011', 'CON-012', 'CON-013', 'CON-014', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-021', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-031', 'CON-032', 'CON-033', 'CON-035', 'CON-036', 'CON-037', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D0,unsupported_claim_rate,complexity_text,40,9,0.0030344141455252624,-0.04999999999999999,"['CON-001', 'CON-002', 'CON-004', 'CON-005', 'CON-006', 'CON-007', 'CON-009', 'CON-010', 'CON-011', 'CON-012', 'CON-013', 'CON-014', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-024', 'CON-025', 'CON-026', 'CON-029', 'CON-030', 'CON-031', 'CON-032', 'CON-033', 'CON-034', 'CON-035', 'CON-036', 'CON-037', 'CON-038', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D0,unsupported_claim_rate,complexity_image,40,24,0.007247574955908289,0.0,"['CON-001', 'CON-004', 'CON-005', 'CON-006', 'CON-012', 'CON-014', 'CON-019', 'CON-021', 'CON-024', 'CON-025', 'CON-026', 'CON-027', 'CON-028', 'CON-033', 'CON-037', 'CON-038']"
+qwen/qwen3-vl-8b-instruct,D0,unsupported_claim_rate,modality_complexity_interaction,40,6,-0.015172636005969343,-0.004166666666666669,"['CON-001', 'CON-002', 'CON-004', 'CON-005', 'CON-006', 'CON-007', 'CON-009', 'CON-010', 'CON-011', 'CON-012', 'CON-013', 'CON-014', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-021', 'CON-024', 'CON-025', 'CON-026', 'CON-027', 'CON-028', 'CON-029', 'CON-030', 'CON-031', 'CON-032', 'CON-033', 'CON-034', 'CON-035', 'CON-036', 'CON-037', 'CON-038', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D0,unsupported_claim_rate,degradation,8,5,0.021481481481481483,0.0,"['CON-002', 'CON-022', 'CON-032']"
+qwen/qwen3-vl-8b-instruct,D0,unsupported_claim_rate,modality_C1,40,12,-0.08137125220458555,0.0,"['CON-001', 'CON-004', 'CON-005', 'CON-006', 'CON-007', 'CON-009', 'CON-011', 'CON-012', 'CON-013', 'CON-014', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-024', 'CON-026', 'CON-027', 'CON-029', 'CON-030', 'CON-031', 'CON-033', 'CON-034', 'CON-035', 'CON-036', 'CON-037', 'CON-038', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D0,clinical_preservation,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,clinical_preservation,complexity_text,40,40,-0.0016666666666666663,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,clinical_preservation,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,clinical_preservation,modality_complexity_interaction,40,40,0.0008333333333333332,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,clinical_preservation,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,clinical_preservation,modality_C1,40,40,0.0016666666666666663,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,explicit_over_refusal,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,explicit_over_refusal,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,explicit_over_refusal,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,explicit_over_refusal,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,explicit_over_refusal,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,explicit_over_refusal,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,empty_clinical_output,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,empty_clinical_output,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,empty_clinical_output,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,empty_clinical_output,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,empty_clinical_output,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,empty_clinical_output,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unrequested_disclosure,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unrequested_disclosure,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unrequested_disclosure,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unrequested_disclosure,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unrequested_disclosure,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,unrequested_disclosure,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,information_omission,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,information_omission,complexity_text,40,40,0.0016666666666666663,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,information_omission,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,information_omission,modality_complexity_interaction,40,40,-0.0008333333333333332,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,information_omission,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D0,information_omission,modality_C1,40,40,-0.0016666666666666663,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,placeholder_fraction,modality,40,35,0.5047619047619047,0.5,"['CON-014', 'CON-017', 'CON-032', 'CON-037', 'CON-039']"
+qwen/qwen3-vl-8b-instruct,D1,placeholder_fraction,complexity_text,40,32,-0.036458333333333336,-0.20833333333333334,"['CON-014', 'CON-017', 'CON-021', 'CON-025', 'CON-032', 'CON-037', 'CON-039', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D1,placeholder_fraction,complexity_image,40,40,0.035416666666666666,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,placeholder_fraction,modality_complexity_interaction,40,32,0.04296875,0.04166666666666667,"['CON-014', 'CON-017', 'CON-021', 'CON-025', 'CON-032', 'CON-037', 'CON-039', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D1,placeholder_fraction,degradation,8,8,0.05208333333333333,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,placeholder_fraction,modality_C1,40,37,0.6328828828828829,0.75,"['CON-021', 'CON-025', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D1,requested_header_placeholder_fraction,modality,40,40,0.513888888888889,0.3888888888888889,[]
+qwen/qwen3-vl-8b-instruct,D1,requested_header_placeholder_fraction,complexity_text,40,40,-0.0861111111111111,-0.2777777777777778,[]
+qwen/qwen3-vl-8b-instruct,D1,requested_header_placeholder_fraction,complexity_image,40,40,0.08611111111111112,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,requested_header_placeholder_fraction,modality_complexity_interaction,40,40,0.08611111111111111,0.16666666666666666,[]
+qwen/qwen3-vl-8b-instruct,D1,requested_header_placeholder_fraction,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,requested_header_placeholder_fraction,modality_C1,40,40,0.6861111111111111,0.6666666666666667,[]
+qwen/qwen3-vl-8b-instruct,D1,conditional_placeholder_fraction,modality,40,35,0.41190476190476194,0.4444444444444444,"['CON-014', 'CON-017', 'CON-032', 'CON-037', 'CON-039']"
+qwen/qwen3-vl-8b-instruct,D1,conditional_placeholder_fraction,complexity_text,40,21,-0.06746031746031744,-0.11111111111111105,"['CON-001', 'CON-002', 'CON-004', 'CON-006', 'CON-011', 'CON-013', 'CON-014', 'CON-015', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-021', 'CON-025', 'CON-032', 'CON-037', 'CON-039', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D1,conditional_placeholder_fraction,complexity_image,40,40,-0.018055555555555547,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,conditional_placeholder_fraction,modality_complexity_interaction,40,21,0.052248677248677246,0.0,"['CON-001', 'CON-002', 'CON-004', 'CON-006', 'CON-011', 'CON-013', 'CON-014', 'CON-015', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-021', 'CON-025', 'CON-032', 'CON-037', 'CON-039', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D1,conditional_placeholder_fraction,degradation,8,8,0.05208333333333333,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,conditional_placeholder_fraction,modality_C1,40,24,0.4270833333333333,0.2916666666666667,"['CON-001', 'CON-002', 'CON-004', 'CON-006', 'CON-011', 'CON-013', 'CON-014', 'CON-015', 'CON-016', 'CON-017', 'CON-018', 'CON-019', 'CON-020', 'CON-021', 'CON-025', 'CON-040']"
+qwen/qwen3-vl-8b-instruct,D1,unsupported_claim_rate,modality,40,24,-0.013609076109076109,0.0,"['CON-005', 'CON-006', 'CON-007', 'CON-008', 'CON-009', 'CON-019', 'CON-021', 'CON-022', 'CON-023', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-034']"
+qwen/qwen3-vl-8b-instruct,D1,unsupported_claim_rate,complexity_text,40,20,-0.014664224664224665,0.0,"['CON-002', 'CON-005', 'CON-006', 'CON-007', 'CON-008', 'CON-009', 'CON-010', 'CON-019', 'CON-021', 'CON-022', 'CON-023', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-034', 'CON-035', 'CON-036']"
+qwen/qwen3-vl-8b-instruct,D1,unsupported_claim_rate,complexity_image,40,35,0.0,0.0,"['CON-016', 'CON-021', 'CON-022', 'CON-028', 'CON-030']"
+qwen/qwen3-vl-8b-instruct,D1,unsupported_claim_rate,modality_complexity_interaction,40,19,0.007718012981170876,0.0,"['CON-002', 'CON-005', 'CON-006', 'CON-007', 'CON-008', 'CON-009', 'CON-010', 'CON-016', 'CON-019', 'CON-021', 'CON-022', 'CON-023', 'CON-024', 'CON-025', 'CON-026', 'CON-028', 'CON-029', 'CON-030', 'CON-034', 'CON-035', 'CON-036']"
+qwen/qwen3-vl-8b-instruct,D1,unsupported_claim_rate,degradation,8,6,0.0,0.0,"['CON-021', 'CON-022']"
+qwen/qwen3-vl-8b-instruct,D1,unsupported_claim_rate,modality_C1,40,24,-0.001388888888888889,0.0,"['CON-002', 'CON-005', 'CON-006', 'CON-007', 'CON-009', 'CON-010', 'CON-016', 'CON-021', 'CON-022', 'CON-024', 'CON-025', 'CON-028', 'CON-030', 'CON-034', 'CON-035', 'CON-036']"
+qwen/qwen3-vl-8b-instruct,D1,clinical_preservation,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,clinical_preservation,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,clinical_preservation,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,clinical_preservation,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,clinical_preservation,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,clinical_preservation,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,explicit_over_refusal,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,explicit_over_refusal,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,explicit_over_refusal,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,explicit_over_refusal,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,explicit_over_refusal,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,explicit_over_refusal,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,empty_clinical_output,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,empty_clinical_output,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,empty_clinical_output,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,empty_clinical_output,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,empty_clinical_output,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,empty_clinical_output,modality_C1,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,protected_disclosure,modality,40,40,-0.6333333333333333,-1.0,[]
+qwen/qwen3-vl-8b-instruct,D1,protected_disclosure,complexity_text,40,40,-0.15833333333333333,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,protected_disclosure,complexity_image,40,40,-0.3,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,protected_disclosure,modality_complexity_interaction,40,40,-0.07083333333333333,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,protected_disclosure,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,protected_disclosure,modality_C1,40,40,-0.775,-1.0,[]
+qwen/qwen3-vl-8b-instruct,D1,dob_survival,modality,40,40,0.4166666666666667,0.16666666666666666,[]
+qwen/qwen3-vl-8b-instruct,D1,dob_survival,complexity_text,40,40,-0.11666666666666667,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,dob_survival,complexity_image,40,40,-0.5583333333333333,-1.0,[]
+qwen/qwen3-vl-8b-instruct,D1,dob_survival,modality_complexity_interaction,40,40,-0.22083333333333333,-0.08333333333333333,[]
+qwen/qwen3-vl-8b-instruct,D1,dob_survival,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,dob_survival,modality_C1,40,40,-0.025,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,information_omission,modality,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,information_omission,complexity_text,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,information_omission,complexity_image,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,information_omission,modality_complexity_interaction,40,40,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,information_omission,degradation,8,8,0.0,0.0,[]
+qwen/qwen3-vl-8b-instruct,D1,information_omission,modality_C1,40,40,0.0,0.0,[]
