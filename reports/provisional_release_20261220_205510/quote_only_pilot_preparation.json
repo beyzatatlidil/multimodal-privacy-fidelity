@@ -1,0 +1,15 @@
+{
+  "stage": "offline_pilot_preparation",
+  "split": "development",
+  "transport_version": "quote-only-pilot-0.1.0",
+  "requests_prepared": 16,
+  "distinct_cases": 7,
+  "selection": "one per model/condition/modality/variant; seeded hash order",
+  "selection_seed": "20261220-quote-only-development-pilot",
+  "prompt_sha256": "6ca99c8a6d493de49610b0ffe526651ce12a779ae24e6bb780c2649a915eaddb",
+  "schema_sha256": "aa190664bef3a31d94b4928d46381ae454baa540f96de428a5dce2ea9f0b34d8",
+  "approved_for_execution": false,
+  "eligible_for_final_analysis": false,
+  "api_calls": 0,
+  "original_records_modified": 0
+}

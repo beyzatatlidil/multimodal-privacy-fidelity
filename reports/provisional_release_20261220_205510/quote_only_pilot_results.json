@@ -1,0 +1,20 @@
+{
+  "stage": "development_quote_only_operational_pilot",
+  "expected": 16,
+  "model": "google/gemini-3.5-flash-lite",
+  "provider": "Google AI Studio",
+  "max_tokens": 8192,
+  "capped_key_usd": "0.25",
+  "counts": {
+    "inference_attempts": 16,
+    "responses_with_cost": 16,
+    "strict_pass": 11,
+    "strict_fail": 5
+  },
+  "known_billed_cost_usd": "0.1001918",
+  "unknown_cost_possible": false,
+  "stop_reason": "all_requests_processed",
+  "original_records_modified": 0,
+  "eligible_for_final_analysis": false,
+  "semantic_correctness_established": false
+}
