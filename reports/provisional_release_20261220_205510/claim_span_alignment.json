@@ -1,0 +1,36 @@
+{
+  "records": 20,
+  "pairs": {
+    "A_vs_B": {
+      "first_claims": 103,
+      "second_claims": 48,
+      "unique_identical_span_proposals": 7,
+      "overlap_candidates": 36,
+      "unique_one_to_one_overlap": 28,
+      "first_claims_with_overlap": 31,
+      "second_claims_with_overlap": 36
+    },
+    "A_vs_AI": {
+      "first_claims": 103,
+      "second_claims": 141,
+      "unique_identical_span_proposals": 32,
+      "overlap_candidates": 108,
+      "unique_one_to_one_overlap": 63,
+      "first_claims_with_overlap": 83,
+      "second_claims_with_overlap": 108
+    },
+    "B_vs_AI": {
+      "first_claims": 48,
+      "second_claims": 141,
+      "unique_identical_span_proposals": 12,
+      "overlap_candidates": 37,
+      "unique_one_to_one_overlap": 33,
+      "first_claims_with_overlap": 35,
+      "second_claims_with_overlap": 35
+    }
+  },
+  "labels_modified": 0,
+  "semantic_alignment_review_required": true,
+  "eligible_for_final_analysis": false,
+  "api_calls": 0
+}
