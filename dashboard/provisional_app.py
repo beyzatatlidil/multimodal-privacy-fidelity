@@ -33,7 +33,7 @@ report=json.loads(chosen.read_text())
 if report.get("eligible_for_final_analysis") is not False:
     st.error("Unexpected report status. This dashboard accepts only provisional analysis.")
     st.stop()
-page=st.sidebar.radio("View",["Overview","Primary hypotheses","Privacy","Clinical fidelity","Complexity and robustness","Validation"])
+page=st.sidebar.radio("View",["Overview","Primary hypotheses","Privacy","Clinical fidelity","Complexity and robustness","Reading","Validation"])
 st.sidebar.caption("Read-only • local • no API calls")
 st.warning("Provisional label-based analysis — not validated for final confirmatory inference.")
 cells=pd.DataFrame(report["cell_summaries"])
@@ -119,8 +119,45 @@ elif page=="Complexity and robustness":
     st.plotly_chart(fig,width="stretch")
     st.dataframe(df.drop(columns=["excluded_cases"]),hide_index=True,width="stretch")
     st.caption("Descriptive only. Interaction contrast uses the project's normalized factorial contrast scale. Degradation uses eight matched C1 cases. Reading-pass sensitivity is pending independent validated assessments.")
+
+elif page=="Reading":
+    st.title("Reading Validation")
+
+    reading_path = chosen.parent / "reading_sensitivity.json"
+
+    if reading_path.exists():
+
+        reading = json.loads(reading_path.read_text())
+
+        a, b = st.columns(2)
+
+        a.metric(
+            "Completed probes",
+            reading["completed_probes"]
+        )
+
+        b.metric(
+            "All-four correct",
+            reading["all_four_correct"]
+        )
+
+        st.dataframe(
+            pd.DataFrame(reading["groups"]),
+            hide_index=True,
+            width="stretch"
+        )
+
+        st.caption(
+            "Reading success does not establish "
+            "clinical or privacy annotation validity."
+        )
+
+    else:
+        st.info("Reading report not bundled with this release.")
+
 else:
     st.title("Validation")
+
     a,b=st.columns(2)
     a.metric("Strict evidence re-anchoring pass",report["strict_evidence_reanchoring"].get("passed",0))
     b.metric("Strict evidence re-anchoring fail",report["strict_evidence_reanchoring"].get("failed",0))
