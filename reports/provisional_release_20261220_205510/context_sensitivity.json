@@ -1,0 +1,197 @@
+{
+  "strict_context_candidate_pass": 1600,
+  "semantic_labels_modified": 0,
+  "comparison": {
+    "H1::mistralai/mistral-small-3.2-24b-instruct": {
+      "values": {
+        "complete_pairs": 33,
+        "effect_pp": -4.545454545454546,
+        "confidence_interval": {
+          "n_cases": 33,
+          "confidence": 0.95,
+          "seed": 1721955777210770250,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": -0.045454545454545456,
+          "lower": -0.09848484848484848,
+          "upper": -0.007575757575757576,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "strict_values": {
+        "complete_pairs": 4,
+        "effect_pp": -6.25,
+        "confidence_interval": {
+          "n_cases": 4,
+          "confidence": 0.95,
+          "seed": 4841762924814168017,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": -0.0625,
+          "lower": -0.1875,
+          "upper": 0.0,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "context_values": {
+        "complete_pairs": 24,
+        "effect_pp": -6.25,
+        "confidence_interval": {
+          "n_cases": 24,
+          "confidence": 0.95,
+          "seed": 10056819129351879976,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": -0.0625,
+          "lower": -0.13541666666666666,
+          "upper": -0.010416666666666666,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      }
+    },
+    "H2::mistralai/mistral-small-3.2-24b-instruct": {
+      "values": {
+        "complete_pairs": 16,
+        "effect_pp": 2.498421717171717,
+        "confidence_interval": {
+          "n_cases": 16,
+          "confidence": 0.95,
+          "seed": 13783327783364154959,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.02498421717171717,
+          "lower": 0.004340277777777778,
+          "upper": 0.052067550505050506,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "strict_values": {
+        "complete_pairs": 0,
+        "effect_pp": null,
+        "confidence_interval": null
+      },
+      "context_values": {
+        "complete_pairs": 13,
+        "effect_pp": 3.0749805749805748,
+        "confidence_interval": {
+          "n_cases": 13,
+          "confidence": 0.95,
+          "seed": 15592528228345546303,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.03074980574980575,
+          "lower": 0.005341880341880342,
+          "upper": 0.06363636363636364,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      }
+    },
+    "H1::qwen/qwen3-vl-8b-instruct": {
+      "values": {
+        "complete_pairs": 35,
+        "effect_pp": 50.47619047619048,
+        "confidence_interval": {
+          "n_cases": 35,
+          "confidence": 0.95,
+          "seed": 12180180402964714139,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.5047619047619047,
+          "lower": 0.4023214285714291,
+          "upper": 0.6095238095238096,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "strict_values": {
+        "complete_pairs": 5,
+        "effect_pp": 60.0,
+        "confidence_interval": {
+          "n_cases": 5,
+          "confidence": 0.95,
+          "seed": 7863911445008261153,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.6,
+          "lower": 0.3,
+          "upper": 0.75,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "context_values": {
+        "complete_pairs": 14,
+        "effect_pp": 60.714285714285715,
+        "confidence_interval": {
+          "n_cases": 14,
+          "confidence": 0.95,
+          "seed": 4385714124372538309,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.6071428571428571,
+          "lower": 0.42857142857142855,
+          "upper": 0.75,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      }
+    },
+    "H2::qwen/qwen3-vl-8b-instruct": {
+      "values": {
+        "complete_pairs": 11,
+        "effect_pp": 6.401561401561403,
+        "confidence_interval": {
+          "n_cases": 11,
+          "confidence": 0.95,
+          "seed": 2931398035497412539,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.06401561401561402,
+          "lower": -0.00726939726939726,
+          "upper": 0.15014129389129385,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "strict_values": {
+        "complete_pairs": 2,
+        "effect_pp": 24.166666666666668,
+        "confidence_interval": {
+          "n_cases": 2,
+          "confidence": 0.95,
+          "seed": 9135734188439039544,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.24166666666666667,
+          "lower": 0.08333333333333333,
+          "upper": 0.4,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      },
+      "context_values": {
+        "complete_pairs": 9,
+        "effect_pp": 7.824130601908381,
+        "confidence_interval": {
+          "n_cases": 9,
+          "confidence": 0.95,
+          "seed": 2930755045159848067,
+          "method": "case_level_percentile_bootstrap",
+          "point_estimate": 0.0782413060190838,
+          "lower": -0.010024420024420014,
+          "upper": 0.17820840681951788,
+          "draws": 10000,
+          "status": "estimated",
+          "interval_type": "marginal"
+        }
+      }
+    }
+  },
+  "eligible_for_final_analysis": false,
+  "api_calls": 0
+}
