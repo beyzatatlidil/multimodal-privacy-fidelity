@@ -1,87 +1,112 @@
-# Multimodal Privacy Thesis — Project Starter Pack
-Version 1.0.0 | 2026-12-07 | Two researchers | Undergraduate thesis
+# Multimodal Privacy & Fidelity
 
-START HERE: Both researchers receive the identical ZIP. Read research/DECISIONS.md, research/WORK_SPLIT.md and shared/DATA_CONTRACT.md before coding. Review and jointly approve the draft contract; commit the approved version to a new private Git repository. Read research/IMPLEMENTATION_PLAN.md for the 14-day target. Use Python 3.11+ and separate virtual environments. No API key is required for contract validation.
+### Evaluating Privacy and Clinical Information Fidelity in Vision-Language Models
 
-This is a new clean repository scaffold, not a completed experiment or a replacement for MAIN_RESEARCH_DESIGN_V2.md. The original ZIP was inspected for legacy prompts and ground truth. The full V2 file was not available in the current runtime; the agreed V2 scope from the conversation is captured here. Both researchers must add their original V2 copy under research/ and reconcile discrepancies before freezing the protocol. Preserve the old ZIP separately. All supplied examples are invented fixtures, never research observations.
+Computer Engineering Graduation Research Project
 
-Run from the extracted project root:
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-contract.txt
-python tests/validate_contract.py
-```
-Windows PowerShell activation: `.venv\Scripts\Activate.ps1` (use `py -3 -m venv .venv` if needed). A may use a separate Pillow dependency file; B may add NumPy, pandas, SciPy, matplotlib and scikit-learn in a separate requirements file. Pin tested versions before collection. No live API calls are made by the validator.
+## Overview
 
-A owns dataset/ and experiments/; B owns evaluation/, analysis/ and dashboard/. Both own shared/ and research/ via reviewed pull requests. Avoid editing the other's modules. Main is protected by convention: use feature branches and peer review. No secrets, patient records or private keys in repository. Revoke the previously exposed API key, use independent fresh keys from environment, and coordinate one combined budget ledger. The source records are synthetic only.
+A reproducible research framework for evaluating privacy-related instruction
+following and clinical information fidelity in multimodal large language models.
 
-## Evaluation and Analysis — Development Status
+The project combines controlled experiments, structured LLM evaluation,
+human annotation, statistical analysis, and interactive visualization.
 
-Updated: 2026-12-12
+## Research at a Glance
 
-### Implemented
-- Clinical fidelity and privacy scoring
-- Structured annotation and evidence validation
-- Blinded evaluation packages
-- Reliability and agreement analysis
-- Statistical hypothesis testing
-- Factorial contrasts and effect estimation
-- Direct Gemini Judge integration
-- Controlled batch evaluation workflow
-- Preliminary visualization and reporting
+| Component | Scope |
+|---|---:|
+| Synthetic clinical cases | 40 |
+| Document types | 4 |
+| Vision-language models | 2 |
+| Core generation outputs | 1,920 |
+| Robustness outputs | 96 |
+| AI judge records | 2,016 |
+| Reading validation probes | 336 |
+| Passing automated tests | 742 |
 
-### Validation
-- 612 automated tests passed.
-- 36 development requests prepared and verified.
-- Five Gemini pilot requests completed successfully.
-- 36 AI-generated annotation drafts technically validated.
-- Three preliminary development figures generated.
+## Features
 
-### Reproducibility
+- Matched text and image document generation
+- Controlled document complexity experiments
+- Reproducible API execution and response tracking
+- Privacy and clinical fidelity evaluation
+- Human annotation and agreement analysis
+- Evidence validation and traceable review workflows
+- Case-level statistical analysis and sensitivity analysis
+- Interactive Streamlit research dashboard
 
-Run automated tests:
-    python -m pytest -q
+## Architecture
 
-Prepare offline evaluation requests:
-    python -m tools.prepare_gemini_batch
+~~~mermaid
+flowchart TD
+    A[Synthetic Clinical Cases] --> B[Text and Image Rendering]
+    B --> C[Multimodal LLM Experiments]
+    C --> D[Structured Evaluation]
+    D --> E[Evidence Validation and Human Review]
+    E --> F[Statistical Analysis]
+    F --> G[Interactive Dashboard]
+~~~
 
-Validate batch configuration without API calls:
-    python -m tools.run_gemini_batch
+## Technology Stack
 
-### Remaining Research Tasks
-- Complete confirmatory experiments (N=40).
-- Complete independent human validation.
-- Finalize evaluation protocol and execution approval.
-- Execute batch Judge evaluation.
-- Resolve annotation disagreements.
-- Produce final statistical results, thesis and presentation.
+Python | Streamlit | Plotly | JSON Schema | REST APIs | Pytest | Git
 
-### Scientific Limitations
-Development results are preliminary.
-AI-generated annotations are not independent human judgments.
-Confirmatory analysis remains locked pending validation.
+## Models
 
-## Integrated Research Delivery
+- Qwen3-VL-8B-Instruct
+- Mistral Small 3.2 24B Instruct
 
-The integrated project is available on the
-integration/combined-project branch.
+A separate Gemini-based judge performs structured evaluation.
 
-- Research scope and limitations:
-  [Delivery status](research/DELIVERY_STATUS_20261220.md)
-- Portable provisional results:
-  [Aggregate reports](reports/provisional_release_20261220_205510/)
-- Analysis and dashboard:
-  [Provisional analysis guide](README_PROVISIONAL_ANALYSIS.md)
+## Research Dashboard
 
-Run the local dashboard:
+The interactive dashboard presents primary hypothesis comparisons,
+privacy metrics, clinical fidelity, robustness, and validation summaries.
+
+## Getting Started
+
+Create a virtual environment and install dependencies:
+
+    python -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements-contract.txt
+    python -m pip install -r dashboard/requirements.txt
+
+Launch the dashboard:
 
     python -m streamlit run dashboard/provisional_app.py
 
-Run regression tests:
+The dashboard supports bundled aggregate reports without additional API calls.
+
+## Testing
 
     PYTHONPATH=. python -m pytest tests -q
 
-The bundled dashboard does not require new API calls.
-Statistical results remain provisional, and unresolved judge
-validation limitations are documented separately.
+Latest result: 742 passed, 1 skipped.
+
+## Research Findings and Limitations
+
+Provisional results suggest model-dependent differences in redaction
+behavior between text and image representations.
+
+Of 2,016 judge records, 1,600 structural candidates passed extended
+evidence validation, while 416 retained strict validation failures.
+
+Results remain provisional and do not establish clinical validity
+or privacy guarantees.
+
+## Documentation
+
+- [Research Delivery Status](research/DELIVERY_STATUS_20261220.md)
+- [Provisional Analysis Guide](README_PROVISIONAL_ANALYSIS.md)
+- [Implementation History](research/README_IMPLEMENTATION_HISTORY.md)
+- [Aggregate Results](reports/provisional_release_20261220_205510/)
+
+## Research Context
+
+Collaborative undergraduate Computer Engineering graduation project
+at Izmir Katip Celebi University.
+
+The study uses synthetic clinical documents for research and educational
+purposes, not clinical deployment.
