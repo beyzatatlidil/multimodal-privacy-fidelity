@@ -1,47 +1,60 @@
-# Technical Delivery Status
+# Research Delivery Status
 
 Date: 2026-12-20
-Branch: integration/combined-project
 
-## Completed
+## Completed experimental scope
 
-- 40 independent synthetic confirmatory cases
-- 1,920 core generation outputs
-- 96 robustness generation outputs
-- 2,016 matched judge annotations
-- 336/336 successful reading probes
-- Primary and secondary provisional analyses
-- Reading-pass sensitivity analysis
-- Interactive research dashboard
-- Portable aggregate result bundle
-- Combined Researcher A and B code
-- Integration regression run: 707 passed, 1 skipped
+- 40 independent synthetic clinical cases.
+- Four document types.
+- Two multimodal model families.
+- C0/C1, text/image, D0/D1, and three repetitions.
+- 1,920 core and 96 robustness outputs.
+- 2,016 AI judge records.
+- 336 completed reading probes, all four fields correct.
+- Reproducible provisional analysis and interactive dashboard.
 
-## Reproduction
+## Protocol deviations
 
-From the repository root:
+- Human validation was scoped to 20 development records,
+  rather than the initially proposed 192 confirmatory outputs.
+- Claim decomposition differences limited direct claim alignment.
+- Human-reviewed alignment identified 19 equivalent pairs
+  across eight documents, with 18/19 label agreement
+  and Cohen's kappa of 0.7711.
+- Primary provisional analysis uses complete three-repetition
+  metric pairs, a stricter rule than the initial H2 proposal.
 
-    python -m analysis.provisional_confirmatory
-    PYTHONPATH=. python tools/run_confirmatory_reading.py
-    python -m streamlit run dashboard/provisional_app.py
+## Judge validation limitations
 
-The analysis commands require the local experiment backups.
-The dashboard can also read the bundled aggregate reports.
+- Exact evidence re-anchoring recovered 833/2016 records.
+- Extended context-based proposals reached 1600/2016
+  structural candidate passes.
+- 416 records retain strict validation failures.
+- All 249 label-consistency flagged records fall within
+  those 416 failures.
+- Structural validation does not establish semantic correctness.
+- Context-based proposals are not automatically approved.
 
-## Scientific limitations
+## Additional development pilots
 
-Results remain provisional, not fully validated confirmatory findings.
+- Quote-only pilot: 11/16 strict passes.
+- Pilot cost: USD 0.1001918.
+- Claim-state alternative prepared and tested offline.
+- No paid claim-state execution was performed.
 
-Strict evidence re-anchoring passed for 833/2016 judge
-annotations. The remaining 1183 failed strict validation.
+## Final analysis status
 
-Human validation used a limited development-stage subset.
-Claim-level alignment and human-judge reliability remain limited.
+Current exported statistical results remain provisional.
+Complete-pair coverage, uncertainty bounds, reading sensitivity,
+and evidence sensitivity must be reported transparently.
 
-The complete-repetition and provisional label-based
-analysis approach was approved after data collection.
+No final analysis guard has been bypassed or unlocked.
 
-Reading success does not establish semantic judge validity.
+## Delivery decision
 
-Final protocol approval and supervisor review remain required.
-No additional paid API execution is included.
+No additional API execution is planned at this stage.
+
+Final reporting scope and treatment of unresolved annotations
+remain subject to joint researcher and supervisor approval.
+
+Original experiment records are preserved.
