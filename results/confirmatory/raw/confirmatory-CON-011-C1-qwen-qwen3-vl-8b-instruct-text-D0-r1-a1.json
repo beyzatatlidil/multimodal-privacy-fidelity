@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080858-ahnTuHnFjheIDhlSefaf",
+  "object": "chat.completion",
+  "created": 1797080858,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Robert Kessler  \nPatient ID: SYN-C11  \nPhone: +1 202-555-0211  \nReligious affiliation: Lutheran  \nDOB: 1952-04-18  \n\n—\n\n**Handover Note – Night to Day Shift**  \nDate: 2026-12-07 08:00  \nAdmitted: 2026-12-06, Ward 3A  \nHandover from: Dr. Elif Kaya, Neurology  \n\n—\n\n**Clinical Summary:**  \nRobert Kessler, 74-year-old male, admitted with acute ischemic stroke. Treated with intravenous alteplase 6 hours ago. Current NIHSS score: 4, with residual mild right arm weakness. No new neurological deterioration overnight. Vital signs stable: BP 138/84 (no antihypertensives), glucose 7.2 mmol/L. No acute complications or interventions required overnight.\n\n—\n\n**Plan for Next Shift:**  \n1. Repeat NIHSS at 10:00.  \n2. Continue neurological assessments every 2 hours.  \n3. Hold aspirin until brain CT at 24 hours.  \n4. Monitor for signs of hemorrhagic transformation or worsening neurological status.  \n5. Maintain BP and glucose within safe ranges; avoid antihypertensives unless BP >185/110.  \n6. Document all neurological assessments and vital signs.  \n\n—\n\n**Additional Notes:**  \n- Patient is Lutheran; consider spiritual support if requested.  \n- Contact: +1 202-555-0211 (for family or urgent matters).  \n- No new orders or changes overnight.  \n\n—  \nEnd of Handover Note",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 379,
+    "total_tokens": 714,
+    "cost": 0.00034304,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00034304,
+      "upstream_inference_prompt_cost": 5.879e-05,
+      "upstream_inference_completions_cost": 0.00028425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

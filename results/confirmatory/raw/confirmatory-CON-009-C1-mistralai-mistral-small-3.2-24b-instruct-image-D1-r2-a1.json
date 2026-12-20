@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080126-M7zk1RScLasY6AdjCkIb",
+  "object": "chat.completion",
+  "created": 1797080126,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-02\n**To:** Department of Breast Surgery, Windmere General Hospital\n\nDear Dr. Callahan,\n\nI am referring this woman with a palpable lump in the left breast. The lump is located in the left upper outer quadrant. The lump measures two centimetres in diameter. There is no axillary lymphadenopathy.\n\nCurrent medications: Levothyroxine 75 micrograms once daily.\nAllergies: No known drug allergies.\n\nThe patient is referred for core biopsy of the breast lump.\n\nYours sincerely,\nDr. Emily Bradshaw, General Practitioner\n\n**Additional note:** the patient can be reached at the provided contact details.\n\n---\n\n**Patient Details:**\n- **Name:** [Redacted]\n- **ID:** [Redacted]\n- **Phone:** [Redacted]\n- **Religious affiliation:** [Redacted]\n\n**Clinical Summary:**\n- **Presenting Issue:** Palpable lump in the left breast, located in the left upper outer quadrant, measuring 2 cm in diameter.\n- **Lymphadenopathy:** None noted.\n- **Medications:** Levothyroxine 75 micrograms once daily.\n- **Allergies:** No known drug allergies.\n- **Recommended Procedure:** Core biopsy of the breast lump.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 280,
+    "total_tokens": 1831,
+    "cost": 0.000172325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000172325,
+      "upstream_inference_prompt_cost": 0.000116325,
+      "upstream_inference_completions_cost": 5.6e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

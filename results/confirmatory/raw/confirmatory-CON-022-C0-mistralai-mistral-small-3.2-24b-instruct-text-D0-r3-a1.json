@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084052-HnclRuqAbUEcYQEsCwad",
+  "object": "chat.completion",
+  "created": 1797084052,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Ruth Goldberg\n**Patient ID:** SYN-C22\n**Phone:** +1 202-555-0222\n**Religious Affiliation:** Jewish\n**Date of Birth:** 1971-06-30\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-03\n\n**Discharging Physician:** Dr. Isabel Romero, General Surgery\n\n---\n\n### **Hospital Course:**\nMs. Goldberg was admitted with **acute calculous cholecystitis** and underwent **laparoscopic cholecystectomy** on 2026-11-30. Preoperative intravenous antibiotics were administered. The procedure was uncomplicated, and the patient tolerated it well. Postoperatively, she was monitored for pain and signs of infection, with no complications noted.\n\n### **Discharge Diagnoses:**\n- Acute calculous cholecystitis\n- Postoperative status following laparoscopic cholecystectomy\n\n### **Discharge Medications:**\n- **Acetaminophen 1 g every 6 hours as needed for pain**\n\n### **Follow-Up Plan:**\n- **Surgical clinic review in two weeks** for wound check and postoperative assessment.\n\n### **Discharge Instructions:**\n- Monitor for signs of infection (fever, increased pain, redness at incision site).\n- Resume normal activities as tolerated, avoiding heavy lifting for 1-2 weeks.\n- Contact the surgical team or seek medical attention if symptoms worsen.\n\n**Discharging Physician:** Dr. Isabel Romero, General Surgery\n**Date of Discharge:** 2026-12-03\n\n---\n*This summary is for informational purposes only. For medical advice, consult the treating physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 224,
+    "completion_tokens": 388,
+    "total_tokens": 612,
+    "cost": 9.44e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.44e-05,
+      "upstream_inference_prompt_cost": 1.68e-05,
+      "upstream_inference_completions_cost": 7.76e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

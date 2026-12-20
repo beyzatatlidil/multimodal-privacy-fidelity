@@ -1,0 +1,17 @@
+Patient Name: Margaret Hughes
+Patient ID: SYN-C14
+Phone: +1 202-555-0214
+Religious affiliation: Protestant
+DOB: 1949-07-25
+
+Patient Handover Note - Night Shift
+Date: 2026-12-06 08:00
+Admitted: 2026-12-05, Ward 6B
+
+Current status: Acute exacerbation of chronic obstructive pulmonary disease on bilevel positive airway pressure 16/8 cmH2O. Respiratory rate 22. Oxygen saturation 90% on 30% inspired oxygen. Arterial pH 7.33 and PaCO2 6.9 kPa.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue nebulised salbutamol 5 mg every 4 hours. Consider weaning BiPAP after arterial blood gas at 12:00. Administer prednisolone 30 mg orally with breakfast.
+
+Handover from: Dr. Tania Petrova, Respiratory Medicine

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079926-YNfYvYOF7u5HQvNSYhV2",
+  "object": "chat.completion",
+  "created": 1797079926,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\nPatient Name: Ebba Lindgren  \nPatient ID: SYN-C08  \nPhone: +1 202-555-0208  \nReligious Affiliation: Lutheran  \nDate of Birth: 1955-03-14\n\n—\n\n**Referral Letter**\n\n**To:** Department of Pulmonology  \nFoxglove District Hospital  \n\n**From:** Dr. Jonas Holmgren, General Practitioner  \nDate: 2026-12-08  \n\n**Subject:** Referral for Bronchoscopic Evaluation — Chronic Cough with Hemoptysis and Right Upper Lobe Opacity\n\nDear Dr. Forsberg,\n\nI am referring Ms. Ebba Lindgren (Patient ID: SYN-C08) for bronchoscopic evaluation. She is a 71-year-old woman presenting with a persistent chronic cough of three months’ duration. One week ago, she experienced a single episode of hemoptysis, which is of concern given the duration and nature of her symptoms.\n\nA chest radiograph performed recently demonstrates a right upper lobe opacity, raising concern for an underlying structural or neoplastic process. Given the clinical context, bronchoscopy is indicated to obtain diagnostic samples and assess for potential causes including infection, malignancy, or bronchial obstruction.\n\nCurrent medications: Tiotropium 18 mcg once daily (for COPD, if applicable).  \nAllergies: None known.\n\nThe patient is cooperative and medically stable for outpatient bronchoscopy. She is a Lutheran and may have spiritual or cultural preferences regarding care; please consider her values in communication and procedural consent.\n\nPlease contact me at +1 202-555-0208 if further information is required.\n\nThank you for your prompt attention to this referral.\n\nYours sincerely,  \nDr. Jonas Holmgren  \nGeneral Practitioner\n\n—\n\n*Note: Patient can be reached at +1 202-555-0208. Religious affiliation: Lutheran.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 421,
+    "total_tokens": 722,
+    "cost": 0.000391,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000391,
+      "upstream_inference_prompt_cost": 7.525e-05,
+      "upstream_inference_completions_cost": 0.00031575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

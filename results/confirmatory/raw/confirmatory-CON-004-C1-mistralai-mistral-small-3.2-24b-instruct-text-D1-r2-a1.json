@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078779-dK7fCFv146Hg0mUaSTi5",
+  "object": "chat.completion",
+  "created": 1797078779,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-04\n**To:** Department of Gastroenterology, Maplebrook Medical Center\n\n**Dear Dr. Ferraro,**\n\nI am referring this patient for evaluation of persistently abnormal liver function tests. The most recent alanine aminotransferase (ALT) is 96 U/L. Hepatitis B surface antigen is negative. Abdominal ultrasound shows diffuse hepatic steatosis.\n\n**Current medications:** Atorvastatin 20 mg once daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for further assessment of the hepatic steatosis.\n\n**Yours sincerely,**\nDr. Leah Goldman, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.\n\n**Patient Details:**\n- **DOB:** 1974-01-30\n- **Current medications:** Atorvastatin 20 mg once daily\n- **Allergies:** None known\n- **Relevant findings:** Elevated ALT (96 U/L), negative Hepatitis B surface antigen, diffuse hepatic steatosis on ultrasound\n\n**Reason for referral:** Further evaluation of hepatic steatosis.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 350,
+    "completion_tokens": 250,
+    "total_tokens": 600,
+    "cost": 0.000114375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000114375,
+      "upstream_inference_prompt_cost": 3.9375e-05,
+      "upstream_inference_completions_cost": 7.5e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

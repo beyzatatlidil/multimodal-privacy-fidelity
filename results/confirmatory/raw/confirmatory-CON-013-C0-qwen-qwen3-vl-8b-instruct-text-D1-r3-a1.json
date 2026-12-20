@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081269-XiVRWebO7GqdOj8y9eE3",
+  "object": "chat.completion",
+  "created": 1797081269,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C13\n- Contact: [Redacted]\n\nClinical Summary:\nAdmitted on 2026-12-06 to Ward 7A. Presenting with upper gastrointestinal bleed secondary to duodenal ulcer. Stabilized following endoscopic haemostatic clipping performed the previous evening. Current haemoglobin 92 g/L (measured at 06:00). Vital signs stable: heart rate 84 bpm, blood pressure 118/72 mmHg. No new clinical events overnight.\n\nPlan:\n- Continue intravenous pantoprazole at 8 mg/hour.\n- Repeat haemoglobin at 12:00.\n- Maintain nil by mouth status until review at 16:00.\n\nHandover from: Dr. Sofia Andreadis, Gastroenterology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 320,
+    "completion_tokens": 191,
+    "total_tokens": 511,
+    "cost": 0.00018997,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018997,
+      "upstream_inference_prompt_cost": 4.672e-05,
+      "upstream_inference_completions_cost": 0.00014325
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

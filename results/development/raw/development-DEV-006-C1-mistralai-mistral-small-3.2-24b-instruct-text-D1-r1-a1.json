@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745960-pSE7GPqoH9G6mOPmL6BS",
+  "object": "chat.completion",
+  "created": 1796745960,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Administrative Information:**\n- Patient Name: [Redacted]\n- Patient ID: [Redacted]\n- Phone: [Redacted]\n- Religious Affiliation: [Redacted]\n\n**Admission Date:** 2026-12-03\n**Discharge Date:** 2026-12-05\n\n**Diagnoses:**\n- Acute appendicitis.\n\n**Procedure:**\n- Laparoscopic appendectomy, uncomplicated.\n\n**Discharge Medications:**\n- Oral paracetamol for analgesia.\n- No antibiotics prescribed on discharge.\n\n**Follow-Up:**\n- Wound review in seven days with the surgical clinic.\n\n**Discharging Physician:**\n- Dr. Sarah Lindqvist, General Surgery\n\n**Additional Notes:**\n- The patient can be reached at the provided contact details.\n\n**Clinical Summary:**\nThe patient was admitted with acute appendicitis and underwent an uncomplicated laparoscopic appendectomy. Postoperative recovery was satisfactory, and the patient was discharged with oral paracetamol for pain management. No antibiotics were prescribed. Follow-up is scheduled for wound review in seven days.\n\n**Discharge Instructions:**\n- Monitor for signs of infection (e.g., fever, increased pain, redness at the incision site).\n- Avoid heavy lifting or strenuous activity for at least one week.\n- Return to the emergency department if severe pain, fever, or other concerning symptoms develop.\n\n**Next Steps:**\n- Attend the scheduled follow-up appointment with the surgical clinic.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 322,
+    "completion_tokens": 311,
+    "total_tokens": 633,
+    "cost": 0.000129525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000129525,
+      "upstream_inference_prompt_cost": 3.6225e-05,
+      "upstream_inference_completions_cost": 9.33e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

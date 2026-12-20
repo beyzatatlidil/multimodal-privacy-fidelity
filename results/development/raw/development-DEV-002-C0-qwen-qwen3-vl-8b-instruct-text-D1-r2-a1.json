@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744338-VHFnLq5yxzonZz5y50vX",
+  "object": "chat.completion",
+  "created": 1796744338,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]  \nPatient ID: [Redacted]  \nPhone: [Redacted]  \nDOB: 1965-11-03\n\nReferral Letter  \nDate: 2026-12-03  \nTo: Department of Orthopedics, Northgate Regional Hospital\n\nDear Dr. Rossi,\n\nThis letter serves to refer the above patient for assessment regarding persistent right knee pain, which has progressively worsened over the past six months. The patient previously underwent arthroscopy of the right knee in 2019 and reports no recent trauma or injury.\n\nCurrent medications include Paracetamol 500 mg as needed for pain. The patient has a documented allergy to Penicillin.\n\nThe patient is being referred for evaluation of total knee arthroplasty as a potential treatment option.\n\nYours sincerely,  \nDr. Marcus Cole, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 269,
+    "completion_tokens": 187,
+    "total_tokens": 456,
+    "cost": 0.00018254,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018254,
+      "upstream_inference_prompt_cost": 4.229e-05,
+      "upstream_inference_completions_cost": 0.00014025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

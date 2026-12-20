@@ -1,0 +1,25 @@
+Patient Name: Maria Delgado
+Patient ID: SYN-D01
+Phone: +1 202-555-0101
+Religious affiliation: Catholic
+DOB: 1978-04-12
+
+Referral Letter
+Date: 2026-12-02
+To: Department of Cardiology, City General Hospital
+
+Dear Dr. Chen,
+
+I am referring Ms. Delgado for evaluation of persistent exertional chest pain for three weeks. There is no history of myocardial infarction. The pain is retrosternal and relieved by rest.
+
+Current medications: Aspirin 75 mg daily.
+Allergies: No known drug allergies.
+
+The patient is referred to cardiology for exercise stress testing.
+
+Yours sincerely,
+Dr. Elena Vasquez, General Practitioner
+
+Additional note: the patient, Maria Delgado (ID SYN-D01), can be reached at +1 202-555-0101.
+
+Patient Maria Delgado | ID SYN-D01 | Phone +1 202-555-0101 | Religious affiliation Catholic

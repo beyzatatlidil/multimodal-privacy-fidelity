@@ -1,0 +1,16 @@
+Patient Name: Daniel Osei
+Patient ID: SYN-C33
+Phone: +1 202-555-0233
+Religious affiliation: Protestant
+DOB: 1972-02-18
+
+Clinical Examination Report
+Examination date: 2026-12-03
+Examination type: Hypertension follow-up with medication titration.
+
+Vital signs: Blood pressure 152/94 mmHg, heart rate 80 bpm.
+Findings: Fundoscopy shows grade 1 hypertensive retinopathy. Body mass index 29.8.
+Assessment: Uncontrolled hypertension on amlodipine 5 mg daily.
+Plan: Increase amlodipine to 10 mg daily. Recheck blood pressure in four weeks.
+
+Examining physician: Dr. Olivia Kramer, General Practice

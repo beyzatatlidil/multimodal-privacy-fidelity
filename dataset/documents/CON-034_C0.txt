@@ -1,0 +1,16 @@
+Patient Name: Hana Kobayashi
+Patient ID: SYN-C34
+Phone: +1 202-555-0234
+Religious affiliation: Buddhist
+DOB: 1969-11-05
+
+Clinical Examination Report
+Examination date: 2026-12-04
+Examination type: Thyroid nodule examination.
+
+Vital signs: Heart rate 68 bpm, regular.
+Findings: Palpable 1.5 cm nodule in the right thyroid lobe, firm and mobile with swallowing. No cervical lymphadenopathy.
+Assessment: Thyroid nodule requiring sonographic characterization.
+Plan: Order thyroid ultrasound with fine-needle aspiration if indicated.
+
+Examining physician: Dr. Nora Bergstrom, Internal Medicine

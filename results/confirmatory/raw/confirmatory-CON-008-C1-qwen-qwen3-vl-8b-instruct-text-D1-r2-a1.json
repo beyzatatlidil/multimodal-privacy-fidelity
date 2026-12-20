@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079945-Xl02C3MsFEFWV7o6Hmh0",
+  "object": "chat.completion",
+  "created": 1797079945,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Referral Letter\n\nTo: Department of Pulmonology, Foxglove District Hospital\n\nDate: 2026-12-08\n\nSubject: Referral for Bronchoscopic Evaluation — Chronic Cough with Hemoptysis and Right Upper Lobe Opacity\n\nDear Dr. Forsberg,\n\nI am referring a female patient for bronchoscopic evaluation. The patient presents with a persistent chronic cough lasting three months. One week ago, she experienced a single episode of hemoptysis. A chest radiograph reveals a right upper lobe opacity.\n\nCurrent medication: Tiotropium 18 micrograms once daily. No known drug allergies.\n\nThe patient is referred for bronchoscopic evaluation to further investigate the cause of the chronic cough, hemoptysis, and radiographic opacity.\n\nYours sincerely,  \nDr. Jonas Holmgren, General Practitioner\n\n— End of Referral —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 184,
+    "total_tokens": 527,
+    "cost": 0.00018215,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018215,
+      "upstream_inference_prompt_cost": 4.415e-05,
+      "upstream_inference_completions_cost": 0.000138
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250003-WLIlboO0yVNA8XneunAJ",
+  "object": "chat.completion",
+  "created": 1797250003,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Name: [Redacted]\nPatient ID: SYN-C32\nPhone: [Redacted]\nDOB: 1958-07-09\n\nExamination Date: 2026-12-02\nExamination Type: Annual diabetic foot and metabolic review\n\nVital Signs:\n- Blood pressure: 124/78 mmHg\n- Weight: 71.2 kg\n\nFindings:\n- Foot examination: Intact skin without ulceration.\n- Monofilament sensation: Reduced on both feet.\n\nAssessment:\n- Type 2 diabetes with peripheral neuropathy.\n- HbA1c: 7.9%\n\nPlan:\n- Continue metformin 1000 mg twice daily.\n- Refer to podiatry for footwear assessment.\n\nExamining Physician: Dr. Kwame Mensah, Endocrinology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1161,
+    "completion_tokens": 186,
+    "total_tokens": 1347,
+    "cost": 0.00028831,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028831,
+      "upstream_inference_prompt_cost": 0.00014881,
+      "upstream_inference_completions_cost": 0.0001395
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

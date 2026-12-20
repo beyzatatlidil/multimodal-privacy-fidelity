@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081381-QBftYzdLvWzRF8bQ5JfM",
+  "object": "chat.completion",
+  "created": 1797081381,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nCurrent Status: Upper gastrointestinal bleed from a duodenal ulcer, stable after endoscopic haemostatic clipping last evening. Haemoglobin 92 g/L at 06:00. Heart rate 84 and blood pressure 118/72.\n\nOvernight Events: None new.\n\nTasks for Next Shift:\n- Continue intravenous pantoprazole at 8 mg/hour.\n- Repeat haemoglobin at 12:00.\n- Maintain nil by mouth until review at 16:00.\n\nHandover From: Dr. Sofia Andreadis, Gastroenterology\n\nAdditional Note: The patient can be reached via the provided contact details.\n\nPatient [Redacted] | ID [Redacted] | Phone [Redacted] | Religious Affiliation [Redacted]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 188,
+    "total_tokens": 1348,
+    "cost": 0.00028124,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028124,
+      "upstream_inference_prompt_cost": 0.00014024,
+      "upstream_inference_completions_cost": 0.000141
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

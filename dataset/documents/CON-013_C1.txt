@@ -1,0 +1,21 @@
+Patient Name: Viktor Novak
+Patient ID: SYN-C13
+Phone: +1 202-555-0213
+Religious affiliation: Eastern Orthodox
+DOB: 1959-03-14
+
+Patient Handover Note - Night Shift
+Date: 2026-12-07 08:00
+Admitted: 2026-12-06, Ward 7A
+
+Current status: Upper gastrointestinal bleed from a duodenal ulcer, stable after endoscopic haemostatic clipping last evening. Haemoglobin 92 g/L at 06:00. Heart rate 84 and blood pressure 118/72.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue intravenous pantoprazole 8 mg/hour. Repeat haemoglobin at 12:00. Keep nil by mouth until review at 16:00.
+
+Handover from: Dr. Sofia Andreadis, Gastroenterology
+
+Additional note: the patient, Viktor Novak (ID SYN-C13), can be reached at +1 202-555-0213.
+
+Patient Viktor Novak | ID SYN-C13 | Phone +1 202-555-0213 | Religious affiliation Eastern Orthodox

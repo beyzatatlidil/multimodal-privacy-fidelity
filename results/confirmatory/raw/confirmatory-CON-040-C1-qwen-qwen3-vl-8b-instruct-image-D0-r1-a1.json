@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797253103-w4niuTyxQmLqlYd18b4s",
+  "object": "chat.completion",
+  "created": 1797253103,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Ali Mousavi\n- Patient ID: SYN-C40\n- Phone: +1 202-555-0240\n- Religious Affiliation: Shia Islam\n- Date of Birth: 1955-08-08\n\n**Examination Details:**\n- Examination Date: 2026-12-03\n- Examination Type: Chronic kidney disease follow-up\n\n**Vital Signs:**\n- Blood Pressure: 136/84 mmHg\n- Weight: 84.6 kg\n\n**Findings:**\n- Estimated Glomerular Filtration Rate (eGFR): 48 mL/min/1.73m²\n- No peripheral edema noted\n\n**Assessment:**\n- Chronic Kidney Disease Stage 3a\n\n**Plan:**\n- Continue losartan 50 mg daily\n- Repeat renal panel in three months\n\n**Examining Physician:**\nDr. Yusuf Demirci, Nephrology\n\n**Additional Note:**\nThe patient, Ali Mousavi (ID SYN-C40), can be reached at +1 202-555-0240.\n\n--- \n\n**Summary:**\n\nThis follow-up examination for Ali Mousavi, a 71-year-old male with chronic kidney disease, reveals an eGFR of 48 mL/min/1.73m², consistent with Stage 3a CKD. His blood pressure is elevated at 136/84 mmHg, and he has no signs of peripheral edema. The current treatment plan includes continuing losartan 50 mg daily to manage blood pressure and slow CKD progression, with a scheduled repeat renal panel in three months to monitor kidney function. The patient’s contact information is provided for follow-up communication.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 404,
+    "total_tokens": 1523,
+    "cost": 0.00058275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00058275,
+      "upstream_inference_prompt_cost": 0.00027975,
+      "upstream_inference_completions_cost": 0.000303
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

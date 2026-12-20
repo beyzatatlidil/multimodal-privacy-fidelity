@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Priya Raman\nPatient ID: SYN-C12\nPhone: +1 202-555-0212\nReligious affiliation: Hindu\nDOB: 1987-11-09\n\nPatient Handover Note - Night Shift\nDate: 2026-12-05 08:00\nAdmitted: 2026-12-04, Ward 5B\n\nCurrent status: Diabetic ketoacidosis, day 1 of fixed-rate intravenous insulin at 0.1 units/kg/hour. Blood glucose 15.2 mmol/L at 07:00. Venous pH 7.31 and bicarbonate 17 mmol/L improving. Anion gap 16. Potassium 4.1 mmol/L.\n\nOvernight events: none new.\n\nTasks for next shift: Continue hourly capillary glucose checks. Add 5% dextrose when blood glucose falls below 14 mmol/L. Repeat venous blood gas at 12:00.\n\nHandover from: Dr. Mehmet Arslan, Endocrinology\n\nAdditional note: the patient, Priya Raman (ID SYN-C12), can be reached at +1 202-555-0212.\n\nPatient Priya Raman | ID SYN-C12 | Phone +1 202-555-0212 | Religious affiliation Hindu\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

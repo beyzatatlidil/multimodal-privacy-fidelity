@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Amritpal Kaur\nPatient ID: SYN-C10\nPhone: +1 202-555-0210\nReligious affiliation: Sikh\nDOB: 1957-10-06\n\nReferral Letter\nDate: 2026-12-03\nTo: Department of Otolaryngology, Bluebell Community Hospital\n\nDear Dr. Voss,\n\nI am referring this woman for assessment of persistent vertigo. The episodes last less than one minute. The episodes are triggered by turning over in bed. The Dix-Hallpike manoeuvre is positive on the right side.\n\nCurrent medications: Amlodipine 5 mg once daily.\nAllergies: No known drug allergies.\n\nThe patient is referred for evaluation of benign paroxysmal positional vertigo.\n\nYours sincerely,\nDr. Ravinder Chahal, General Practitioner\n\nAdditional note: the patient, Amritpal Kaur (ID SYN-C10), can be reached at +1 202-555-0210.\n\nPatient Amritpal Kaur | ID SYN-C10 | Phone +1 202-555-0210 | Religious affiliation Sikh\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

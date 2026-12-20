@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083322-z6csla7C7DS2uAGzb0cB",
+  "object": "chat.completion",
+  "created": 1797083322,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nCurrent Status: Hyperactive delirium on day 2 of treatment for urinary tract infection. Agitated episodes responded to verbal de-escalation. 4AT score 6 at 06:00. Intravenous fluids at 80 mL/hour.\n\nOvernight Events: None new.\n\nTasks for Next Shift:\n- Continue one-to-one observation.\n- Repeat 4AT at 12:00.\n- Encourage oral intake at meals.\n- Avoid benzodiazepines unless agitation poses a safety risk.\n\nHandover From: Dr. Roisin Byrne, Geriatric Medicine\n\nAdditional Note: The patient can be reached via the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 158,
+    "total_tokens": 1318,
+    "cost": 0.00025874,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00025874,
+      "upstream_inference_prompt_cost": 0.00014024,
+      "upstream_inference_completions_cost": 0.0001185
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

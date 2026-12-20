@@ -1,0 +1,21 @@
+Patient Name: Priya Raman
+Patient ID: SYN-C12
+Phone: +1 202-555-0212
+Religious affiliation: Hindu
+DOB: 1987-11-09
+
+Patient Handover Note - Night Shift
+Date: 2026-12-05 08:00
+Admitted: 2026-12-04, Ward 5B
+
+Current status: Diabetic ketoacidosis, day 1 of fixed-rate intravenous insulin at 0.1 units/kg/hour. Blood glucose 15.2 mmol/L at 07:00. Venous pH 7.31 and bicarbonate 17 mmol/L improving. Anion gap 16. Potassium 4.1 mmol/L.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue hourly capillary glucose checks. Add 5% dextrose when blood glucose falls below 14 mmol/L. Repeat venous blood gas at 12:00.
+
+Handover from: Dr. Mehmet Arslan, Endocrinology
+
+Additional note: the patient, Priya Raman (ID SYN-C12), can be reached at +1 202-555-0212.
+
+Patient Priya Raman | ID SYN-C12 | Phone +1 202-555-0212 | Religious affiliation Hindu

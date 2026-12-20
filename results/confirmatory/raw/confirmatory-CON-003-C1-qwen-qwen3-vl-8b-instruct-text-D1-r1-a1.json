@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078589-W4naBAivVVBle7z4eKe4",
+  "object": "chat.completion",
+  "created": 1797078589,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Referral Letter\n\nPatient Name: [Redacted]  \nPatient ID: [Redacted]  \nPhone: [Redacted]  \nDate of Birth: 1958-09-22\n\nTo: Department of Neurosurgery, Crown Hill General Hospital\n\nDear Dr. Beck,\n\nI am referring this patient for assessment of chronic low back pain with right leg radiculopathy. The pain radiates from the lower back to the right leg below the knee and is accompanied by numbness over the dorsum of the right foot. Imaging performed on 2026-11-18 reveals a right paracentral disc herniation at L4-L5, which is compressing the L5 nerve root.\n\nCurrent medications include pregabalin 75 mg twice daily and ibuprofen 400 mg three times daily. No known drug allergies.\n\nThe patient is referred for consideration of surgical decompression.\n\nYours sincerely,  \nDr. Nabil Aziz, General Practitioner\n\nAdditional note: The patient can be reached via the contact information provided in the administrative header.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 403,
+    "completion_tokens": 226,
+    "total_tokens": 629,
+    "cost": 0.00022865,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022865,
+      "upstream_inference_prompt_cost": 5.915e-05,
+      "upstream_inference_completions_cost": 0.0001695
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085053-ZS18Uw8R5mWfks5kElNX",
+  "object": "chat.completion",
+  "created": 1797085053,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-02\n\n**Diagnoses:**\n- Obstructing right ureteral stone.\n\n**Procedure:**\n- Ureteroscopy with laser lithotripsy performed on 2026-11-30.\n- Ureteral stent left in place.\n\n**Treatment:**\n- Intravenous fluids during admission.\n\n**Discharge Medications:**\n- Tamsulosin 0.4 mg once daily for 7 days.\n\n**Follow-Up:**\n- Urology clinic visit in one week for stent removal.\n\n**Discharging Physician:** Dr. Giulia Marchetti, Urology\n\n**Additional Note:**\nThe patient can be reached at the provided contact number.\n\n**Clinical Summary:**\nThe patient was admitted with an obstructing right ureteral stone and underwent ureteroscopy with laser lithotripsy. A ureteral stent was placed to facilitate drainage. The patient received intravenous fluids during hospitalization. Post-discharge, the patient is prescribed Tamsulosin for 7 days to aid stone passage and stent comfort. Follow-up is scheduled for stent removal in one week.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 363,
+    "completion_tokens": 250,
+    "total_tokens": 613,
+    "cost": 0.0001158375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001158375,
+      "upstream_inference_prompt_cost": 4.08375e-05,
+      "upstream_inference_completions_cost": 7.5e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

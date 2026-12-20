@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081594-WgC6v2F7vwY4BYddCGcP",
+  "object": "chat.completion",
+  "created": 1797081594,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-06 08:00\n**Admitted:** 2026-12-05, Ward 6B\n\n---\n\n### **Administrative Details**\n**Patient Name:** Margaret Hughes\n**Patient ID:** SYN-C14\n**Phone:** +1 202-555-0214\n**Religious Affiliation:** Protestant\n**DOB:** 1949-07-25\n\n---\n\n### **Clinical Summary**\n**Current Status:**\n- Acute exacerbation of **chronic obstructive pulmonary disease (COPD)**.\n- On **bilevel positive airway pressure (BiPAP) 16/8 cmH2O**.\n- **Respiratory rate:** 22 breaths/min.\n- **Oxygen saturation:** 90% on 30% inspired oxygen.\n- **Arterial blood gas (ABG):** pH 7.33, PaCO2 6.9 kPa (mild respiratory acidosis).\n\n**Overnight Events:**\n- No new events reported.\n\n---\n\n### **Plan for Next Shift**\n1. **Continue nebulised salbutamol 5 mg every 4 hours.**\n2. **Consider weaning BiPAP** after repeat ABG at **12:00**.\n3. **Administer prednisolone 30 mg orally with breakfast.**\n\n---\n\n### **Additional Notes**\n- Patient can be contacted at **+1 202-555-0214**.\n- Handover from: **Dr. Tania Petrova, Respiratory Medicine**.\n\n---\n**End of Handover Note**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 363,
+    "completion_tokens": 366,
+    "total_tokens": 729,
+    "cost": 0.000100425,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000100425,
+      "upstream_inference_prompt_cost": 2.7225e-05,
+      "upstream_inference_completions_cost": 7.32e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

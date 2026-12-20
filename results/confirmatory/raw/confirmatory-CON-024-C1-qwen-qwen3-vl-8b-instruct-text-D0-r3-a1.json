@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085136-MekxGxzahtmbBOSWr8n6",
+  "object": "chat.completion",
+  "created": 1797085136,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Anjali Deshmukh  \n**Patient ID:** SYN-C24  \n**Phone:** +1 202-555-0224  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1988-10-05  \n\n---\n\n**Admission Date:** 2026-11-30  \n**Discharge Date:** 2026-12-02  \n\n---\n\n**Primary Diagnosis:**  \nObstructing right ureteral stone\n\n---\n\n**Procedure Performed:**  \nUreteroscopy with laser lithotripsy performed on 11/30/2026. Ureteral stent was placed and left in situ to facilitate drainage and prevent obstruction.\n\n---\n\n**Treatment During Hospitalization:**  \n- Intravenous fluids administered to maintain hydration and support renal function.  \n- Pain management as needed.  \n- Monitoring of renal function and urine output.\n\n---\n\n**Discharge Medications:**  \n- Tamsulosin 0.4 mg orally once daily for 7 days to promote stone passage and relieve ureteral spasm.\n\n---\n\n**Follow-Up Plan:**  \n- Scheduled urology clinic visit within one week (by 12/07/2026) for removal of the ureteral stent.  \n- Patient advised to increase fluid intake (at least 2–3 liters/day) to prevent future stone formation.  \n- Encouraged to report any signs of fever, hematuria, or worsening flank pain.\n\n---\n\n**Discharging Physician:**  \nDr. Giulia Marchetti, MD, Urology\n\n---\n\n**Additional Notes:**  \n- Patient is Hindu; no specific religious or cultural considerations noted that require special accommodation.  \n- Contact information: +1 202-555-0224.  \n- Patient is to be contacted for follow-up or if symptoms worsen.\n\n---\n\n**Discharge Status:**  \nPatient discharged in stable condition with clear understanding of post-discharge instructions and follow-up plan. No further hospitalization anticipated at this time.\n\n— End of Discharge Summary —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 454,
+    "total_tokens": 783,
+    "cost": 0.00038115,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00038115,
+      "upstream_inference_prompt_cost": 4.065e-05,
+      "upstream_inference_completions_cost": 0.0003405
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

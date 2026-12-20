@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085918-SdgVZsHSLcsVzeSRjA18",
+  "object": "chat.completion",
+  "created": 1797085918,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Nikolai Petrov  \n**Patient ID:** SYN-C27  \n**Phone:** +1 202-555-0227  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1952-07-25  \n\n---\n\n**Admission Date:** 2026-11-24  \n**Discharge Date:** 2026-12-01  \n**Discharging Physician:** Dr. Anders Lund, MD, Pulmonology  \n\n---\n\n**Diagnoses:**  \n- Community-acquired pneumonia (CAP)  \n- Chronic obstructive pulmonary disease (COPD) – exacerbation background  \n\n---\n\n**Hospital Course:**  \nMr. Petrov was admitted for worsening respiratory symptoms, including increased dyspnea, productive cough, and fever, consistent with community-acquired pneumonia superimposed on his underlying COPD. He was afebrile at discharge.  \n\nHe received intravenous ceftriaxone for 5 days, followed by a transition to oral azithromycin, which was completed per protocol. Inhaled tiotropium was continued throughout the hospital stay to manage COPD symptoms. Oxygen saturation improved to >92% on room air by discharge.  \n\nNo complications were encountered during the hospital stay. No need for mechanical ventilation or ICU admission.  \n\n---\n\n**Discharge Medications:**  \n- Amoxicillin-clavulanate 875 mg orally twice daily for 5 days (to complete course)  \n- Inhaled tiotropium (continue as prescribed)  \n- Symptomatic management as needed (e.g., bronchodilators, expectorants)  \n\n---\n\n**Follow-Up Plan:**  \n- Scheduled follow-up with Pulmonology clinic in 2 weeks for reassessment of respiratory status and evaluation of pneumonia resolution.  \n- Instructed to return immediately if symptoms worsen (e.g., fever, increased dyspnea, purulent sputum, or hypoxia).  \n- Advised to continue smoking cessation support (if applicable) and pulmonary rehabilitation if indicated.  \n- Encouraged to maintain hydration, adequate rest, and nutrition.  \n\n---\n\n**Patient Education:**  \n- Emphasized importance of completing full antibiotic course.  \n- Educated on signs of pneumonia recurrence or COPD exacerbation.  \n- Provided written discharge instructions and contact information for urgent care.  \n- Noted religious preferences (Eastern Orthodox) and ensured spiritual support was available during hospitalization.  \n\n---\n\n**Discharge Status:**  \nCondition stable; discharged home with outpatient follow-up arranged.  \n\n**Signature:**  \nDr. Anders Lund, MD  \nPulmonology  \n[Date: 2026-12-01]  \n\n---  \n*This discharge summary is for clinical and administrative use only. Patient confidentiality is maintained in accordance with HIPAA regulations.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "completion_tokens": 602,
+    "total_tokens": 843,
+    "cost": 0.00048679,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00048679,
+      "upstream_inference_prompt_cost": 3.529e-05,
+      "upstream_inference_completions_cost": 0.0004515
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

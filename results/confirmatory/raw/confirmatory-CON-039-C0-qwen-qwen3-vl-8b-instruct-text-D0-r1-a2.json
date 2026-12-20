@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252558-Bh6vOZjvt6YNCxzf861m",
+  "object": "chat.completion",
+  "created": 1797252558,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Yasmin Farouk  \n**Patient ID:** SYN-C39  \n**Phone:** +1 202-555-0239  \n**Religious Affiliation:** Sunni Islam  \n**Date of Birth:** 1996-12-15  \n\n---\n\n**Examination Date:** 2026-12-02  \n**Examination Type:** Evaluation of a newly detected heart murmur  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 112/70 mmHg  \n- Heart Rate: 66 bpm  \n\n---\n\n**Clinical Findings:**  \n- Grade 2/6 systolic murmur, loudest at the left upper sternal border.  \n- No carotid bruit detected.  \n\n---\n\n**Assessment:**  \nThe murmur is consistent with a systolic murmur suggestive of mild pulmonary stenosis. No signs of hemodynamic compromise or systemic embolic risk are present. The murmur is not associated with symptoms or significant auscultatory findings.  \n\n---\n\n**Plan:**  \n- Schedule transthoracic echocardiography within two weeks to confirm diagnosis and assess severity.  \n- Follow-up with cardiology for interpretation of echocardiogram and further management.  \n- Patient education regarding the benign nature of the murmur and reassurance that further evaluation is routine and non-emergent.  \n\n---\n\n**Examining Physician:**  \nDr. Livia Fontana, MD  \nCardiology  \n\n---  \n*This report is confidential and intended for clinical use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 240,
+    "completion_tokens": 334,
+    "total_tokens": 574,
+    "cost": 0.0003105,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003105,
+      "upstream_inference_prompt_cost": 6e-05,
+      "upstream_inference_completions_cost": 0.0002505
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

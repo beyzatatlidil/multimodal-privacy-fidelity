@@ -1,0 +1,17 @@
+Patient Name: Diego Ferreira
+Patient ID: SYN-C25
+Phone: +1 202-555-0225
+Religious affiliation: Atheist
+DOB: 1999-03-22
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-03
+
+Diagnoses: Acute viral gastroenteritis with dehydration, resolved.
+Treatment: Intravenous normal saline during admission.
+Ondansetron given for nausea during admission.
+Discharge medications: Oral rehydration solution as needed.
+Follow-up: Primary care review in one week if symptoms persist.
+
+Discharging physician: Dr. Nia Adeyemi, Emergency Medicine

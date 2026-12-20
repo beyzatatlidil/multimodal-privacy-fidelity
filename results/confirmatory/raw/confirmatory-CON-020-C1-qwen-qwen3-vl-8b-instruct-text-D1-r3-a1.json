@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083699-fBbhEllqxaPS2GP7BvPz",
+  "object": "chat.completion",
+  "created": 1797083699,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: Zainab Al-Hashimi  \nPatient ID: SYN-C20  \nContact: +1 202-555-0220  \n\nClinical Summary:  \nAdmitted on 2026-12-07 to Ward 3B. Post-ictal observation following a generalised tonic-clonic seizure lasting 2 minutes. Fully recovered to baseline within 45 minutes. Glasgow Coma Scale 15 at 07:00. Levetiracetam 500 mg twice daily initiated. No new events overnight.\n\nPlan:  \n- Continue 2-hourly neurological observations.  \n- Arrange electroencephalogram within 24 hours.  \n- Administer levetiracetam 500 mg at 08:00.  \n- Seizure precautions remain in place.  \n\nHandover from: Dr. Aisha Rahman, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 408,
+    "completion_tokens": 194,
+    "total_tokens": 602,
+    "cost": 0.00019758,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 384,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00019758,
+      "upstream_inference_prompt_cost": 5.208e-05,
+      "upstream_inference_completions_cost": 0.0001455
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

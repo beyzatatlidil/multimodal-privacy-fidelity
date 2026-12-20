@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797087059-85IEpu2t4X6beLPD4Yhd",
+  "object": "chat.completion",
+  "created": 1797087059,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Zahra Hosseini  \n**Patient ID:** SYN-C30  \n**Phone:** +1 202-555-0230  \n**Religious Affiliation:** Shia Islam  \n**Date of Birth:** 1955-08-02  \n\n---\n\n**Admission Date:** 2026-11-28  \n**Discharge Date:** 2026-12-01  \n\n---\n\n**Primary Diagnosis:** Symptomatic Iron Deficiency Anemia  \n\n**Clinical Summary:**  \nMs. Zahra Hosseini was admitted for symptomatic iron deficiency anemia, presenting with fatigue, pallor, and exertional dyspnea. Laboratory evaluation confirmed severe anemia with hemoglobin of 6.8 g/dL. She received two units of packed red blood cells during her hospital stay, which resulted in a significant clinical improvement, with hemoglobin rising to 9.1 g/dL by discharge. No transfusion reactions or complications were noted.  \n\n**Treatment Provided:**  \n- Two units of packed red blood cells transfused.  \n- Intravenous hydration and supportive care as needed.  \n- Nutritional assessment and counseling provided.  \n\n**Discharge Medications:**  \n- Ferrous sulfate 325 mg orally, once daily, with meals to minimize gastrointestinal upset.  \n- Patient advised to increase dietary iron intake (e.g., red meat, leafy greens, fortified cereals) and avoid tea/coffee with meals.  \n\n**Follow-Up Plan:**  \n- Scheduled appointment with Hematology Clinic in two weeks (2027-01-02) for reassessment of hemoglobin and iron studies.  \n- Patient instructed to return immediately if symptoms worsen (e.g., chest pain, severe dizziness, shortness of breath) or if new symptoms develop.  \n- Education provided on signs of iron deficiency recurrence and importance of adherence to oral iron therapy.  \n\n**Discharging Physician:**  \nDr. Camille Laurent, MD  \nHematology  \n\n---\n\n**Patient Education Provided:**  \n- Importance of taking ferrous sulfate with food to reduce GI side effects.  \n- Avoiding antacids or calcium supplements within 2 hours of iron dose.  \n- Monitoring for side effects (constipation, dark stools) and reporting concerns.  \n- Encouraged to maintain hydration and balanced diet.  \n- Cultural and religious considerations addressed (e.g., dietary preferences, fasting if applicable).  \n\n---\n\n**Next Steps:**  \n- Patient to schedule follow-up appointment as advised.  \n- Lab work (CBC, ferritin, TIBC) to be drawn at follow-up visit.  \n- Social work to be contacted if assistance with medication access or dietary support is needed.  \n\n---  \n*This discharge summary is for the patient’s records and to facilitate continuity of care. Patient is to be contacted for follow-up as scheduled.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 228,
+    "completion_tokens": 602,
+    "total_tokens": 830,
+    "cost": 0.0005085,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005085,
+      "upstream_inference_prompt_cost": 5.7e-05,
+      "upstream_inference_completions_cost": 0.0004515
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

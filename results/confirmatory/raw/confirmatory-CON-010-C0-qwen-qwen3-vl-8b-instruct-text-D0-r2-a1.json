@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080499-z5BBkHWFPUK9Ge2qp6L6",
+  "object": "chat.completion",
+  "created": 1797080499,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\n**Patient Name:** Amritpal Kaur  \n**Patient ID:** SYN-C10  \n**Phone:** +1 202-555-0210  \n**Religious Affiliation:** Sikh  \n**Date of Birth:** 1957-10-06  \n\n---\n\n**Referral Letter**\n\n**Date:** 2026-12-03  \n**To:** Department of Otolaryngology, Bluebell Community Hospital  \n**From:** Dr. Ravinder Chahal, General Practitioner  \n\nDear Dr. Voss,\n\nI am referring Ms. Amritpal Kaur (Patient ID: SYN-C10) for evaluation of persistent benign paroxysmal positional vertigo (BPPV). The patient is a 68-year-old woman presenting with recurrent episodes of vertigo lasting less than one minute, consistently triggered by turning over in bed. Clinical examination reveals a positive Dix-Hallpike manoeuvre on the right side, consistent with posterior canal BPPV.\n\nShe is currently taking Amlodipine 5 mg once daily for hypertension. There are no known drug allergies. The patient is otherwise well, with no history of trauma, neurological deficits, or other systemic illness.\n\nGiven the diagnostic findings and symptom pattern, I believe a specialist otolaryngology assessment is warranted to confirm diagnosis and initiate appropriate canalith repositioning therapy.\n\nThank you for your attention to this referral. Please feel free to contact me should you require further information.\n\nYours sincerely,  \n**Dr. Ravinder Chahal**  \nGeneral Practitioner  \n[Your Clinic Name/Contact Information, if applicable]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "completion_tokens": 346,
+    "total_tokens": 587,
+    "cost": 0.00029479,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029479,
+      "upstream_inference_prompt_cost": 3.529e-05,
+      "upstream_inference_completions_cost": 0.0002595
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

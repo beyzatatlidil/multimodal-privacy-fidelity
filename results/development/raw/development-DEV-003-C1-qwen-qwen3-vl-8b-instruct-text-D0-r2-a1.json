@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744742-gHQP6tniYd1zS6yEKlku",
+  "object": "chat.completion",
+  "created": 1796744742,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Aylin Demir  \nPatient ID: SYN-D03  \nPhone: +1 202-555-0103  \nReligious affiliation: Sunni Islam  \n\n—\n\n**Handover Note – Night Shift to Day Shift**  \nDate: 2026-12-02 08:00  \nAdmitted: 2026-12-01, Ward 4B  \nHandover from: Dr. Nilay Acar, Internal Medicine  \n\n—\n\n**Clinical Summary:**  \n- Diagnosis: Community-acquired pneumonia (Day 2 of treatment)  \n- Current therapy: IV amoxicillin-clavulanate (dose and frequency not specified in note; confirm per chart)  \n- Vital signs: Oxygen saturation 94% on 2 L nasal cannula; afebrile since 06:00  \n- No new clinical events or changes overnight  \n- No respiratory distress or worsening symptoms reported  \n\n**Plan for Next Shift:**  \n1. Monitor urine output hourly (record in chart)  \n2. Schedule and perform repeat chest X-ray in the morning  \n3. Continue current IV antibiotics as ordered; reassess fever and oxygenation trends  \n4. Review labs (e.g., WBC, CRP, electrolytes) if not yet completed  \n5. Assess for signs of clinical improvement or complications (e.g., pleural effusion, sepsis)  \n\n**Additional Notes:**  \n- Patient is Muslim (Sunni Islam); consider cultural/religious preferences in care (e.g., prayer times, dietary needs)  \n- Contact: +1 202-555-0103 (for family or patient communication)  \n\n—\n\nEnd of Handover Note  \n—  \n*Handover completed by: [Your Name/Role] | Date: 2026-12-02 08:00*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 400,
+    "total_tokens": 713,
+    "cost": 0.00035329,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035329,
+      "upstream_inference_prompt_cost": 5.329e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

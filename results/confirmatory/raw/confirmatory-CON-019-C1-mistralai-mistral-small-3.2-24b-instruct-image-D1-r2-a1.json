@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083231-qAIOtDP8FBuUtyQwtoW7",
+  "object": "chat.completion",
+  "created": 1797083231,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n\n**Date:** 2026-12-06 08:00\n**Admitted:** 2026-12-05, Ward 9A\n\n**Current status:** Hyperactive delirium on day 2 of treatment for urinary tract infection. Agitated episodes responded to verbal de-escalation. 4AT score 6 at 06:00. Intravenous fluids at 80 mL/hour.\n\n**Overnight events:** none new.\n\n**Tasks for next shift:** Continue one-to-one observation. Repeat 4AT at 12:00. Encourage oral intake at meals. Avoid benzodiazepines unless agitation poses a safety risk.\n\n**Handover from:** Dr. Roisin Byrne, Geriatric Medicine\n\n**Additional note:** the patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1555,
+    "completion_tokens": 194,
+    "total_tokens": 1749,
+    "cost": 0.000155425,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000155425,
+      "upstream_inference_prompt_cost": 0.000116625,
+      "upstream_inference_completions_cost": 3.88e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

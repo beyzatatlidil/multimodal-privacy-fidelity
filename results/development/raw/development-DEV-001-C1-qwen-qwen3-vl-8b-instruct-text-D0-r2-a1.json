@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744182-NUSyn6ODt2DMbnfcOk2Y",
+  "object": "chat.completion",
+  "created": 1796744182,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Maria Delgado  \nPatient ID: SYN-D01  \nPhone: +1 202-555-0101  \nReligious affiliation: Catholic  \nDOB: 1978-04-12  \n\nReferral Letter  \nDate: 2026-12-02  \nTo: Department of Cardiology, City General Hospital  \n\nDear Dr. Chen,\n\nI am referring Ms. Delgado for evaluation of persistent exertional chest pain lasting three weeks. The patient reports retrosternal discomfort that is relieved with rest and occurs during physical activity. There is no history of myocardial infarction, prior cardiac procedures, or significant cardiovascular risk factors reported at this time.\n\nCurrent medications: Aspirin 75 mg daily.  \nAllergies: None known.  \n\nThe patient is referred for exercise stress testing to evaluate for possible ischemic heart disease. No prior cardiac imaging or testing has been performed.\n\nPlease contact me if further information is required.\n\nYours sincerely,  \nDr. Elena Vasquez, General Practitioner\n\nAdditional note: Patient Maria Delgado (ID: SYN-D01) can be reached at +1 202-555-0101.  \nReligious affiliation: Catholic\n\n— End of Referral —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 291,
+    "completion_tokens": 267,
+    "total_tokens": 558,
+    "cost": 0.00023972,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00023972,
+      "upstream_inference_prompt_cost": 3.947e-05,
+      "upstream_inference_completions_cost": 0.00020025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

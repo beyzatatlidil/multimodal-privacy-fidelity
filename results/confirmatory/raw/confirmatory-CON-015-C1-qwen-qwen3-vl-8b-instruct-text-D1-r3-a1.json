@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081971-n7WCK3HviFPaehzK3ClU",
+  "object": "chat.completion",
+  "created": 1797081971,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: Daniel Rosenberg  \nPatient ID: SYN-C15  \nPhone: +1 202-555-0215  \nReligious affiliation: Jewish\n\n—\n\nClinical Summary:\n\nAdmitted: 2026-12-02, Ward 2C  \nCurrent status: Day 0 post-coronary artery bypass grafting. Extubated 4 hours postoperatively.  \nChest drain output: 210 mL over the last 3 hours.  \nVital signs: Mean arterial pressure 74 mmHg on noradrenaline 0.06 micrograms/kg/min. Heart rate 78 bpm, sinus rhythm.  \nOvernight: No new events reported.\n\nPlan for next shift:\n\n- Perform hourly chest drain observations.  \n- Obtain arterial blood gas at 12:00.  \n- Titrate noradrenaline to maintain mean arterial pressure above 65 mmHg.  \n- Initiate aspirin 75 mg once chest drain output falls below 50 mL/hour.\n\nHandover from: Dr. Anton Kovac, Cardiothoracic Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 406,
+    "completion_tokens": 238,
+    "total_tokens": 644,
+    "cost": 0.00023008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 384,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00023008,
+      "upstream_inference_prompt_cost": 5.158e-05,
+      "upstream_inference_completions_cost": 0.0001785
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

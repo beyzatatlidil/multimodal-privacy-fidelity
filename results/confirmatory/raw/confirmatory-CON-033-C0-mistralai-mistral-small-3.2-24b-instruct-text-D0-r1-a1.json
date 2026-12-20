@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250255-DvX3LdIWIsyvlf51MaPE",
+  "object": "chat.completion",
+  "created": 1797250255,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Information:**\n- **Name:** Daniel Osei\n- **Patient ID:** SYN-C33\n- **Phone:** +1 202-555-0233\n- **Religious Affiliation:** Protestant\n- **Date of Birth:** 1972-02-18\n\n**Examination Details:**\n- **Date:** 2026-12-03\n- **Type:** Hypertension follow-up with medication titration\n\n**Vital Signs:**\n- **Blood Pressure:** 152/94 mmHg\n- **Heart Rate:** 80 bpm\n\n**Clinical Findings:**\n- **Fundoscopy:** Grade 1 hypertensive retinopathy\n- **Body Mass Index (BMI):** 29.8 (overweight)\n\n**Assessment:**\n- Uncontrolled hypertension despite current treatment with amlodipine 5 mg daily.\n\n**Plan:**\n1. **Medication Adjustment:** Increase amlodipine to 10 mg daily.\n2. **Follow-Up:** Recheck blood pressure in four weeks.\n\n**Examining Physician:**\nDr. Olivia Kramer, General Practice\n\n---\n*This report is for medical use only. Confidentiality must be maintained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 233,
+    "completion_tokens": 270,
+    "total_tokens": 503,
+    "cost": 7.1475e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.1475e-05,
+      "upstream_inference_prompt_cost": 1.7475e-05,
+      "upstream_inference_completions_cost": 5.4e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

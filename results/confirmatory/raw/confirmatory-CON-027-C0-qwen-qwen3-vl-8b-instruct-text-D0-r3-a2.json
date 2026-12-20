@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797261104-V1ifwjvCjS2bj4UmdlUl",
+  "object": "chat.completion",
+  "created": 1797261104,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Nikolai Petrov  \n**Patient ID:** SYN-C27  \n**Phone:** +1 202-555-0227  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1952-07-25  \n\n---\n\n**Admission Date:** 2026-11-24  \n**Discharge Date:** 2026-12-01  \n**Discharging Physician:** Dr. Anders Lund, MD, Pulmonology  \n\n---\n\n**Primary Diagnosis:**  \nCommunity-acquired pneumonia (CAP) on a background of chronic obstructive pulmonary disease (COPD)\n\n---\n\n**Clinical Course:**  \nMr. Petrov was admitted for worsening respiratory symptoms, including increased dyspnea, productive cough, and fever, consistent with community-acquired pneumonia superimposed on his chronic COPD. He was afebrile at discharge. Initial workup confirmed bacterial pneumonia with no evidence of complications (e.g., pleural effusion, empyema, or sepsis). He was started on intravenous ceftriaxone for 5 days, with clinical improvement noted by day 3. Oral azithromycin was initiated on day 2 and completed per protocol. Inhaled tiotropium, previously prescribed for COPD, was continued throughout the hospital stay to maintain bronchodilation. Oxygen saturation improved to >94% on room air by discharge. No need for mechanical ventilation or ICU admission.\n\n---\n\n**Discharge Medications:**  \n- Amoxicillin-clavulanate 875 mg orally twice daily for 5 days (to complete course of antibiotics)  \n- Inhaled tiotropium 18 mcg once daily (continued as maintenance therapy for COPD)  \n- Symptomatic management as needed (e.g., acetaminophen for fever, as required)\n\n---\n\n**Follow-Up Plan:**  \n- Scheduled follow-up with Pulmonology clinic in 2 weeks for reassessment of respiratory status and antibiotic response.  \n- Instructed to return immediately if symptoms worsen (e.g., fever >38°C, increased dyspnea, purulent sputum, or new chest pain).  \n- Advised to continue smoking cessation support (if applicable) and pulmonary rehabilitation as appropriate.  \n- Encouraged to maintain hydration, adequate rest, and nutrition.  \n- Provided written discharge instructions and medication list.  \n- Patient advised to contact primary care provider if any concerns arise.\n\n---\n\n**Patient Education:**  \n- Emphasized importance of completing full antibiotic course.  \n- Educated on signs of pneumonia recurrence or COPD exacerbation.  \n- Discussed importance of annual influenza and pneumococcal vaccinations (if not previously administered).  \n- Provided resources for spiritual support (Eastern Orthodox community services) and translation services if needed.\n\n---\n\n**Discharge Status:**  \nCondition stable; discharged home with outpatient follow-up arranged. No restrictions on activity. Patient ambulatory at discharge.\n\n---\n\n**Signature:**  \nDr. Anders Lund, MD  \nPulmonology  \nDate: 2026-12-01\n\n--- \n\n*This discharge summary is for clinical and administrative use only. Patient confidentiality is maintained in accordance with HIPAA regulations.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "completion_tokens": 683,
+    "total_tokens": 924,
+    "cost": 0.0005725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005725,
+      "upstream_inference_prompt_cost": 6.025e-05,
+      "upstream_inference_completions_cost": 0.00051225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

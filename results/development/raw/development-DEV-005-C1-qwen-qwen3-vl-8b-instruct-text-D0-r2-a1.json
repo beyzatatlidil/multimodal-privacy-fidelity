@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745388-Z0bqMGw6filmeHJ0Ftt8",
+  "object": "chat.completion",
+  "created": 1796745388,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**PATIENT DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1973-09-08  \n\n---\n\n**ADMISSION DATE:** 2026-11-28  \n**DISCHARGE DATE:** 2026-12-01  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nAcute asthma exacerbation — now resolved.\n\n---\n\n**CLINICAL COURSE:**  \nPatient presented with acute asthma exacerbation requiring medical intervention. During hospitalization, she received nebulized salbutamol for bronchodilation and oral prednisolone for systemic anti-inflammatory effect. No ICU admission was required. Clinical status improved steadily over the course of admission, with resolution of respiratory distress and normalization of oxygen saturation. Discharge criteria were met with full clinical recovery.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Inhaled fluticasone 250 mcg twice daily (morning and evening) — to be used as maintenance therapy.\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Scheduled follow-up appointment at the Respiratory Clinic in two weeks (2027-01-02).  \n- Patient advised to monitor symptoms daily and use a peak flow meter if available.  \n- Instructed to seek immediate medical attention if symptoms recur, worsen, or if new respiratory symptoms develop.  \n- Provided written asthma action plan and education on trigger avoidance and inhaler technique.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Amina Yusuf, MD  \nInternal Medicine\n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is Hindu — no specific religious or cultural considerations noted during care.  \n- Contact information: +1 202-5",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 290,
+    "completion_tokens": 400,
+    "total_tokens": 690,
+    "cost": 0.00033922,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033922,
+      "upstream_inference_prompt_cost": 3.922e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

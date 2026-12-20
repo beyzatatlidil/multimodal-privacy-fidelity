@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084913-VEJgmf6iZavu1i0s5v93",
+  "object": "chat.completion",
+  "created": 1797084913,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission Date:** 2026-11-30\n**Discharge Date:** 2026-12-02\n\n**Diagnoses:**\n- Obstructing right ureteral stone.\n\n**Procedure:**\n- Ureteroscopy with laser lithotripsy performed on 2026-11-30.\n- Ureteral stent left in place.\n\n**Treatment:**\n- Intravenous fluids during admission.\n\n**Discharge Medications:**\n- Tamsulosin 0.4 mg once daily for 7 days.\n\n**Follow-Up:**\n- Urology clinic visit in one week for stent removal.\n\n**Discharging Physician:** Dr. Giulia Marchetti, Urology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 154,
+    "total_tokens": 441,
+    "cost": 5.2325e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.2325e-05,
+      "upstream_inference_prompt_cost": 2.1525e-05,
+      "upstream_inference_completions_cost": 3.08e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

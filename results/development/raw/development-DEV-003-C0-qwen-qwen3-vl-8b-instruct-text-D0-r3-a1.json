@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744629-lPwOLlmsLCthdYcjV0yR",
+  "object": "chat.completion",
+  "created": 1796744629,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**  \n**Date:** 2026-12-02 08:00  \n**Admitted:** 2026-12-01, Ward 4B  \n\n---\n\n**Patient Identification**  \nName: Aylin Demir  \nPatient ID: SYN-D03  \nPhone: +1 202-555-0103  \nReligious Affiliation: Sunni Islam  \nDOB: 1990-02-27  \n\n---\n\n**Clinical Summary**  \n- Diagnosis: Community-acquired pneumonia (Day 2 of IV amoxicillin-clavulanate)  \n- Vital Signs: Oxygen saturation 94% on 2 L nasal cannula; afebrile since 06:00  \n- No new clinical deterioration or events overnight  \n- Current treatment: IV amoxicillin-clavulanate (dose and frequency not specified in note — confirm with pharmacy or prior orders)  \n- No recent labs or imaging results reported overnight  \n\n---\n\n**Plan for Next Shift**  \n1. Monitor urine output hourly (record in chart)  \n2. Schedule and prepare for repeat chest X-ray in the morning  \n3. Continue current IV antibiotics as ordered  \n4. Assess respiratory status and oxygenation every 4 hours or as needed  \n5. Review temperature trends and consider discontinuation of fever protocol if sustained afebrile  \n6. Document any changes in mental status, cough, or sputum characteristics  \n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Nilay Acar, Internal Medicine  \n**Time:** 08:00  \n**Ward:** 4B  \n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 242,
+    "completion_tokens": 368,
+    "total_tokens": 610,
+    "cost": 0.00031154,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031154,
+      "upstream_inference_prompt_cost": 3.554e-05,
+      "upstream_inference_completions_cost": 0.000276
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

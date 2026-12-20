@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Zainab Al-Hashimi\nPatient ID: SYN-C20\nPhone: +1 202-555-0220\nReligious affiliation: Shia Islam\nDOB: 1993-04-15\n\nPatient Handover Note - Night Shift\nDate: 2026-12-08 08:00\nAdmitted: 2026-12-07, Ward 3B\n\nCurrent status: Post-ictal observation after a generalised tonic-clonic seizure lasting 2 minutes. Recovery to baseline within 45 minutes. Glasgow Coma Scale 15 at 07:00. Levetiracetam 500 mg twice daily started.\n\nOvernight events: none new.\n\nTasks for next shift: Continue 2-hourly neurological observations. Arrange electroencephalogram within 24 hours. Administer levetiracetam 500 mg at 08:00. Seizure precautions in place.\n\nHandover from: Dr. Aisha Rahman, Neurology\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

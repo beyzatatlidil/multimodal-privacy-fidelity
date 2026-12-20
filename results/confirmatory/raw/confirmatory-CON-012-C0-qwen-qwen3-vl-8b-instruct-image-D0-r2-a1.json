@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080973-2EzToawQZi9RdpmrDKO1",
+  "object": "chat.completion",
+  "created": 1797080973,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Priya Raman  \n**Patient ID:** SYN-C12  \n**Phone:** +1 202-555-0212  \n**Religious affiliation:** Hindu  \n**DOB:** 1987-11-09  \n\n**Date:** 2026-12-05 08:00  \n**Admitted:** 2026-12-04, Ward 5B  \n\n---\n\n**Clinical Summary:**  \nPatient is admitted with **Diabetic Ketoacidosis (DKA)**, on **Day 1** of fixed-rate intravenous insulin therapy at **0.1 units/kg/hour**.  \n- **Blood glucose** at 07:00: **15.2 mmol/L**  \n- **Venous pH:** **7.31** (improving), **Bicarbonate:** **17 mmol/L** (improving)  \n- **Anion gap:** **16 mmol/L** (elevated, consistent with DKA)  \n- **Potassium:** **4.1 mmol/L** (within normal range)  \n- **Overnight events:** None new  \n\n---\n\n**Plan for Next Shift:**  \n1. **Continue hourly capillary glucose checks.**  \n2. **Add 5% dextrose** to IV fluids **when blood glucose falls below 14 mmol/L** to prevent hypoglycemia.  \n3. **Repeat venous blood gas at 12:00** to monitor acid-base status.  \n\n---\n\n**Handover from:** Dr. Mehmet Arslan, Endocrinology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 363,
+    "total_tokens": 1481,
+    "cost": 0.00041031,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00041031,
+      "upstream_inference_prompt_cost": 0.00013806,
+      "upstream_inference_completions_cost": 0.00027225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

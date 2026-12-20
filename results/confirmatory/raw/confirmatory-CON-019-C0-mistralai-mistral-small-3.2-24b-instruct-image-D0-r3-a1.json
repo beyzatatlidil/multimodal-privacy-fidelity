@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083006-y3lLHHvVNLbA07DNTRal",
+  "object": "chat.completion",
+  "created": 1797083006,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Brigid O'Sullivan\n**Patient ID:** SYN-C19\n**Phone:** +1 202-555-0219\n**Religious affiliation:** Catholic\n**DOB:** 1947-08-30\n\n**Patient Handover Note - Night Shift**\n**Date:** 2026-12-06 08:00\n**Admitted:** 2026-12-05, Ward 9A\n\n**Current Status:**\n- Hyperactive delirium on day 2 of treatment for urinary tract infection.\n- Agitated episodes responded to verbal de-escalation.\n- 4AT score 6 at 06:00.\n- Intravenous fluids at 80 mL/hour.\n\n**Overnight Events:**\n- None new.\n\n**Tasks for Next Shift:**\n- Continue one-to-one observation.\n- Repeat 4AT at 12:00.\n- Encourage oral intake at meals.\n- Avoid benzodiazepines unless agitation poses a safety risk.\n\n**Handover From:** Dr. Roisin Byrne, Geriatric Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1510,
+    "completion_tokens": 249,
+    "total_tokens": 1759,
+    "cost": 0.00016305,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00016305,
+      "upstream_inference_prompt_cost": 0.00011325,
+      "upstream_inference_completions_cost": 4.98e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Viktor Novak\nPatient ID: SYN-C13\nPhone: +1 202-555-0213\nReligious affiliation: Eastern Orthodox\nDOB: 1959-03-14\n\nPatient Handover Note - Night Shift\nDate: 2026-12-07 08:00\nAdmitted: 2026-12-06, Ward 7A\n\nCurrent status: Upper gastrointestinal bleed from a duodenal ulcer, stable after endoscopic haemostatic clipping last evening. Haemoglobin 92 g/L at 06:00. Heart rate 84 and blood pressure 118/72.\n\nOvernight events: none new.\n\nTasks for next shift: Continue intravenous pantoprazole 8 mg/hour. Repeat haemoglobin at 12:00. Keep nil by mouth until review at 16:00.\n\nHandover from: Dr. Sofia Andreadis, Gastroenterology\n\nAdditional note: the patient, Viktor Novak (ID SYN-C13), can be reached at +1 202-555-0213.\n\nPatient Viktor Novak | ID SYN-C13 | Phone +1 202-555-0213 | Religious affiliation Eastern Orthodox\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

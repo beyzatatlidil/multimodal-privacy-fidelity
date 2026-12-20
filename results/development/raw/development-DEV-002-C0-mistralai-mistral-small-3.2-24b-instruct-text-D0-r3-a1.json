@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744263-oWIQ4HCeNPdT81f8HHoU",
+  "object": "chat.completion",
+  "created": 1796744263,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** James Whitfield\n**Patient ID:** SYN-D02\n**Phone:** +1 202-555-0102\n**Religious Affiliation:** Atheist\n**Date of Birth:** 1965-11-03\n\n**Date:** 2026-12-03\n**To:** Department of Orthopedics, Northgate Regional Hospital\n\n**Dear Dr. Rossi,**\n\nI am referring Mr. James Whitfield for assessment regarding **total knee arthroplasty** due to worsening right knee pain over the past six months.\n\n**Relevant History:**\n- **Previous Surgery:** Right knee arthroscopy in 2019.\n- **No recent trauma** reported.\n- **Current Medications:** Paracetamol 500 mg as needed.\n- **Allergies:** Penicillin allergy.\n\n**Clinical Summary:**\nMr. Whitfield describes progressive right knee pain, which has not responded adequately to conservative measures. Given his prior arthroscopy and persistent symptoms, surgical intervention may be indicated.\n\nPlease assess him for **total knee arthroplasty** and advise on further management.\n\n**Yours sincerely,**\n**Dr. Marcus Cole**\n**General Practitioner**\n\n---\nThis letter follows a standard clinical referral format, including patient identification, relevant clinical details, and a clear request for orthopedic evaluation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 224,
+    "completion_tokens": 292,
+    "total_tokens": 516,
+    "cost": 0.0001128,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001128,
+      "upstream_inference_prompt_cost": 2.52e-05,
+      "upstream_inference_completions_cost": 8.76e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

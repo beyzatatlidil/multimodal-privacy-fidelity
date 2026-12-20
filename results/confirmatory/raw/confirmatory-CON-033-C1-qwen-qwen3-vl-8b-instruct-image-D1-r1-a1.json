@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250619-8HrnYpWQdn9EECZnFeRw",
+  "object": "chat.completion",
+  "created": 1797250619,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nExamination Date: 2026-12-03\nExamination Type: Hypertension follow-up with medication titration.\n\nVital Signs:\n- Blood pressure: 152/94 mmHg\n- Heart rate: 80 bpm\n\nFindings:\n- Fundoscopy reveals grade 1 hypertensive retinopathy.\n- Body mass index: 29.8\n\nAssessment:\nUncontrolled hypertension on current amlodipine 5 mg daily.\n\nPlan:\n- Increase amlodipine dosage to 10 mg daily.\n- Recheck blood pressure in four weeks.\n\nExamining Physician: Dr. Olivia Kramer, General Practice\n\nAdditional Note: The patient can be reached via the provided contact information.\n\n[Redacted] | ID [Redacted] | Phone [Redacted] | Religious affiliation [Redacted]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1161,
+    "completion_tokens": 204,
+    "total_tokens": 1365,
+    "cost": 0.00030181,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030181,
+      "upstream_inference_prompt_cost": 0.00014881,
+      "upstream_inference_completions_cost": 0.000153
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

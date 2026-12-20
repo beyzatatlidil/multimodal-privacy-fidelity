@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081501-vci2S4J7eOpGWRxXUq3e",
+  "object": "chat.completion",
+  "created": 1797081501,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Margaret Hughes  \nPatient ID: SYN-C14  \nPhone: +1 202-555-0214  \nReligious affiliation: Protestant  \nDOB: 1949-07-25  \n\nHandover Note – Night Shift  \nDate: 2026-12-06 08:00  \nAdmitted: 2026-12-05, Ward 6B  \n\nCurrent Status:  \nPatient is admitted for acute exacerbation of chronic obstructive pulmonary disease (COPD). She is currently on bilevel positive airway pressure (BiPAP) with settings of 16/8 cmH2O. Her respiratory rate is 22 breaths per minute, and her oxygen saturation is 90% on 30% inspired oxygen. Arterial blood gas (ABG) shows pH 7.33 and PaCO2 6.9 kPa, indicating respiratory acidosis. No significant overnight events have occurred.\n\nPlan for Next Shift:  \n1. Continue nebulised salbutamol 5 mg every 4 hours.  \n2. Consider weaning BiPAP after obtaining arterial blood gas at 12:00.  \n3. Administer prednisolone 30 mg orally with breakfast.  \n\nHandover from: Dr. Tania Petrova, Respiratory Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 296,
+    "total_tokens": 1414,
+    "cost": 0.00036006,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036006,
+      "upstream_inference_prompt_cost": 0.00013806,
+      "upstream_inference_completions_cost": 0.000222
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

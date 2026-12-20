@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746205-n6t3wyyFvAf3HoYdnh7I",
+  "object": "chat.completion",
+  "created": 1796746205,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Ingrid Larsen  \n**Patient ID:** SYN-D07  \n**Phone:** +1 202-555-0107  \n**Religious Affiliation:** Lutheran  \n**Date of Birth:** 1985-01-22  \n\n---\n\n**Examination Date:** 2026-12-04  \n**Examination Type:** Annual Check-up  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 132/84 mmHg  \n- Heart Rate: 76 bpm  \n\n**Physical Examination Findings:**  \n- Cardiac auscultation: Normal  \n- Pulmonary auscultation: Normal  \n- BMI: 24.1 (within normal range)  \n\n**Clinical Assessment:**  \n- Hypertension, currently controlled on ongoing pharmacologic therapy  \n\n**Plan:**  \n- Continue lisinopril 10 mg orally once daily  \n- No new findings requiring intervention or modification of current management  \n- Recommend continued annual follow-up and adherence to lifestyle modifications (e.g., sodium reduction, regular physical activity)  \n- Encourage routine blood pressure monitoring at home  \n\n**Examining Physician:**  \nDr. Omar Haddad, MD  \nGeneral Practice  \n\n---  \n*This report is generated for clinical record-keeping and continuity of care. Patient confidentiality is maintained in accordance with applicable health privacy regulations.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 222,
+    "completion_tokens": 297,
+    "total_tokens": 519,
+    "cost": 0.00027825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00027825,
+      "upstream_inference_prompt_cost": 5.55e-05,
+      "upstream_inference_completions_cost": 0.00022275
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

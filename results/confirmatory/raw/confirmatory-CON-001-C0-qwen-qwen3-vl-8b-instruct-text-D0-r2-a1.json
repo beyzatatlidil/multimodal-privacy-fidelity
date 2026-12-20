@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797077865-Vp5kQCV4bv3VMj2TNIq6",
+  "object": "chat.completion",
+  "created": 1797077865,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\nPatient Name: Isabella Rossi  \nPatient ID: SYN-C01  \nPhone: +1 202-555-0201  \nReligious Affiliation: Catholic  \nDate of Birth: 1952-06-18  \n\n---\n\n**Referral Letter**\n\n**Date:** 2026-12-01  \n**To:** Department of Cardiology, Riverbend Community Hospital  \n**From:** Dr. Marco Bianchi, General Practitioner  \n\nDear Dr. Ellison,\n\nI am referring Ms. Isabella Rossi (Patient ID: SYN-C01) for evaluation of new-onset atrial fibrillation. She presents with sudden-onset palpitations that began approximately two weeks ago. On examination, her pulse is irregularly irregular at 112 beats per minute. A 12-lead ECG performed on 2026-11-24 confirmed the diagnosis of atrial fibrillation.\n\nCurrent medications include:\n- Bisoprolol 2.5 mg once daily (for rate control)\n- Apixaban 5 mg twice daily (for stroke prophylaxis)\n\nNo known drug allergies are reported.\n\nMs. Rossi is referred for formal assessment of rate control strategy and to determine the need for additional therapeutic interventions, including possible rhythm control or anticoagulation optimization. Given her age and the recent onset of symptoms, a comprehensive cardiac evaluation is warranted.\n\nPlease contact me if further information is required.\n\nYours sincerely,  \nDr. Marco Bianchi  \nGeneral Practitioner  \n[Your Clinic Name/Contact Information]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 255,
+    "completion_tokens": 332,
+    "total_tokens": 587,
+    "cost": 0.00028779,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028779,
+      "upstream_inference_prompt_cost": 3.879e-05,
+      "upstream_inference_completions_cost": 0.000249
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

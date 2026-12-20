@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744738-HH33ZHygRQeVLR0bGYJO",
+  "object": "chat.completion",
+  "created": 1796744738,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Aylin Demir  \nPatient ID: SYN-D03  \nPhone: +1 202-555-0103  \nReligious affiliation: Sunni Islam  \n\n—\n\n**Handover Note – Night Shift to Day Shift**  \nDate: 2026-12-02 08:00  \nAdmitted: 2026-12-01, Ward 4B  \nHandover from: Dr. Nilay Acar, Internal Medicine  \n\n—\n\n**Clinical Summary:**  \n- Diagnosis: Community-acquired pneumonia (day 2 of treatment)  \n- Current therapy: IV amoxicillin-clavulanate (started 24 hours ago)  \n- Vital signs: Oxygen saturation 94% on 2 L nasal cannula; afebrile since 06:00  \n- No new clinical changes or overnight events reported  \n\n**Plan for Next Shift:**  \n1. Monitor urine output hourly  \n2. Schedule repeat chest X-ray for morning  \n3. Continue current antibiotic regimen and oxygen support as tolerated  \n4. Assess for clinical improvement or need for escalation of care  \n\n—\n\n**Additional Notes:**  \n- Patient contact: +1 202-555-0103  \n- Religious preference: Sunni Islam — consider cultural/religious needs in care planning (e.g., prayer times, dietary preferences)  \n\n—  \nEnd of Handover Note",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 299,
+    "total_tokens": 612,
+    "cost": 0.00027754,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00027754,
+      "upstream_inference_prompt_cost": 5.329e-05,
+      "upstream_inference_completions_cost": 0.00022425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

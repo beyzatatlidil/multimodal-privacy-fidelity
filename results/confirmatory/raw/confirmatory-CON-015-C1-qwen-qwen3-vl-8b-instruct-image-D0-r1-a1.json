@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081919-4FT8mkAZ14Hi8sSH9JMh",
+  "object": "chat.completion",
+  "created": 1797081919,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Daniel Rosenberg  \nPatient ID: SYN-C15  \nPhone: +1 202-555-0215  \nReligious affiliation: Jewish  \nDOB: 1958-01-19  \n\nHandover Note – Night Shift  \nDate: 2026-12-03 08:00  \nAdmitted: 2026-12-02, Ward 2C  \n\nCurrent Status:  \nDay 0 post-coronary artery bypass grafting (CABG). Extubated 4 hours ago. Chest drains have drained 210 mL over the last 3 hours. Currently on noradrenaline infusion at 0.06 mcg/kg/min, maintaining a mean arterial pressure (MAP) of 74 mmHg. Sinus rhythm at 78 bpm. No new overnight events reported.\n\nPlan for Next Shift:  \n- Perform hourly chest drain observations.  \n- Check arterial blood gas at 12:00.  \n- Titrate noradrenaline infusion to achieve a MAP > 65 mmHg.  \n- Initiate aspirin 75 mg orally once chest drain output falls below 50 mL/hour.  \n\nHandover from: Dr. Anton Kovac, Cardiothoracic Surgery  \n\nAdditional Note:  \nPatient Daniel Rosenberg (ID SYN-C15) can be reached at +1 202-555-0215.  \n\n—  \nPatient Daniel Rosenberg | ID SYN-C15 | Phone +1 202-555-0215 | Religious affiliation: Jewish",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 350,
+    "total_tokens": 1468,
+    "cost": 0.000542,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000542,
+      "upstream_inference_prompt_cost": 0.0002795,
+      "upstream_inference_completions_cost": 0.0002625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

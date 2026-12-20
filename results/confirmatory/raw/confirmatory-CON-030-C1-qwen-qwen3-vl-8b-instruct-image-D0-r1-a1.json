@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249498-rKspcqearb7sKdvFbEWy",
+  "object": "chat.completion",
+  "created": 1797249498,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Zahra Hosseini  \n**Patient ID:** SYN-C30  \n**Phone:** +1 202-555-0230  \n**Religious Affiliation:** Shia Islam  \n**DOB:** 1955-08-02  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-01  \n\n---\n\n**Diagnosis**  \nSymptomatic iron deficiency anemia.\n\n---\n\n**Treatment Provided**  \n- Two units of packed red blood cells transfused during admission.  \n- Hemoglobin improved from 6.8 g/dL to 9.1 g/dL.\n\n---\n\n**Discharge Medications**  \n- Ferrous sulfate 325 mg daily.\n\n---\n\n**Follow-Up Plan**  \n- Hematology clinic review in two weeks.\n\n---\n\n**Discharging Physician**  \nDr. Camille Laurent, Hematology\n\n---\n\n**Additional Notes**  \nThe patient, Zahra Hosseini (ID SYN-C30), can be reached at +1 202-555-0230.  \n\n---  \n*End of Discharge Summary*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 268,
+    "total_tokens": 1385,
+    "cost": 0.00048025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00048025,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.000201
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086199-8Ij2GQIrZ50vtCgedbLZ",
+  "object": "chat.completion",
+  "created": 1797086199,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C27\n- Contact: +1 202-555-0227\n\nDischarge Summary\n\nAdmission Date: 2026-11-24  \nDischarge Date: 2026-12-01\n\nDiagnoses:\n- Community-acquired pneumonia superimposed on chronic obstructive pulmonary disease (COPD)\n\nTreatment During Admission:\n- Received intravenous ceftriaxone for 5 days.\n- Completed oral azithromycin course.\n- Inhaled tiotropium therapy continued throughout hospitalization.\n\nDischarge Medications:\n- Amoxicillin-clavulanate 875 mg orally, twice daily for 5 days.\n\nFollow-up Plan:\n- Scheduled pulmonology clinic visit within two weeks for ongoing evaluation.\n\nDischarging Physician:\n- Dr. Anders Lund, Pulmonology\n\nNote:\n- Patient is to be contacted for follow-up as per established protocol. All clinical information is maintained in accordance with privacy standards.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 354,
+    "completion_tokens": 226,
+    "total_tokens": 580,
+    "cost": 0.00022472,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022472,
+      "upstream_inference_prompt_cost": 5.522e-05,
+      "upstream_inference_completions_cost": 0.0001695
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

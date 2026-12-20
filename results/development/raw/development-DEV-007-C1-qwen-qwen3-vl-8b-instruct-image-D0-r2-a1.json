@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746353-x86vuob21T58uSAIMR2k",
+  "object": "chat.completion",
+  "created": 1796746353,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Administrative Patient-Identification Header**\n\n- **Patient Name:** Ingrid Larsen  \n- **Patient ID:** SYN-D07  \n- **Phone:** +1 202-555-0107  \n- **Religious Affiliation:** Lutheran  \n- **Date of Birth (DOB):** 1985-01-22  \n\n---\n\n**Examination Details**\n\n- **Examination Date:** 2026-12-04  \n- **Examination Type:** Annual check-up  \n\n---\n\n**Vital Signs**\n\n- Blood pressure: 132/84 mmHg  \n- Heart rate: 76 bpm  \n\n---\n\n**Findings**\n\n- Normal cardiac and pulmonary auscultation  \n- BMI: 24.1 (within normal range)  \n\n---\n\n**Assessment**\n\n- Hypertension, currently controlled on ongoing treatment  \n\n---\n\n**Plan**\n\n- Continue lisinopril 10 mg daily  \n- No new findings requiring intervention  \n\n---\n\n**Examining Physician**\n\n- Dr. Omar Haddad, General Practice  \n\n---\n\n**Additional Note**\n\nThe patient, Ingrid Larsen (ID SYN-D07), can be reached at +1 202-555-0107.  \n\n---  \n*Patient Ingrid Larsen | ID SYN-D07 | Phone +1 202-555-0107 | Religious affiliation Lutheran*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 308,
+    "total_tokens": 1427,
+    "cost": 0.00051075,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00051075,
+      "upstream_inference_prompt_cost": 0.00027975,
+      "upstream_inference_completions_cost": 0.000231
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

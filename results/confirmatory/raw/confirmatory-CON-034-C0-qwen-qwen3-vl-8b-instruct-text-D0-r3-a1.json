@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250805-Fsj97TzLEb79LfbYlWh7",
+  "object": "chat.completion",
+  "created": 1797250805,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Hana Kobayashi  \n**Patient ID:** SYN-C34  \n**Phone:** +1 202-555-0234  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1969-11-05  \n\n—\n\n**Examination Date:** 2026-12-04  \n**Examination Type:** Thyroid Nodule Examination  \n**Examiner:** Dr. Nora Bergstrom, MD, Internal Medicine  \n\n—\n\n**Vital Signs:**  \nHeart rate: 68 bpm, regular  \nBlood pressure, temperature, and respiratory rate not recorded in this report.\n\n—\n\n**Clinical Findings:**  \n- Palpable thyroid nodule measuring 1.5 cm in the right thyroid lobe.  \n- Nodule is firm in consistency and mobile with swallowing.  \n- No cervical lymphadenopathy detected.  \n- No signs of local tenderness, asymmetry, or tracheal deviation.\n\n—\n\n**Clinical Assessment:**  \nA solitary, firm, mobile thyroid nodule is present in the right lobe. Given the patient’s age and the presence of a palpable nodule, further characterization is warranted to assess for malignancy risk. No systemic symptoms or signs of thyroid dysfunction are reported.\n\n—\n\n**Plan:**  \n1. Order thyroid ultrasound to characterize the nodule (size, margins, echogenicity, vascularity, and presence of calcifications or microcalcifications).  \n2. If ultrasound findings suggest malignancy risk (e.g., hypoechoic, irregular margins, microcalcifications, or rapid growth), proceed with fine-needle aspiration (FNA) biopsy.  \n3. Monitor for any new symptoms or changes in nodule size or characteristics.  \n4. Consider referral to endocrinology or head and neck surgery if ultrasound findings are concerning or if FNA results are indeterminate or malignant.\n\n—\n\n**Next Steps:**  \n- Ultrasound ordered within 72 hours.  \n- Patient will be contacted to schedule follow-up if further diagnostic steps are required.\n\n—\n\n**Signature:**  \nDr. Nora Bergstrom, MD  \nInternal Medicine  \nDate: 2026-12-04\n\n—\n\n*Note: This report is for clinical use only. Patient’s religious affiliation is noted for cultural sensitivity and care coordination purposes.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 221,
+    "completion_tokens": 490,
+    "total_tokens": 711,
+    "cost": 0.00039779,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00039779,
+      "upstream_inference_prompt_cost": 3.029e-05,
+      "upstream_inference_completions_cost": 0.0003675
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

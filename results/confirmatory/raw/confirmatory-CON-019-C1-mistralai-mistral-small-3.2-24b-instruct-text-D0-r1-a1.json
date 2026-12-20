@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083249-FbIWb6uAduXMOLRUiHuq",
+  "object": "chat.completion",
+  "created": 1797083249,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-06 20:00\n**Admitted:** 2026-12-05, Ward 9A\n\n---\n\n### **Administrative Details**\n**Patient Name:** Brigid O'Sullivan\n**Patient ID:** SYN-C19\n**Phone:** +1 202-555-0219\n**Religious Affiliation:** Catholic\n**DOB:** 1947-08-30\n\n---\n\n### **Clinical Summary**\n- **Current Status:** Hyperactive delirium (Day 2 of UTI treatment). Agitation managed with verbal de-escalation. 4AT score 6 at 06:00.\n- **Overnight Events:** No new incidents.\n- **Current Treatment:**\n  - IV fluids at 80 mL/hour.\n  - One-to-one observation ongoing.\n\n---\n\n### **Plan for Next Shift**\n1. **Monitoring:**\n   - Continue one-to-one observation.\n   - Repeat 4AT at 12:00.\n2. **Management:**\n   - Encourage oral intake at meals.\n   - Avoid benzodiazepines unless agitation poses a safety risk.\n3. **Communication:**\n   - Contact patient’s family if agitation worsens.\n\n**Handover From:** Dr. Roisin Byrne, Geriatric Medicine\n\n**Additional Note:** Patient’s contact number: +1 202-555-0219.\n\n---\n**Patient Brigid O'Sullivan | ID SYN-C19 | Phone +1 202-555-0219 | Religious Affiliation: Catholic**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 350,
+    "completion_tokens": 369,
+    "total_tokens": 719,
+    "cost": 0.00010005,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00010005,
+      "upstream_inference_prompt_cost": 2.625e-05,
+      "upstream_inference_completions_cost": 7.38e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

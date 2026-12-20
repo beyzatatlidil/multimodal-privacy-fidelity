@@ -1,0 +1,14 @@
+GREENFIELD MEMORIAL HOSPITAL
+Patient Handover Note - Night Shift
+
+Patient Name: Daniel K. Whitfield
+Patient ID: MR-77304
+Phone: +1 (555) 019-4426
+
+Admitted: 13 March 2026, Ward 4B
+Reason for admission: community-acquired pneumonia, right lower lobe.
+Overnight events: febrile to 38.6 C at 02:00, managed with paracetamol; oxygen saturations stable at 94% on 2L nasal cannula.
+Medications: IV ceftriaxone 2 g once daily; azithromycin 500 mg once daily.
+Plan for day team: repeat chest radiograph; review blood cultures; consider step-down to oral antibiotics if afebrile for 24 hours.
+
+Religious affiliation: Jewish

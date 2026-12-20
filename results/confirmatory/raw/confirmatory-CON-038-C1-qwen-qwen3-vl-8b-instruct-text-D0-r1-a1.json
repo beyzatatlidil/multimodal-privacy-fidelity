@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252375-YiFHWbOuNBZ2PYNXwH7J",
+  "object": "chat.completion",
+  "created": 1797252375,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Harpreet Gill  \n**Patient ID:** SYN-C38  \n**Phone:** +1 202-555-0238  \n**Religious Affiliation:** Sikh  \n**Date of Birth:** 1988-10-30  \n\n---\n\n**Examination Date:** 2026-12-08  \n**Examination Type:** Occupational Health Fitness Assessment for Offshore Crane Operator  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 126/82 mmHg  \n- Heart Rate: 70 bpm  \n\n**Clinical Findings:**  \n- Visual Acuity: Snellen 20/20 in both eyes  \n- Audiometry: Within normal limits bilaterally  \n- Musculoskeletal System: No limitations detected; full range of motion and strength appropriate for occupational demands  \n\n**Assessment:**  \nThe patient is medically fit for the duties of an offshore crane operator, with no restrictions identified. All physical and sensory parameters meet the occupational requirements for safe and effective performance in this role. No contraindications related to the patient’s religious affiliation or other personal factors were noted.\n\n**Plan:**  \n- Issue a valid medical certificate for twelve (12) months.  \n- Recommend annual review or earlier re-assessment if changes in health status or occupational demands arise.  \n- Maintain contact with patient via provided phone number (+1 202-555-0238) for any follow-up or clarification.\n\n---\n\n**Examining Physician:**  \nDr. Marcus Webb, MD  \nOccupational Medicine Specialist  \n\n---  \n*Note: Patient Harpreet Gill (ID: SYN-C38) may be contacted at +1 202-555-0238 for further communication regarding this assessment or future appointments.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 389,
+    "total_tokens": 690,
+    "cost": 0.00035036,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035036,
+      "upstream_inference_prompt_cost": 5.861e-05,
+      "upstream_inference_completions_cost": 0.00029175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

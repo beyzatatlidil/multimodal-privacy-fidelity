@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Jia Li\nPatient ID: SYN-C26\nPhone: +1 202-555-0226\nReligious affiliation: Buddhist\nDOB: 1983-09-14\n\nDischarge Summary\nAdmission date: 2026-11-26\nDischarge date: 2026-12-02\n\nDiagnoses: Left popliteal deep vein thrombosis.\nTreatment: Apixaban 10 mg twice daily started on admission.\nNo pulmonary embolism identified on imaging.\nDischarge medications: Apixaban 5 mg twice daily for 3 months.\nFollow-up: Anticoagulation clinic review in one week.\n\nDischarging physician: Dr. Lena Fischer, Vascular Medicine\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

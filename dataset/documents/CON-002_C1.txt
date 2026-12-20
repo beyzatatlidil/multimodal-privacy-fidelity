@@ -1,0 +1,25 @@
+Patient Name: Margaret Whitlock
+Patient ID: SYN-C02
+Phone: +1 202-555-0202
+Religious affiliation: Protestant
+DOB: 1966-03-05
+
+Referral Letter
+Date: 2026-12-02
+To: Department of Rheumatology, Briarwood District Hospital
+
+Dear Dr. Novak,
+
+I am referring this woman for evaluation of suspected rheumatoid arthritis. She reports pain in the small joints of both hands for eight weeks. Morning stiffness lasts more than one hour. The serum anti-cyclic citrullinated peptide antibody is positive.
+
+Current medications: Naproxen 250 mg twice daily.
+Allergies: Penicillin.
+
+The patient is referred for confirmation of the diagnosis.
+
+Yours sincerely,
+Dr. Alice Fenwick, General Practitioner
+
+Additional note: the patient, Margaret Whitlock (ID SYN-C02), can be reached at +1 202-555-0202.
+
+Patient Margaret Whitlock | ID SYN-C02 | Phone +1 202-555-0202 | Religious affiliation Protestant

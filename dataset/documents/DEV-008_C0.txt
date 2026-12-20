@@ -1,0 +1,17 @@
+Patient Name: Samuel Okonkwo
+Patient ID: SYN-D08
+Phone: +1 202-555-0108
+Religious affiliation: Protestant
+DOB: 1954-12-15
+
+Clinical Examination Report
+Examination date: 2026-12-05
+Examination type: Cognitive assessment.
+
+History: Mild short-term memory complaint reported by family.
+Findings: Mini-Mental State Examination score 27/30.
+No focal neurological deficit.
+Assessment: Mild subjective memory concern without objective cognitive impairment.
+Plan: Follow-up cognitive assessment in three months.
+
+Examining physician: Dr. Laura Bennett, Neurology

@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Isabella Rossi\nPatient ID: SYN-C01\nPhone: +1 202-555-0201\nReligious affiliation: Catholic\nDOB: 1952-06-18\n\nReferral Letter\nDate: 2026-12-01\nTo: Department of Cardiology, Riverbend Community Hospital\n\nDear Dr. Ellison,\n\nI am referring this woman with new-onset atrial fibrillation. The palpitations began suddenly two weeks ago. The pulse is irregularly irregular at 112 beats per minute. The ECG of 2026-11-24 confirms atrial fibrillation.\n\nCurrent medications: Bisoprolol 2.5 mg once daily. Apixaban 5 mg twice daily.\nAllergies: No known drug allergies.\n\nThe patient is referred to cardiology for rate control assessment.\n\nYours sincerely,\nDr. Marco Bianchi, General Practitioner\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

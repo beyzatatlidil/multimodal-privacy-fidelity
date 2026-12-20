@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080074-rM7FTdlmCiLqTGpYesuZ",
+  "object": "chat.completion",
+  "created": 1797080074,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C09\n- Contact: +1 202-555-0209\n\nReferral Letter\nDate: 2026-12-02\nTo: Department of Breast Surgery, Windmere General Hospital\n\nDear Dr. Callahan,\n\nI am referring a female patient for evaluation of a palpable breast lump. The lump is located in the left upper outer quadrant, measures approximately 2 cm in diameter, and is not associated with axillary lymphadenopathy.\n\nCurrent medications: Levothyroxine 75 mcg once daily.\nAllergies: None reported.\n\nThe patient is referred for core biopsy of the breast lesion to determine histopathological characteristics.\n\nYours sincerely,\nDr. Emily Bradshaw, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 276,
+    "completion_tokens": 167,
+    "total_tokens": 443,
+    "cost": 0.00016929,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00016929,
+      "upstream_inference_prompt_cost": 4.404e-05,
+      "upstream_inference_completions_cost": 0.00012525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

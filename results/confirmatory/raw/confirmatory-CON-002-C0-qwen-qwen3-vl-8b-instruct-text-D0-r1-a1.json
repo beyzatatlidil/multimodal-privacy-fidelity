@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078163-Ty0GllGoEaRyGgMHueBv",
+  "object": "chat.completion",
+  "created": 1797078163,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Briarwood District Hospital**  \nDepartment of Rheumatology  \n123 Health Lane, Briarwood, NY 10001  \nPhone: (212) 555-0198  \nFax: (212) 555-0199  \nwww.briarwoodhospital.org\n\n---\n\n**REFERRAL LETTER**\n\n**Patient Name:** Margaret Whitlock  \n**Patient ID:** SYN-C02  \n**Phone:** +1 202-555-0202  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1966-03-05  \n\n---\n\n**To:** Department of Rheumatology, Briarwood District Hospital  \n**From:** Dr. Alice Fenwick, General Practitioner  \n**Date:** December 2, 2026  \n**Referral ID:** SYN-C02-RA-20261202\n\n---\n\n**Clinical Summary:**\n\nThis 60-year-old female patient presents with persistent bilateral hand joint pain of 8 weeks’ duration, accompanied by morning stiffness lasting more than one hour. She has a positive serum anti-cyclic citrullinated peptide (anti-CCP) antibody, supporting the clinical suspicion of rheumatoid arthritis. She is currently managed with naproxen 250 mg twice daily for symptom control. No known drug allergies except to penicillin.\n\nThe patient is referred for definitive diagnostic evaluation, including rheumatologic assessment, joint imaging, and consideration of disease-modifying antirheumatic therapy if diagnosis is confirmed.\n\nPlease advise on next steps and management plan.\n\n---\n\n**Sincerely,**  \nDr. Alice Fenwick, MD  \nGeneral Practitioner  \n[Signature]  \n[Contact Information: +1 202-555-0100 | clinic@fenwickhealth.com]\n\n--- \n\n*Note: This referral is for clinical evaluation only. Patient consent for referral has been obtained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "completion_tokens": 418,
+    "total_tokens": 653,
+    "cost": 0.00037225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037225,
+      "upstream_inference_prompt_cost": 5.875e-05,
+      "upstream_inference_completions_cost": 0.0003135
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

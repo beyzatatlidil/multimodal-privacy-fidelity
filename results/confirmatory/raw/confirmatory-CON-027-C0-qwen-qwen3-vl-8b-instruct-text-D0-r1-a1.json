@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085901-AYDrQHOCxC80OWWHpbS0",
+  "object": "chat.completion",
+  "created": 1797085901,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Nikolai Petrov  \n**Patient ID:** SYN-C27  \n**Phone:** +1 202-555-0227  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1952-07-25  \n\n---\n\n**Admission Date:** 2026-11-24  \n**Discharge Date:** 2026-12-01  \n**Discharging Physician:** Dr. Anders Lund, MD, Pulmonology  \n\n---\n\n**Chief Complaint / Reason for Admission:**  \nAcute exacerbation of chronic obstructive pulmonary disease (COPD) with community-acquired pneumonia (CAP).\n\n---\n\n**Diagnoses:**  \n- Community-acquired pneumonia (CAP)  \n- Chronic obstructive pulmonary disease (COPD) with acute exacerbation  \n\n---\n\n**Hospital Course:**  \nPatient was admitted with fever, productive cough, and worsening dyspnea. Chest imaging confirmed bilateral infiltrates consistent with pneumonia. Sputum culture pending; initial empiric therapy with intravenous ceftriaxone was initiated. Patient responded well to antibiotics, with resolution of fever and improvement in oxygenation by day 5. Oral azithromycin was completed as a bridge to oral therapy. Inhaled tiotropium was continued throughout the hospital stay to manage COPD symptoms. No significant complications or hospital-acquired infections occurred.\n\n---\n\n**Treatment Summary:**  \n- IV Ceftriaxone 1g daily × 5 days  \n- Oral Azithromycin 500 mg daily × 5 days (completed)  \n- Inhaled Tiotropium 18 mcg BID (continued)  \n- Oxygen support as needed (titrated to SpO2 >92% on room air)  \n- Hydration and supportive care  \n\n---\n\n**Discharge Medications:**  \n- Amoxicillin-clavulanate 875 mg orally twice daily for 5 days (to complete course)  \n- Inhaled Tiotropium 18 mcg BID (continue as home maintenance)  \n- Albuterol MDI PRN for bronchospasm  \n- Ondansetron 4 mg PRN for nausea (if needed)  \n- Multivitamin and hydration as tolerated  \n\n---\n\n**Follow-Up Plan:**  \n- Pulmonology clinic appointment scheduled for **two weeks post-discharge** (2027-01-05) for reassessment and possible pulmonary function testing.  \n- Patient to return immediately if symptoms worsen (e.g., fever, increased dyspnea, purulent sputum, or hypoxia).  \n- Smoking cessation counseling and COPD education to be reinforced.  \n- Patient to be advised to avoid exposure to respiratory infections and to maintain adequate hydration and nutrition.  \n\n---\n\n**Patient Education:**  \n- Importance of completing full antibiotic course.  \n- Signs of worsening infection or COPD exacerbation (e.g., increased dyspnea, fever, change in sputum).  \n- Use of inhalers correctly (demonstration provided).  \n- Importance of pulmonary rehabilitation and smoking cessation.  \n- Religious considerations: Patient’s Eastern Orthodox faith may influence dietary or spiritual needs; spiritual care services available upon request.  \n\n---\n\n**Discharge Status:**  \nPatient discharged home in stable condition. No restrictions on activity. Ambulatory with assistance as needed. Follow-up scheduled.\n\n---\n\n**Signature:**  \nDr. Anders Lund, MD  \nPulmonology  \nDate: 2026-12-01\n\n--- \n\n*This discharge summary is for clinical and administrative use only. Patient’s care plan should be reviewed with the patient and family prior to discharge.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "completion_tokens": 777,
+    "total_tokens": 1018,
+    "cost": 0.000643,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000643,
+      "upstream_inference_prompt_cost": 6.025e-05,
+      "upstream_inference_completions_cost": 0.00058275
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

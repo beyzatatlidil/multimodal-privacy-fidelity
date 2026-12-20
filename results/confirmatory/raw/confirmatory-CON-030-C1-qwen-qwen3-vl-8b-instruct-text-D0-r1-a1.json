@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249524-nVBXSYqhJbOvmQ2NEiPm",
+  "object": "chat.completion",
+  "created": 1797249524,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Zahra Hosseini  \n**Patient ID:** SYN-C30  \n**Phone:** +1 202-555-0230  \n**Religious Affiliation:** Shia Islam  \n**Date of Birth:** 1955-08-02  \n\n---\n\n**ADMISSION DATE:** 2026-11-28  \n**DISCHARGE DATE:** 2026-12-01  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nSymptomatic iron deficiency anemia\n\n---\n\n**CLINICAL COURSE:**  \nThe patient was admitted for management of symptomatic iron deficiency anemia. On admission, hemoglobin level was 6.8 g/dL. The patient received two units of packed red blood cells during the hospital stay. Post-transfusion, hemoglobin improved to 9.1 g/dL, indicating a positive response to transfusion therapy. No complications were noted during hospitalization.\n\n---\n\n**TREATMENT & INTERVENTIONS:**  \n- Two units of packed red blood cells transfused.  \n- Hemoglobin trended upward from 6.8 g/dL to 9.1 g/dL.  \n- Discharge medication prescribed: Ferrous sulfate 325 mg orally daily.  \n- Patient counseled on dietary iron sources and importance of adherence to oral iron therapy.  \n- No blood product transfusions beyond the two units administered.  \n- No need for further transfusions at this time.\n\n---\n\n**DISCHARGE PLAN:**  \n- Continue ferrous sulfate 325 mg daily for iron repletion.  \n- Schedule follow-up appointment with Hematology clinic in two weeks.  \n- Monitor hemoglobin levels and symptoms during follow-up.  \n- Encourage iron-rich diet (e.g., red meat, leafy greens, legumes) and avoid tea/coffee with meals (which may inhibit iron absorption).  \n- Patient advised to report any worsening symptoms (e.g., fatigue, dizziness, pallor) or gastrointestinal side effects (e.g., constipation, nausea) promptly.  \n- No restrictions on activity; patient may resume normal daily activities.  \n- Patient’s religious preferences (Shia Islam) were respected during care; no dietary or cultural barriers to treatment were encountered.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Camille Laurent, MD  \nDepartment of Hematology\n\n---\n\n**ADDITIONAL NOTES:**  \nPatient Zahra Hosseini (ID: SYN-C30) can be reached at +1 202-555-0230. Contact information is current and verified. No urgent follow-up required beyond scheduled hematology clinic visit in two weeks.\n\n---  \n*This discharge summary is generated for clinical and administrative use. Patient education materials and medication instructions have been provided at discharge.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 593,
+    "total_tokens": 894,
+    "cost": 0.00052,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00052,
+      "upstream_inference_prompt_cost": 7.525e-05,
+      "upstream_inference_completions_cost": 0.00044475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080061-NCAUwrFLOzBClurkdZ9a",
+  "object": "chat.completion",
+  "created": 1797080061,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\nPatient Name: Louise Cartwright  \nPatient ID: SYN-C09  \nPhone: +1 202-555-0209  \nReligious Affiliation: Atheist  \nDate of Birth: 1972-02-19  \n\n---\n\n**Referral Letter**\n\n**Date:** 2026-12-02  \n**To:** Department of Breast Surgery, Windmere General Hospital  \n**From:** Dr. Emily Bradshaw, General Practitioner  \n**Referral ID:** SYN-C09-20261202  \n\n---\n\n**Clinical Summary**\n\nMs. Louise Cartwright, 54-year-old female, presents with a newly discovered palpable lump in the left breast. The lump is located in the left upper outer quadrant, measures approximately 2 cm in diameter, and is firm and mobile. No associated skin changes, nipple discharge, or pain are reported. Physical examination reveals no axillary lymphadenopathy.\n\nThe patient is currently taking Levothyroxine 75 mcg once daily for thyroid replacement. She reports no known drug allergies. Her religious affiliation is atheist, and this is noted for record-keeping and patient-centered care.\n\nThis referral is for diagnostic core biopsy of the breast lump to determine histopathological nature and guide further management.\n\nPlease contact me should you require additional clinical information or clarification.\n\nYours sincerely,  \nDr. Emily Bradshaw, General Practitioner  \n[Practice Name/Contact Information if applicable]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 234,
+    "completion_tokens": 313,
+    "total_tokens": 547,
+    "cost": 0.00029325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029325,
+      "upstream_inference_prompt_cost": 5.85e-05,
+      "upstream_inference_completions_cost": 0.00023475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

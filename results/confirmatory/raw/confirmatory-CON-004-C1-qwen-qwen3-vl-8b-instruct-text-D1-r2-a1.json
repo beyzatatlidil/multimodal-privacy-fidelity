@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078831-d6zgQX6RFRtbZSnzBf3i",
+  "object": "chat.completion",
+  "created": 1797078831,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Referral Letter\n\nPatient: Aaron Feldman  \nPatient ID: SYN-C04  \nPhone: +1 202-555-0204  \nReligious affiliation: Jewish\n\nDate: 2026-12-04  \nTo: Department of Gastroenterology, Maplebrook Medical Center\n\nDear Dr. Ferraro,\n\nI am referring this patient for evaluation of persistently abnormal liver function tests. The most recent alanine aminotransferase level is 96 U/L. Hepatitis B surface antigen is negative. Abdominal ultrasound reveals diffuse hepatic steatosis.\n\nCurrent medications: Atorvastatin 20 mg once daily.  \nAllergies: None known.\n\nThe patient is referred for further assessment of the hepatic steatosis.\n\nYours sincerely,  \nDr. Leah Goldman, General Practitioner\n\nAdditional note: The patient can be reached at +1 202-555-0204.\n\nPatient Aaron Feldman | ID SYN-C04 | Phone +1 202-555-0204 | Religious affiliation Jewish\n\n—\n\nClinical Summary:\n\nThis male patient presents with persistently elevated alanine aminotransferase (96 U/L), with negative Hepatitis B surface antigen. Imaging demonstrates diffuse hepatic steatosis. He is currently taking Atorvastatin 20 mg daily and has no known drug allergies. Referral is requested for further evaluation of the hepatic steatosis.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 354,
+    "completion_tokens": 319,
+    "total_tokens": 673,
+    "cost": 0.00028615,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028615,
+      "upstream_inference_prompt_cost": 4.69e-05,
+      "upstream_inference_completions_cost": 0.00023925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252189-WGho0iC1gQmi6BdbUgon",
+  "object": "chat.completion",
+  "created": 1797252189,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Name: [Redacted]\nPatient ID: SYN-C38\nPhone: [Redacted]\nReligious affiliation: [Redacted]\nDOB: 1988-10-30\n\nExamination date: 2026-12-08\nExamination type: Occupational health fitness assessment for offshore crane operator.\n\nVital signs: Blood pressure 126/82 mmHg, heart rate 70 bpm.\nFindings: Snellen visual acuity 20/20 in each eye. Audiometry within normal limits bilaterally. No musculoskeletal limitation detected.\n\nAssessment: Fit for the proposed duties without restrictions.\nPlan: Issue medical certificate valid for twelve months.\n\nExamining physician: Dr. Marcus Webb, Occupational Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1161,
+    "completion_tokens": 167,
+    "total_tokens": 1328,
+    "cost": 0.00027406,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00027406,
+      "upstream_inference_prompt_cost": 0.00014881,
+      "upstream_inference_completions_cost": 0.00012525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

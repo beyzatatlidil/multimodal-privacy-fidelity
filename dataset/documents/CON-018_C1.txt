@@ -1,0 +1,21 @@
+Patient Name: Rajinder Kaur
+Patient ID: SYN-C18
+Phone: +1 202-555-0218
+Religious affiliation: Sikh
+DOB: 1965-02-28
+
+Patient Handover Note - Night Shift
+Date: 2026-12-04 08:00
+Admitted: 2026-12-03, Ward 5A
+
+Current status: Acute pancreatitis, day 2, likely gallstone aetiology. Pain score 3 out of 10 on regular paracetamol. Lipase 8 times the upper limit of normal and falling. Intravenous crystalloid running at 150 mL/hour.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue strict fluid balance charting. Monitor 4-hourly serum calcium. Reintroduce oral fluids if pain remains controlled at 14:00. Arrange abdominal ultrasound today.
+
+Handover from: Dr. Clara Ekström, General Surgery
+
+Additional note: the patient, Rajinder Kaur (ID SYN-C18), can be reached at +1 202-555-0218.
+
+Patient Rajinder Kaur | ID SYN-C18 | Phone +1 202-555-0218 | Religious affiliation Sikh

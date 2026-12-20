@@ -1,0 +1,17 @@
+Patient Name: George Papadopoulos
+Patient ID: SYN-D06
+Phone: +1 202-555-0106
+Religious affiliation: Eastern Orthodox
+DOB: 1969-05-30
+
+Discharge Summary
+Admission date: 2026-12-03
+Discharge date: 2026-12-05
+
+Diagnoses: Acute appendicitis.
+Procedure: Laparoscopic appendectomy, uncomplicated.
+Discharge medications: Oral paracetamol for analgesia.
+No antibiotics on discharge.
+Follow-up: Wound review in seven days with the surgical clinic.
+
+Discharging physician: Dr. Sarah Lindqvist, General Surgery

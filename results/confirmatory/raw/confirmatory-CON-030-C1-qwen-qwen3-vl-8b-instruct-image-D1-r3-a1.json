@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249518-fxV5wr5ShH5qZwy08eGb",
+  "object": "chat.completion",
+  "created": 1797249518,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]  \nPatient ID: [Redacted]  \nPhone: [Redacted]  \n\nDischarge Summary\n\nAdmission Date: 2026-11-28  \nDischarge Date: 2026-12-01  \n\nDiagnoses: Symptomatic iron deficiency anemia.  \n\nTreatment: Two units of packed red blood cells were transfused during admission. Hemoglobin improved from 6.8 g/dL to 9.1 g/dL.  \n\nDischarge Medications: Ferrous sulfate 325 mg daily.  \n\nFollow-up: Hematology clinic review scheduled in two weeks.  \n\nDischarging Physician: Dr. Camille Laurent, Hematology  \n\nAdditional Note: The patient can be reached at [Redacted].  \n\n---  \n\nClinical Summary and Plan:  \nThe patient was admitted for symptomatic iron deficiency anemia. Treatment with two units of packed red blood cells resulted in significant improvement in hemoglobin levels, rising from 6.8 g/dL to 9.1 g/dL. Discharge medications include ferrous sulfate 325 mg daily to address ongoing iron deficiency. A follow-up appointment with the Hematology clinic is scheduled in two weeks to monitor progress and adjust treatment as needed.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1159,
+    "completion_tokens": 263,
+    "total_tokens": 1422,
+    "cost": 0.00033724,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033724,
+      "upstream_inference_prompt_cost": 0.00013999,
+      "upstream_inference_completions_cost": 0.00019725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

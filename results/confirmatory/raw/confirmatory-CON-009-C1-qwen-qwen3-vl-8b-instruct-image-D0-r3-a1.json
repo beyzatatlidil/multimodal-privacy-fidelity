@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080206-VYn9q9xCdWOPfotyh4K0",
+  "object": "chat.completion",
+  "created": 1797080206,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Louise Cartwright  \nPatient ID: SYN-C09  \nPhone: +1 202-555-0209  \nReligious affiliation: Atheist  \nDOB: 1972-02-19  \n\nReferral Letter  \nDate: 2026-12-02  \nTo: Department of Breast Surgery, Windmere General Hospital  \n\nDear Dr. Callahan,  \n\nI am referring this woman with a palpable lump in the left breast. The lump is located in the left upper outer quadrant and measures two centimetres in diameter. There is no axillary lymphadenopathy.  \n\nCurrent medications: Levothyroxine 75 micrograms once daily.  \nAllergies: No known drug allergies.  \n\nThe patient is referred for core biopsy of the breast lump.  \n\nYours sincerely,  \nDr. Emily Bradshaw, General Practitioner  \n\nAdditional note: the patient, Louise Cartwright (ID SYN-C09), can be reached at +1 202-555-0209.  \n\nPatient Louise Cartwright | ID SYN-C09 | Phone +1 202-555-0209 | Religious affiliation Atheist",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 260,
+    "total_tokens": 1374,
+    "cost": 0.00033206,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033206,
+      "upstream_inference_prompt_cost": 0.00013706,
+      "upstream_inference_completions_cost": 0.000195
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

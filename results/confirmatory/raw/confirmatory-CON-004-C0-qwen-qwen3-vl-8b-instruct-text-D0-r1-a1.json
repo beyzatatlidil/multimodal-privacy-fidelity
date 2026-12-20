@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078688-6Hih0nEZQFtuMVZcnhVl",
+  "object": "chat.completion",
+  "created": 1797078688,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**MAPLEBROOK MEDICAL CENTER**  \nDepartment of Gastroenterology  \n123 Health Lane, Maplebrook, NY 10001  \nPhone: (212) 555-0198 | Fax: (212) 555-0199  \nwww.maplebrookmc.org\n\n---\n\n**REFERRAL LETTER**\n\n**Patient Name:** Aaron Feldman  \n**Patient ID:** SYN-C04  \n**Phone:** +1 202-555-0204  \n**Religious Affiliation:** Jewish  \n**Date of Birth:** 1974-01-30  \n\n---\n\n**To:** Department of Gastroenterology, Maplebrook Medical Center  \n**From:** Dr. Leah Goldman, General Practitioner  \n**Date:** December 4, 2026  \n**Referral ID:** SYN-C04-REF-20261204\n\n---\n\n**Subject: Referral for Evaluation of Hepatic Steatosis and Persistently Abnormal Liver Function Tests**\n\nDear Dr. Ferraro,\n\nI am referring Mr. Aaron Feldman (Patient ID: SYN-C04) for further evaluation of persistently abnormal liver function tests and confirmed hepatic steatosis.\n\n**Clinical Summary:**\n\nMr. Feldman, a 52-year-old male, presents with recurrent elevations in liver enzymes. His most recent alanine aminotransferase (ALT) level is 96 U/L (reference range: 7–56 U/L). Hepatitis B surface antigen (HBsAg) is negative, ruling out acute or chronic hepatitis B as a cause. Abdominal ultrasound performed in October 2026 confirmed diffuse hepatic steatosis.\n\nHe is currently taking Atorvastatin 20 mg daily for lipid management. He reports no known drug allergies. His medical history is otherwise unremarkable, with no history of alcohol use or significant metabolic disease. He is Jewish and adheres to dietary and lifestyle practices consistent with his faith.\n\n**Reason for Referral:**\n\nTo determine the etiology of persistent liver enzyme abnormalities and to evaluate the significance of hepatic steatosis. Further workup may include liver function panel, lipid profile, fasting glucose, HbA1c, viral hepatitis serologies (including HCV and autoimmune markers), and potentially imaging or biopsy if indicated.\n\n**Requested Services:**\n\n- Comprehensive liver evaluation  \n- Assessment of metabolic contributors to steatosis  \n- Consideration of non-alcoholic fatty liver disease (NAFLD) or metabolic syndrome  \n- Referral for nutritional counseling or weight management if appropriate\n\nPlease contact me at +1 202-555-0204 or via email if further information is needed.\n\nThank you for your prompt attention to this referral.\n\nYours sincerely,  \n**Dr. Leah Goldman, MD**  \nGeneral Practitioner  \n[Your Clinic Name]  \n+1 202-555-0204  \nleah.goldman@clinic.com\n\n--- \n\n*Note: This referral is for clinical purposes only. Patient consent for referral and treatment is assumed per institutional protocol.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 668,
+    "total_tokens": 912,
+    "cost": 0.000562,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000562,
+      "upstream_inference_prompt_cost": 6.1e-05,
+      "upstream_inference_completions_cost": 0.000501
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

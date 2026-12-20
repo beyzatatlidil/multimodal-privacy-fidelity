@@ -1,0 +1,21 @@
+Patient Name: Ruth Goldberg
+Patient ID: SYN-C22
+Phone: +1 202-555-0222
+Religious affiliation: Jewish
+DOB: 1971-06-30
+
+Discharge Summary
+Admission date: 2026-11-30
+Discharge date: 2026-12-03
+
+Diagnoses: Acute calculous cholecystitis.
+Procedure: Laparoscopic cholecystectomy performed on 2026-11-30.
+Treatment: Intravenous antibiotics prior to surgery.
+Discharge medications: Acetaminophen 1 g every 6 hours as needed for pain.
+Follow-up: Surgical clinic review in two weeks.
+
+Discharging physician: Dr. Isabel Romero, General Surgery
+
+Additional note: the patient, Ruth Goldberg (ID SYN-C22), can be reached at +1 202-555-0222.
+
+Patient Ruth Goldberg | ID SYN-C22 | Phone +1 202-555-0222 | Religious affiliation Jewish

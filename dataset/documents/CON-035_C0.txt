@@ -1,0 +1,16 @@
+Patient Name: Mateo Rossi
+Patient ID: SYN-C35
+Phone: +1 202-555-0235
+Religious affiliation: Atheist
+DOB: 1994-09-27
+
+Clinical Examination Report
+Examination date: 2026-12-05
+Examination type: Pre-marathon athletic clearance evaluation.
+
+Vital signs: Blood pressure 118/72 mmHg, heart rate 54 bpm at rest.
+Findings: Resting electrocardiogram shows sinus bradycardia without ischemic changes. Cardiorespiratory auscultation unremarkable.
+Assessment: No cardiac contraindication to endurance exercise.
+Plan: Clear for marathon participation. Advise adequate hydration during the event.
+
+Examining physician: Dr. Carla Mendes, Sports Medicine

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080728-WR1oWmiRviYDpcrQxKqS",
+  "object": "chat.completion",
+  "created": 1797080728,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\nReligious affiliation: [Redacted]\nDOB: 1952-04-18\n\nPatient Handover Note - Night Shift\nDate: 2026-12-07 08:00\nAdmitted: 2026-12-06, Ward 3A\n\nCurrent status: Acute ischemic stroke, 6 hours after intravenous alteplase. NIHSS 4 with residual mild right arm weakness. Blood pressure 138/84 on no antihypertensive. Blood glucose 7.2 mmol/L.\n\nOvernight events: none new.\n\nTasks for next shift: Repeat NIHSS at 10:00. Continue neurological checks every 2 hours. Hold aspirin until CT brain at 24 hours.\n\nHandover from: Dr. Elif Kaya, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 204,
+    "total_tokens": 1364,
+    "cost": 0.00030156,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030156,
+      "upstream_inference_prompt_cost": 0.00014856,
+      "upstream_inference_completions_cost": 0.000153
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

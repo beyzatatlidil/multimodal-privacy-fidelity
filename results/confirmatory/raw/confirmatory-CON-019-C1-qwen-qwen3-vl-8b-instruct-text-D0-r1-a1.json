@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083328-TMA6yjd93jLt4oJAnbTK",
+  "object": "chat.completion",
+  "created": 1797083328,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Brigid O'Sullivan  \nPatient ID: SYN-C19  \nPhone: +1 202-555-0219  \nReligious affiliation: Catholic  \nDOB: 1947-08-30  \n\n—\n\n**Handover Note – Night to Day Shift**  \nDate: 2026-12-06 08:00  \nAdmitted: 2026-12-05, Ward 9A  \nHandover from: Dr. Roisin Byrne, Geriatric Medicine  \n\n—\n\n**Clinical Summary:**  \nBrigid O’Sullivan is day 2 post-admission for urinary tract infection (UTI) and is currently experiencing hyperactive delirium. Agitation has responded to verbal de-escalation; no new events overnight. 4AT score was 6 at 06:00, indicating moderate delirium. Intravenous fluids are running at 80 mL/hour. No recent falls or safety incidents reported.\n\n**Plan for Next Shift:**  \n- Continue one-to-one observation for agitation and safety.  \n- Repeat 4AT assessment at 12:00.  \n- Encourage oral intake during meals; monitor hydration and nutrition.  \n- Avoid benzodiazepines unless there is an imminent safety risk (e.g., aggression or self-harm).  \n- Maintain communication with family or spiritual support (Catholic affiliation noted).  \n- Document all agitation episodes, interventions, and response.\n\n—\n\n**Contact:**  \nBrigid O’Sullivan (ID: SYN-C19) can be reached at +1 202-555-0219.  \nReligious support may be requested as needed.  \n\n—  \nEnd of Handover Note",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 371,
+    "total_tokens": 717,
+    "cost": 0.00036475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036475,
+      "upstream_inference_prompt_cost": 8.65e-05,
+      "upstream_inference_completions_cost": 0.00027825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250658-OHVhKeOWYFd6y9kSKLRq",
+  "object": "chat.completion",
+  "created": 1797250658,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification Header:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C33\n- Contact: +1 202-555-0233\n\nClinical Examination Report\n\nExamination Date: 2026-12-03  \nExamination Type: Hypertension follow-up with medication titration\n\nVital Signs:\n- Blood pressure: 152/94 mmHg\n- Heart rate: 80 bpm\n\nClinical Findings:\n- Fundoscopy reveals grade 1 hypertensive retinopathy\n- Body mass index: 29.8 (indicating obesity)\n\nAssessment:\n- Hypertension remains uncontrolled despite current therapy with amlodipine 5 mg daily\n\nPlan:\n- Increase amlodipine dosage to 10 mg daily\n- Schedule follow-up blood pressure check in four weeks\n\nExamining Physician: Dr. Olivia Kramer, General Practice\n\nNote: Patient is to be contacted for follow-up as needed.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 213,
+    "total_tokens": 564,
+    "cost": 0.0002059,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002059,
+      "upstream_inference_prompt_cost": 4.615e-05,
+      "upstream_inference_completions_cost": 0.00015975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

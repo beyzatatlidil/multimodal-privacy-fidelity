@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082044-iUP7EdO8HmDBFC3ZzWKE",
+  "object": "chat.completion",
+  "created": 1797082044,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n**Date:** 2026-12-08 08:00\n**Admitted:** 2026-12-07, Ward 4A\n\n### **Clinical Summary:**\n- **Diagnosis:** Acute pyelonephritis, day 1 of IV ceftriaxone 2 g daily.\n- **Vital Signs (06:00):**\n  - Temperature: 38.6°C with rigors\n  - Heart rate: 102 bpm\n  - Blood pressure: 106/64 mmHg\n- **Overnight Events:** None new.\n\n### **Plan for Next Shift:**\n1. **Monitoring:**\n   - Continue 4-hourly temperature checks.\n   - Administer IV paracetamol 1 g if temperature exceeds 38.5°C.\n   - Repeat blood cultures if a new fever spike occurs.\n2. **Urine Output:** Maintain >0.5 mL/kg/hour.\n3. **Medications:** Continue ceftriaxone 2 g daily.\n\n**Handover from:** Dr. Lina Haddad, Infectious Diseases",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 336,
+    "completion_tokens": 259,
+    "total_tokens": 595,
+    "cost": 7.7e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.7e-05,
+      "upstream_inference_prompt_cost": 2.52e-05,
+      "upstream_inference_completions_cost": 5.18e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

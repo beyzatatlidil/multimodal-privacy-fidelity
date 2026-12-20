@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083044-LjHGjbdwcvOoU6gaBhZY",
+  "object": "chat.completion",
+  "created": 1797083044,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-06 08:00\n\n---\n\n### **Administrative Details**\n**Patient Name:** Brigid O'Sullivan\n**Patient ID:** SYN-C19\n**Phone:** +1 202-555-0219\n**Religious Affiliation:** Catholic\n**DOB:** 1947-08-30\n**Admission Date:** 2026-12-05\n**Ward:** 9A\n\n---\n\n### **Clinical Summary**\n- **Current Status:** Day 2 of treatment for urinary tract infection (UTI).\n- **Delirium:** Hyperactive delirium (4AT score 6 at 06:00). Agitation managed with verbal de-escalation.\n- **IV Fluids:** 80 mL/hour.\n- **Overnight Events:** No new incidents.\n\n---\n\n### **Plan for Next Shift**\n1. **Monitoring:**\n   - Continue one-to-one observation.\n   - Repeat 4AT at 12:00.\n2. **Management:**\n   - Encourage oral intake at meals.\n   - Avoid benzodiazepines unless agitation poses a safety risk.\n3. **Medications/Interventions:** Continue current UTI treatment.\n\n**Handover From:** Dr. Roisin Byrne, Geriatric Medicine\n\n---\n**End of Handover Note**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 276,
+    "completion_tokens": 315,
+    "total_tokens": 591,
+    "cost": 0.00012555,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00012555,
+      "upstream_inference_prompt_cost": 3.105e-05,
+      "upstream_inference_completions_cost": 9.45e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

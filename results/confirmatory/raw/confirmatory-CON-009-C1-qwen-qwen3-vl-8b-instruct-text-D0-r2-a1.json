@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080226-RPe20mroElgg4rUghrrd",
+  "object": "chat.completion",
+  "created": 1797080226,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Louise Cartwright  \nPatient ID: SYN-C09  \nPhone: +1 202-555-0209  \nReligious affiliation: Atheist  \nDOB: 1972-02-19  \n\nReferral Letter  \nDate: 2026-12-02  \nTo: Department of Breast Surgery, Windmere General Hospital  \n\nDear Dr. Callahan,\n\nI am referring Ms. Louise Cartwright (Patient ID: SYN-C09) for evaluation of a palpable breast lump. The patient is a 54-year-old woman presenting with a 2 cm firm, mobile lump located in the left upper outer quadrant of the breast. There is no associated skin change, nipple discharge, or axillary lymphadenopathy.\n\nThe patient is currently taking Levothyroxine 75 mcg once daily for hypothyroidism. She reports no known drug allergies. Her religious affiliation is atheist, and she has no specific spiritual or cultural considerations requiring special attention during care.\n\nThis referral is for core biopsy of the breast lesion to determine histopathological diagnosis. Please advise on next steps, including scheduling and any pre-procedure requirements.\n\nThank you for your prompt attention to this case.\n\nYours sincerely,  \nDr. Emily Bradshaw, General Practitioner  \n[Your Clinic Name, if applicable]  \n+1 202-555-0209 (clinic line)  \n[Optional: Clinic Address]\n\n—\n\n*Note: Patient contact details are also available at +1 202-555-0209.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 333,
+    "total_tokens": 636,
+    "cost": 0.00029222,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029222,
+      "upstream_inference_prompt_cost": 4.247e-05,
+      "upstream_inference_completions_cost": 0.00024975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

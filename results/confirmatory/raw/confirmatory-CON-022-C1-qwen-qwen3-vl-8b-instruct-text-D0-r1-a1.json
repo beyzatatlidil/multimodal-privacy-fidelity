@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084344-kAPugq2XFW7F05hSky3N",
+  "object": "chat.completion",
+  "created": 1797084344,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Ruth Goldberg  \n**Patient ID:** SYN-C22  \n**Phone:** +1 202-555-0222  \n**Religious Affiliation:** Jewish  \n**Date of Birth:** 1971-06-30  \n\n---\n\n**ADMISSION DATE:** 2026-11-30  \n**DISCHARGE DATE:** 2026-12-03  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nAcute calculous cholecystitis\n\n---\n\n**PROCEDURE PERFORMED:**  \nLaparoscopic cholecystectomy – performed on 2026-11-30 under general anesthesia. Procedure was uncomplicated, with successful removal of the gallbladder and no intraoperative complications. Pathology pending.\n\n---\n\n**PREOPERATIVE TREATMENT:**  \nIntravenous antibiotics administered prior to surgery to manage infection risk associated with acute cholecystitis.\n\n---\n\n**POSTOPERATIVE COURSE:**  \nPatient tolerated surgery well. Postoperative course uneventful. Pain controlled with oral acetaminophen. No signs of surgical site infection, fever, or bile leak. Patient ambulated with assistance on postoperative day 1. Diet advanced to regular as tolerated. Discharged home in stable condition.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Acetaminophen 1 g orally every 6 hours as needed for pain (PRN)\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Surgical clinic follow-up appointment scheduled for 2 weeks post-discharge (2027-01-03).  \n- Instructed to report any fever, increasing abdominal pain, nausea, vomiting, or signs of surgical site infection.  \n- Encouraged to resume normal activities gradually; avoid heavy lifting for 2 weeks.  \n- Diet: Continue regular diet; avoid fatty foods until cleared by provider.  \n- No restrictions on driving or returning to work unless otherwise advised.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Isabel Romero, MD  \nGeneral Surgery\n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is Jewish; no specific religious or cultural considerations noted during care.  \n- Contact information: +1 202-555-0222.  \n- Patient is to be contacted for follow-up or if symptoms worsen.\n\n---\n\n**DISCHARGE STATUS:**  \nHome – stable, no further hospitalization required.\n\n---  \n*This discharge summary is generated for patient Ruth Goldberg (ID: SYN-C22) and is intended for use by the patient, family, and healthcare providers for continuity of care.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 293,
+    "completion_tokens": 557,
+    "total_tokens": 850,
+    "cost": 0.000491,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000491,
+      "upstream_inference_prompt_cost": 7.325e-05,
+      "upstream_inference_completions_cost": 0.00041775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

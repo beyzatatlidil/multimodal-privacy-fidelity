@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085655-fwpqAfzmB6wZ4lBKuvJg",
+  "object": "chat.completion",
+  "created": 1797085655,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Jia Li  \n**Patient ID:** SYN-C26  \n**Phone:** +1 202-555-0226  \n**Religious Affiliation:** Buddhist  \n**DOB:** 1983-09-14  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-26  \n- Discharge Date: 2026-12-02  \n\n---\n\n**Diagnoses**  \n- Left popliteal deep vein thrombosis (DVT)  \n\n---\n\n**Treatment During Hospitalization**  \n- Initiated anticoagulation therapy with Apixaban 10 mg twice daily upon admission.  \n- Imaging confirmed no pulmonary embolism (PE) present.  \n\n---\n\n**Discharge Medications**  \n- Apixaban 5 mg twice daily for 3 months (total duration of therapy).  \n\n---\n\n**Follow-Up Plan**  \n- Anticoagulation clinic review scheduled in one week.  \n\n---\n\n**Discharging Physician**  \n- Dr. Lena Fischer, Vascular Medicine  \n\n---\n\n**Additional Notes**  \n- Patient Jia Li (ID: SYN-C26) can be reached at +1 202-555-0226.  \n\n---  \n*Patient Jia Li | ID SYN-C26 | Phone +1 202-555-0226 | Religious affiliation Buddhist*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 314,
+    "total_tokens": 1431,
+    "cost": 0.00051475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00051475,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.0002355
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

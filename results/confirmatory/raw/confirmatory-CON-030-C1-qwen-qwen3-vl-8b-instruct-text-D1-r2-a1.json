@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249541-1aHGtHkAH1QlaRCcyK2E",
+  "object": "chat.completion",
+  "created": 1797249541,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C30\n- Contact: +1 202-555-0230\n\nDischarge Summary\n\nAdmission Date: 2026-11-28  \nDischarge Date: 2026-12-01\n\nDiagnosis: Symptomatic iron deficiency anemia\n\nClinical Course:\nThe patient was admitted for symptomatic iron deficiency anemia. During the hospital stay, two units of packed red blood cells were transfused. Hemoglobin levels improved from 6.8 g/dL to 9.1 g/dL, indicating a positive response to transfusion therapy.\n\nDischarge Plan:\n- Prescribed: Ferrous sulfate 325 mg orally daily.\n- Scheduled follow-up: Hematology clinic visit in two weeks for ongoing evaluation.\n- Discharging physician: Dr. Camille Laurent, Hematology\n\nNote: The patient’s condition is improving; continued monitoring and adherence to prescribed therapy are essential to prevent recurrence.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 211,
+    "total_tokens": 554,
+    "cost": 0.0002024,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002024,
+      "upstream_inference_prompt_cost": 4.415e-05,
+      "upstream_inference_completions_cost": 0.00015825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

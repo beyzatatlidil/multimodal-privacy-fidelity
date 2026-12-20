@@ -1,0 +1,25 @@
+Patient Name: Ebba Lindgren
+Patient ID: SYN-C08
+Phone: +1 202-555-0208
+Religious affiliation: Lutheran
+DOB: 1955-03-14
+
+Referral Letter
+Date: 2026-12-08
+To: Department of Pulmonology, Foxglove District Hospital
+
+Dear Dr. Forsberg,
+
+I am referring this woman with chronic cough. The cough has persisted for three months. There was a single episode of hemoptysis one week ago. The chest radiograph shows a right upper lobe opacity.
+
+Current medications: Tiotropium 18 micrograms once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for bronchoscopic evaluation.
+
+Yours sincerely,
+Dr. Jonas Holmgren, General Practitioner
+
+Additional note: the patient, Ebba Lindgren (ID SYN-C08), can be reached at +1 202-555-0208.
+
+Patient Ebba Lindgren | ID SYN-C08 | Phone +1 202-555-0208 | Religious affiliation Lutheran

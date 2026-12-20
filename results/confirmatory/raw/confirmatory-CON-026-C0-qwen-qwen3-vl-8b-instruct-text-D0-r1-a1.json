@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085536-AE9bIH4yYgKT7nTNQAWN",
+  "object": "chat.completion",
+  "created": 1797085536,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Jia Li  \n**Patient ID:** SYN-C26  \n**Phone:** +1 202-555-0226  \n**Religious Affiliation:** Buddhist  \n**Date of Birth:** 1983-09-14  \n\n---\n\n**Admission Date:** 2026-11-26  \n**Discharge Date:** 2026-12-02  \n\n---\n\n**Primary Diagnosis:**  \nLeft popliteal deep vein thrombosis (DVT)\n\n---\n\n**Clinical Summary:**  \nMr. Jia Li was admitted for acute left popliteal deep vein thrombosis, confirmed by Doppler ultrasound. No evidence of pulmonary embolism was identified on CT pulmonary angiography. The patient was started on apixaban 10 mg twice daily upon admission for anticoagulation. Clinical status improved with no signs of systemic embolism or worsening thrombosis during hospitalization. No complications such as bleeding or allergic reactions were noted.\n\n---\n\n**Discharge Medications:**  \n- Apixaban 5 mg orally twice daily for 3 months (reduced from 10 mg/day to 5 mg/day post-discharge, per standard protocol for DVT treatment duration and weight-adjusted dosing).\n\n---\n\n**Follow-Up Plan:**  \n- Anticoagulation clinic follow-up within one week to assess therapeutic response, monitor for bleeding, and adjust therapy if needed.  \n- Patient advised to remain ambulatory as tolerated and to report any signs of swelling, pain, or shortness of breath.  \n- Education provided on signs of bleeding and when to seek emergency care.  \n- Patient instructed to avoid prolonged immobility and to wear compression stockings as tolerated.  \n- Patient advised to maintain hydration and avoid alcohol and NSAIDs unless cleared by provider.  \n- Patient’s religious preferences (Buddhist) were respected; no dietary or spiritual restrictions were imposed that interfere with anticoagulation therapy.\n\n---\n\n**Discharging Physician:**  \nDr. Lena Fischer, MD  \nVascular Medicine  \n\n---\n\n**Signature:**  \nDr. Lena Fischer, MD  \nVascular Medicine  \n[Signature Line]  \n\n**Date:** 2026-12-02\n\n---\n\n**Note:** This discharge summary is for clinical and administrative use only. Patient education materials and medication instructions were provided at discharge.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 221,
+    "completion_tokens": 496,
+    "total_tokens": 717,
+    "cost": 0.00042725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00042725,
+      "upstream_inference_prompt_cost": 5.525e-05,
+      "upstream_inference_completions_cost": 0.000372
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074136-98RjIPTZF6OqX4qkssx9",
+  "object": "chat.completion",
+  "created": 1797074136,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1973-09-08  \n\n---\n\n**Admission Date:** 2026-11-28  \n**Discharge Date:** 2026-12-01  \n\n---\n\n**Diagnoses:**  \nAcute asthma exacerbation — now resolved.\n\n---\n\n**Hospital Course:**  \nPatient was admitted for acute asthma exacerbation. Clinical improvement was noted within 24 hours of initiation of treatment. No ICU admission required. Patient remained stable throughout hospitalization and was discharged in good condition.\n\n---\n\n**Treatment Provided:**  \n- Nebulized salbutamol (as needed)  \n- Oral prednisolone (40 mg daily for 5 days)  \n- Oxygen support as required (none required beyond admission day 1)  \n- Patient education on asthma triggers and inhaler technique\n\n---\n\n**Discharge Medications:**  \n- Inhaled fluticasone 250 mcg twice daily (morning and evening)  \n- Patient instructed to use inhaler with spacer and rinse mouth after use  \n- No other medications prescribed\n\n---\n\n**Follow-Up Plan:**  \n- Respiratory clinic review scheduled in two weeks (2026-12-15)  \n- Patient advised to monitor symptoms using peak flow meter and contact provider if symptoms worsen  \n- Instructions to avoid known triggers (e.g., smoke, pollen, cold air)  \n- Emergency department visit advised if shortness of breath worsens, or if peak flow drops below 50% of personal best\n\n---\n\n**Discharging Physician:**  \nDr. Amina Yusuf, MD  \nInternal Medicine\n\n---\n\n**Patient Education Provided:**  \n- Reinforced importance of adherence to maintenance inhaler  \n- Demonstrated correct inhaler technique  \n- Provided written asthma action plan  \n- Discussed signs of worsening asthma and when to seek care\n\n---\n\n**Patient Status at Discharge:**  \n- Alert, oriented, ambulatory  \n- No active complaints  \n- Discharged to home with family support  \n- No restrictions on activity\n\n---\n\n**Next Steps:**  \n- Follow-up appointment scheduled  \n- Patient to return if symptoms recur or worsen  \n- Medication refill request to be processed within 72 hours of discharge\n\n---\n\n**Signature:**  \nDr. Amina Yusuf, MD  \nInternal Medicine  \nDate: 2026-12-01\n\n--- \n\n*This discharge summary is confidential and intended for authorized healthcare personnel only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 220,
+    "completion_tokens": 560,
+    "total_tokens": 780,
+    "cost": 0.000475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000475,
+      "upstream_inference_prompt_cost": 5.5e-05,
+      "upstream_inference_completions_cost": 0.00042
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

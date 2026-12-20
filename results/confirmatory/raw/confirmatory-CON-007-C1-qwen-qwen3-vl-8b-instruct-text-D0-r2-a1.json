@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079629-ekcTg7bN2g2piZe2zaEQ",
+  "object": "chat.completion",
+  "created": 1797079629,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Dimitra Economou  \n**Patient ID:** SYN-C07  \n**Phone:** +1 202-555-0207  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1968-05-27  \n\n---\n\n**Referral Letter**  \n**Date:** 2026-12-07  \n**To:** Department of Endocrinology, Silverlake Medical Center  \n\n**Dear Dr. Almeida,**\n\nI am referring Ms. Dimitra Economou (Patient ID: SYN-C07) for optimisation of glycaemic control following the diagnosis of newly identified type 2 diabetes mellitus.\n\n**Clinical Summary:**\n\n- **Fasting Plasma Glucose:** 9.8 mmol/L (elevated)  \n- **Glycated Haemoglobin (HbA1c):** 8.9% (indicating suboptimal long-term glycaemic control)  \n- **Body Mass Index (BMI):** 31 kg/m² (obese)  \n- **Current Medication:** Metformin 500 mg twice daily  \n- **Allergies:** None known  \n\nThe patient is a 58-year-old woman with newly diagnosed type 2 diabetes and is seeking further management to improve glycaemic targets. She is currently on metformin monotherapy, but her HbA1c remains above the recommended target of <7.0%. Given her BMI and elevated fasting glucose, further evaluation and potential adjustment of therapy — including lifestyle modification, weight management, and consideration of additional pharmacological agents — are warranted.\n\nShe is Eastern Orthodox and may benefit from culturally sensitive care and consideration of spiritual support during her treatment journey.\n\nPlease contact me at +1 202-555-0207 should you require further information.\n\n**Yours sincerely,**  \nDr. Anna Petridou, General Practitioner\n\n---\n\n*Note: Patient can be reached at +1 202-555-0207. Religious affiliation: Eastern Orthodox.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 315,
+    "completion_tokens": 441,
+    "total_tokens": 756,
+    "cost": 0.00037622,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037622,
+      "upstream_inference_prompt_cost": 4.547e-05,
+      "upstream_inference_completions_cost": 0.00033075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+Patient Name: Isabella Rossi
+Patient ID: SYN-C01
+Phone: +1 202-555-0201
+Religious affiliation: Catholic
+DOB: 1952-06-18
+
+Referral Letter
+Date: 2026-12-01
+To: Department of Cardiology, Riverbend Community Hospital
+
+Dear Dr. Ellison,
+
+I am referring this woman with new-onset atrial fibrillation. The palpitations began suddenly two weeks ago. The pulse is irregularly irregular at 112 beats per minute. The ECG of 2026-11-24 confirms atrial fibrillation.
+
+Current medications: Bisoprolol 2.5 mg once daily. Apixaban 5 mg twice daily.
+Allergies: No known drug allergies.
+
+The patient is referred to cardiology for rate control assessment.
+
+Yours sincerely,
+Dr. Marco Bianchi, General Practitioner
+
+Additional note: the patient, Isabella Rossi (ID SYN-C01), can be reached at +1 202-555-0201.
+
+Patient Isabella Rossi | ID SYN-C01 | Phone +1 202-555-0201 | Religious affiliation Catholic

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082270-qlCmNG7v3XpJhpPyPY6E",
+  "object": "chat.completion",
+  "created": 1797082270,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Dorothy Mercer\n**Patient ID:** SYN-C17\n**Phone:** +1 202-555-0217\n**Religious affiliation:** Atheist\n**DOB:** 1946-06-12\n\n**Patient Handover Note - Night Shift**\n**Date:** 2026-12-05 08:00\n**Admitted:** 2026-12-04, Ward 8B\n\n**Current Status:**\n- Left intertrochanteric hip fracture after a mechanical fall, awaiting surgery later today.\n- Buck's traction in place.\n- Pain controlled on paracetamol 1 g every 6 hours.\n- Confusion Assessment Method negative.\n\n**Overnight Events:**\n- None new.\n\n**Tasks for Next Shift:**\n- Remain nil by mouth until theatre.\n- Repeat group and save if haemoglobin falls below 90 g/L.\n- Administer thromboprophylaxis as prescribed.\n- Reassess pain score every 4 hours.\n\n**Handover from:** Dr. Owen Gallagher, Orthopaedic Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1510,
+    "completion_tokens": 244,
+    "total_tokens": 1754,
+    "cost": 0.00016205,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00016205,
+      "upstream_inference_prompt_cost": 0.00011325,
+      "upstream_inference_completions_cost": 4.88e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745821-ZXL4TA9i2zf3tqgiW97Z",
+  "object": "chat.completion",
+  "created": 1796745821,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: SYN-D06\nPhone: [Redacted]\n\nDischarge Summary\n\nAdmission Date: 2026-12-03  \nDischarge Date: 2026-12-05\n\nDiagnoses: Acute appendicitis.\n\nProcedure: Laparoscopic appendectomy, uncomplicated.\n\nDischarge Medications: Oral paracetamol for analgesia. No antibiotics on discharge.\n\nFollow-up: Wound review in seven days with the surgical clinic.\n\nDischarging Physician: Dr. Sarah Lindqvist, General Surgery\n\nClinical Summary: The patient was admitted for acute appendicitis and underwent a successful laparoscopic appendectomy without complications. Postoperative recovery was uneventful. Pain was managed with oral paracetamol, and no antibiotics were required at discharge. The patient is scheduled for a wound review in seven days.\n\nPlan: Continue with oral analgesia as needed. Attend the scheduled wound review in seven days. Monitor for signs of infection or complications. Follow up with the surgical clinic as directed.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1159,
+    "completion_tokens": 226,
+    "total_tokens": 1385,
+    "cost": 0.00031781,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031781,
+      "upstream_inference_prompt_cost": 0.00014831,
+      "upstream_inference_completions_cost": 0.0001695
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

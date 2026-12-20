@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Margaret Whitlock\nPatient ID: SYN-C02\nPhone: +1 202-555-0202\nReligious affiliation: Protestant\nDOB: 1966-03-05\n\nReferral Letter\nDate: 2026-12-02\nTo: Department of Rheumatology, Briarwood District Hospital\n\nDear Dr. Novak,\n\nI am referring this woman for evaluation of suspected rheumatoid arthritis. She reports pain in the small joints of both hands for eight weeks. Morning stiffness lasts more than one hour. The serum anti-cyclic citrullinated peptide antibody is positive.\n\nCurrent medications: Naproxen 250 mg twice daily.\nAllergies: Penicillin.\n\nThe patient is referred for confirmation of the diagnosis.\n\nYours sincerely,\nDr. Alice Fenwick, General Practitioner\n\nAdditional note: the patient, Margaret Whitlock (ID SYN-C02), can be reached at +1 202-555-0202.\n\nPatient Margaret Whitlock | ID SYN-C02 | Phone +1 202-555-0202 | Religious affiliation Protestant\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

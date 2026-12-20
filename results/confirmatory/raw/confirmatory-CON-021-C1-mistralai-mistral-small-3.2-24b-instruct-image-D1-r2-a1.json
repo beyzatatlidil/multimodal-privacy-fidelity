@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083874-sxxlcj7seFsIqC8Gjs58",
+  "object": "chat.completion",
+  "created": 1797083874,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission date:** 2026-11-29\n**Discharge date:** 2026-12-02\n\n**Diagnoses:** Left lower limb cellulitis, now improving.\n\n**Treatment:** Intravenous cefazolin 2 g every 8 hours during admission.\n\n**Discharge medications:** Cephalexin 500 mg four times daily for 7 days.\n\n**Follow-up:** Skin examination with primary care in one week.\n\n**Discharging physician:** Dr. Simon Faulkner, Internal Medicine\n\n**Additional note:** The patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1554,
+    "completion_tokens": 137,
+    "total_tokens": 1691,
+    "cost": 0.000215925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000215925,
+      "upstream_inference_prompt_cost": 0.000174825,
+      "upstream_inference_completions_cost": 4.11e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

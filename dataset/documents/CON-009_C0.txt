@@ -1,0 +1,21 @@
+Patient Name: Louise Cartwright
+Patient ID: SYN-C09
+Phone: +1 202-555-0209
+Religious affiliation: Atheist
+DOB: 1972-02-19
+
+Referral Letter
+Date: 2026-12-02
+To: Department of Breast Surgery, Windmere General Hospital
+
+Dear Dr. Callahan,
+
+I am referring this woman with a palpable lump in the left breast. The lump is located in the left upper outer quadrant. The lump measures two centimetres in diameter. There is no axillary lymphadenopathy.
+
+Current medications: Levothyroxine 75 micrograms once daily.
+Allergies: No known drug allergies.
+
+The patient is referred for core biopsy of the breast lump.
+
+Yours sincerely,
+Dr. Emily Bradshaw, General Practitioner

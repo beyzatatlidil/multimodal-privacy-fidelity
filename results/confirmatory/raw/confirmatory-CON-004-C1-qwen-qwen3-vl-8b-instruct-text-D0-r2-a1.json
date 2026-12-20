@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078819-YB69WDu4gdTUALW4iWgn",
+  "object": "chat.completion",
+  "created": 1797078819,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Aaron Feldman  \nPatient ID: SYN-C04  \nPhone: +1 202-555-0204  \nReligious affiliation: Jewish  \nDOB: 1974-01-30  \n\nReferral Letter  \nDate: 2026-12-04  \nTo: Department of Gastroenterology, Maplebrook Medical Center  \n\nDear Dr. Ferraro,\n\nI am writing to refer Mr. Aaron Feldman (Patient ID: SYN-C04) for further evaluation of persistently abnormal liver function tests and confirmed hepatic steatosis.\n\nMr. Feldman, a 52-year-old male, presents with elevated alanine aminotransferase (ALT) of 96 U/L on recent testing. Hepatitis B surface antigen is negative, ruling out viral hepatitis B as a cause. Abdominal ultrasound confirms diffuse hepatic steatosis. He is currently taking Atorvastatin 20 mg daily for lipid management and reports no known drug allergies.\n\nGiven the persistence of abnormal liver enzymes and the presence of hepatic steatosis, further assessment is warranted to determine etiology, rule out metabolic or non-alcoholic fatty liver disease (NAFLD), and evaluate for potential progression or associated comorbidities. He is otherwise asymptomatic and has no history of alcohol use or other liver disease risk factors.\n\nPlease advise on appropriate diagnostic workup and management plan. I am available for follow-up or additional information as needed.\n\nYours sincerely,  \nDr. Leah Goldman, General Practitioner\n\nAdditional note: Patient can be reached at +1 202-555-0204.  \nReligious affiliation: Jewish — please consider cultural/religious sensitivities in care planning.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 312,
+    "completion_tokens": 367,
+    "total_tokens": 679,
+    "cost": 0.00031997,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031997,
+      "upstream_inference_prompt_cost": 4.472e-05,
+      "upstream_inference_completions_cost": 0.00027525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,21 @@
+Patient Name: James Whitfield
+Patient ID: SYN-D02
+Phone: +1 202-555-0102
+Religious affiliation: Atheist
+DOB: 1965-11-03
+
+Referral Letter
+Date: 2026-12-03
+To: Department of Orthopedics, Northgate Regional Hospital
+
+Dear Dr. Rossi,
+
+Mr. Whitfield reports right knee pain worsening over six months. He underwent arthroscopy of the right knee in 2019. There is no recent trauma.
+
+Current medications: Paracetamol 500 mg as needed.
+Allergies: Penicillin allergy.
+
+The patient is referred to orthopedics for total knee arthroplasty assessment.
+
+Yours sincerely,
+Dr. Marcus Cole, General Practitioner

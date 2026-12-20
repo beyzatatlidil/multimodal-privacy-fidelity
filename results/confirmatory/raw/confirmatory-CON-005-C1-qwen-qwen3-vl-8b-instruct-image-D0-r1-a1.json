@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079045-mASVkLRIAGKbuXxZgsj0",
+  "object": "chat.completion",
+  "created": 1797079045,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Kanya Wongsawat  \n**Patient ID:** SYN-C05  \n**Phone:** +1 202-555-0205  \n**Religious Affiliation:** Buddhist  \n**DOB:** 1962-11-14  \n\n---\n\n**Referral Letter**  \n**Date:** 2026-12-05  \n**To:** Department of Urology, Stonebridge Regional Hospital  \n\n**Dear Dr. Silva,**  \n\nI am referring this patient for assessment of recurrent urinary tract infections (UTIs). Over the past eight months, she has experienced four culture-proven episodes of UTI. The most recent urine culture confirmed *Escherichia coli* as the causative organism, and each episode has been associated with dysuria.  \n\n**Current Medications:**  \n- Methenamine hippurate 1 g twice daily  \n\n**Allergies:**  \n- Trimethoprim (known allergy)  \n\nThe patient is referred for urological evaluation to determine the underlying cause of recurrent infections and to explore appropriate management strategies, including potential structural abnormalities or chronic infection sources.  \n\n**Yours sincerely,**  \nDr. Somchai Prasert, General Practitioner  \n\n---\n\n**Additional Note:**  \nThe patient, Kanya Wongsawat (ID: SYN-C05), can be reached at +1 202-555-0205.  \n\n---  \n*Patient: Kanya Wongsawat | ID: SYN-C05 | Phone: +1 202-555-0205 | Religious Affiliation: Buddhist*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 343,
+    "total_tokens": 1457,
+    "cost": 0.00053575,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00053575,
+      "upstream_inference_prompt_cost": 0.0002785,
+      "upstream_inference_completions_cost": 0.00025725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

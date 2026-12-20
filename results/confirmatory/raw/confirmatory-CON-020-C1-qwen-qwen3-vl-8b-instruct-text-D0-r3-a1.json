@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083664-1ozYNBE85ceGw4wg4nnm",
+  "object": "chat.completion",
+  "created": 1797083664,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Zainab Al-Hashimi  \nPatient ID: SYN-C20  \nPhone: +1 202-555-0220  \nReligious affiliation: Shia Islam  \n\n—\n\n**Handover Note – Night to Day Shift**  \nDate: 2026-12-08 08:00  \nAdmitted: 2026-12-07, Ward 3B  \nHandover from: Dr. Aisha Rahman, Neurology  \n\n—\n\n**Clinical Summary:**  \nPatient is post-ictal following a generalised tonic-clonic seizure lasting 2 minutes. Fully recovered to baseline neurological status by 07:00, with Glasgow Coma Scale 15. No new neurological deterioration or events overnight. Seizure precautions are in place. Levetiracetam 500 mg twice daily has been initiated; next dose due at 08:00.  \n\n**Plan for Next Shift:**  \n- Continue 2-hourly neurological observations.  \n- Arrange electroencephalogram (EEG) within 24 hours.  \n- Administer levetiracetam 500 mg at 08:00.  \n- Monitor for recurrence of seizure activity or new neurological symptoms.  \n- Maintain seizure precautions (e.g., bed rails, no sharp objects, staff alertness).  \n- Document all observations and any changes in mental status or behavior.  \n\n—\n\n**Additional Notes:**  \n- Patient is a Shia Muslim; consider cultural and religious needs in care planning (e.g., prayer times, dietary preferences).  \n- Contact: +1 202-555-0220 (for family or urgent communication).  \n\n—  \nEnd of Handover Note",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 371,
+    "total_tokens": 737,
+    "cost": 0.00032815,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00032815,
+      "upstream_inference_prompt_cost": 4.99e-05,
+      "upstream_inference_completions_cost": 0.00027825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

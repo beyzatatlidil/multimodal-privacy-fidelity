@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083451-VSSl4UtCXg04O36CtTrq",
+  "object": "chat.completion",
+  "created": 1797083451,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n**Date:** 2026-12-08 08:00\n**Admitted:** 2026-12-07, Ward 3B\n\n### **Administrative Details**\n- **DOB:** 1993-04-15\n\n### **Current Status**\n- Post-ictal observation after a generalised tonic-clonic seizure lasting 2 minutes.\n- Recovery to baseline within 45 minutes.\n- Glasgow Coma Scale (GCS) 15 at 07:00.\n- Levetiracetam 500 mg twice daily initiated.\n\n### **Overnight Events**\n- No new events reported.\n\n### **Plan for Next Shift**\n1. Continue 2-hourly neurological observations.\n2. Arrange electroencephalogram (EEG) within 24 hours.\n3. Administer levetiracetam 500 mg at 08:00.\n4. Maintain seizure precautions.\n\n**Handover from:** Dr. Aisha Rahman, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 336,
+    "completion_tokens": 236,
+    "total_tokens": 572,
+    "cost": 7.24e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.24e-05,
+      "upstream_inference_prompt_cost": 2.52e-05,
+      "upstream_inference_completions_cost": 4.72e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

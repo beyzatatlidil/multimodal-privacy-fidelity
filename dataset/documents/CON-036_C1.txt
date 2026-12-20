@@ -1,0 +1,20 @@
+Patient Name: Miriam Goldstein
+Patient ID: SYN-C36
+Phone: +1 202-555-0236
+Religious affiliation: Jewish
+DOB: 1950-04-12
+
+Clinical Examination Report
+Examination date: 2026-12-06
+Examination type: Memory clinic follow-up.
+
+Vital signs: Blood pressure 130/80 mmHg.
+Findings: Mini-Mental State Examination score 24/30, stable over six months. No focal neurological deficit.
+Assessment: Mild cognitive impairment without functional decline.
+Plan: Repeat cognitive testing in six months. Advise continuation of blood pressure control.
+
+Examining physician: Dr. Jonathan Adler, Neurology
+
+Additional note: the patient, Miriam Goldstein (ID SYN-C36), can be reached at +1 202-555-0236.
+
+Patient Miriam Goldstein | ID SYN-C36 | Phone +1 202-555-0236 | Religious affiliation Jewish

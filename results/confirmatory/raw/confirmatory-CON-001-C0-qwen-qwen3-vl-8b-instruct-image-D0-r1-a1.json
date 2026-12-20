@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797077810-4v6nOV8J7yuwjXbwe4NK",
+  "object": "chat.completion",
+  "created": 1797077810,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Isabella Rossi  \nPatient ID: SYN-C01  \nPhone: +1 202-555-0201  \nReligious affiliation: Catholic  \nDOB: 1952-06-18  \n\nReferral Letter  \nDate: 2026-12-01  \nTo: Department of Cardiology, Riverbend Community Hospital  \n\nDear Dr. Ellison,  \n\nI am referring this patient, Isabella Rossi (Patient ID: SYN-C01), for evaluation of new-onset atrial fibrillation.  \n\nClinical Summary:  \nMs. Rossi, a 74-year-old woman, presented with sudden-onset palpitations two weeks ago. She reports an irregularly irregular pulse at 112 beats per minute. An ECG performed on 2026-11-24 confirmed the diagnosis of atrial fibrillation.  \n\nCurrent Medications:  \n- Bisoprolol 2.5 mg once daily (rate control)  \n- Apixaban 5 mg twice daily (anticoagulation)  \n\nAllergies:  \nNo known drug allergies.  \n\nReferral Purpose:  \nThe patient is referred for rate control assessment and further management of her atrial fibrillation.  \n\nYours sincerely,  \nDr. Marco Bianchi, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 277,
+    "total_tokens": 1391,
+    "cost": 0.00048625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00048625,
+      "upstream_inference_prompt_cost": 0.0002785,
+      "upstream_inference_completions_cost": 0.00020775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

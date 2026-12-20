@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078056-FNoMRBSTEi1cFOOXUfSp",
+  "object": "chat.completion",
+  "created": 1797078056,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Referral Letter\n\nPatient: Isabella Rossi  \nPatient ID: SYN-C01  \nPhone: +1 202-555-0201  \nReligious affiliation: Catholic\n\nDate: 2026-12-01  \nTo: Department of Cardiology, Riverbend Community Hospital\n\nDear Dr. Ellison,\n\nI am referring this patient for evaluation of new-onset atrial fibrillation. Symptoms began abruptly two weeks ago, presenting as palpitations. On examination, the pulse is irregularly irregular at 112 beats per minute. An ECG performed on 2026-11-24 confirmed the diagnosis of atrial fibrillation.\n\nCurrent medications include bisoprolol 2.5 mg once daily and apixaban 5 mg twice daily. No known drug allergies are reported.\n\nThe patient is referred for assessment and management of rate control.\n\nYours sincerely,  \nDr. Marco Bianchi, General Practitioner\n\nAdditional note: The patient can be reached at +1 202-555-0201.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 229,
+    "total_tokens": 594,
+    "cost": 0.0002214,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002214,
+      "upstream_inference_prompt_cost": 4.965e-05,
+      "upstream_inference_completions_cost": 0.00017175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

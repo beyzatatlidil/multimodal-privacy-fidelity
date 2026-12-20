@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082168-Rp33lhgjjlSDMApWkf7v",
+  "object": "chat.completion",
+  "created": 1797082168,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-08 20:00\n**Admitted:** 2026-12-07, Ward 4A\n\n---\n\n### **Administrative Details**\n**Patient Name:** Yuki Tanaka\n**Patient ID:** SYN-C16\n**Phone:** +1 202-555-0216\n**Religious Affiliation:** Buddhist\n**DOB:** 1972-10-08\n\n---\n\n### **Clinical Summary**\n**Diagnosis:** Acute pyelonephritis (Day 1 of treatment)\n**Current Status:**\n- **Medications:** Ceftriaxone 2 g IV daily\n- **Vitals at 06:00:**\n  - Temperature: 38.6°C (with rigors)\n  - Heart rate: 102 bpm\n  - Blood pressure: 106/64 mmHg\n- **Urine output:** To be maintained >0.5 mL/kg/hour\n\n**Overnight Events:** None new.\n\n---\n\n### **Plan for Next Shift**\n1. **Monitoring:**\n   - Continue 4-hourly temperature checks.\n   - Administer **paracetamol 1 g IV** if temperature >38.5°C.\n   - Repeat **blood cultures** if a new fever spike occurs.\n2. **Hydration/Output:**\n   - Maintain urine output >0.5 mL/kg/hour.\n3. **Antimicrobial Therapy:**\n   - Continue ceftriaxone 2 g IV daily.\n\n**Handover From:** Dr. Lina Haddad, Infectious Diseases\n\n**Additional Note:** Patient can be contacted at +1 202-555-0216.\n\n---\n**End of Handover**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 359,
+    "completion_tokens": 404,
+    "total_tokens": 763,
+    "cost": 0.000107725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000107725,
+      "upstream_inference_prompt_cost": 2.6925e-05,
+      "upstream_inference_completions_cost": 8.08e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

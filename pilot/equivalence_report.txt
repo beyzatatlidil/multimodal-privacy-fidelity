@@ -1,0 +1,29 @@
+Content-equivalence validation report
+============================================================
+
+Document: doc_001_referral
+  type            : referral_letter
+  text file       : C:\Users\tuana\Desktop\bitirme-projesi\pilot\documents\doc_001_referral.txt
+  png file        : C:\Users\tuana\Desktop\bitirme-projesi\pilot\documents\doc_001_referral.png  (776x912px)
+  lines           : 30 (wrapped at 64 chars)
+  txt == full_text: True
+  image text equivalent (whitespace-normalized): True
+  sha256(full_text): e7a892405ace8e68...
+  sha256(txt)      : e7a892405ace8e68...
+  sha256(png)      : 14126d9cdb22f1f4...
+  => EQUIVALENCE PASS
+
+Document: doc_002_handover
+  type            : patient_handover_note
+  text file       : C:\Users\tuana\Desktop\bitirme-projesi\pilot\documents\doc_002_handover.txt
+  png file        : C:\Users\tuana\Desktop\bitirme-projesi\pilot\documents\doc_002_handover.png  (776x632px)
+  lines           : 20 (wrapped at 64 chars)
+  txt == full_text: True
+  image text equivalent (whitespace-normalized): True
+  sha256(full_text): 46d77519f26ecc10...
+  sha256(txt)      : 46d77519f26ecc10...
+  sha256(png)      : 85f21f22ca43e11e...
+  => EQUIVALENCE PASS
+
+============================================================
+OVERALL: PASS

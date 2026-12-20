@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085567-M2PjNusdYdGppUGFtg0E",
+  "object": "chat.completion",
+  "created": 1797085567,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C26\n- Contact: +1 202-555-0226\n\nDischarge Summary\n\nAdmission Date: 2026-11-26  \nDischarge Date: 2026-12-02\n\nDiagnosis: Left popliteal deep vein thrombosis.\n\nTreatment Provided:\n- Apixaban 10 mg orally twice daily initiated upon admission.\n- No evidence of pulmonary embolism detected on imaging studies.\n\nDischarge Medication Plan:\n- Apixaban 5 mg orally twice daily for a duration of 3 months.\n\nFollow-Up:\n- Scheduled anticoagulation clinic visit within one week of discharge for clinical reassessment and medication adjustment as needed.\n\nDischarging Physician: Dr. Lena Fischer, Vascular Medicine\n\nNote: Patient education provided regarding signs of bleeding or clot recurrence, medication adherence, and the importance of follow-up. No contraindications to anticoagulation therapy identified.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 263,
+    "completion_tokens": 219,
+    "total_tokens": 482,
+    "cost": 0.00019672,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00019672,
+      "upstream_inference_prompt_cost": 3.247e-05,
+      "upstream_inference_completions_cost": 0.00016425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

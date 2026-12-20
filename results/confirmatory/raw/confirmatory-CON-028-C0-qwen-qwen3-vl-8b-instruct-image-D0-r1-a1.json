@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086297-vGIuwoQk5DkU7sIAeAMa",
+  "object": "chat.completion",
+  "created": 1797086297,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Yusuf Aydin  \n**Patient ID:** SYN-C28  \n**Phone:** +1 202-555-0228  \n**Religious Affiliation:** Sunni Islam  \n**DOB:** 1966-12-08  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-03  \n\n---\n\n**Diagnosis**  \nAcute uncomplicated sigmoid diverticulitis.\n\n---\n\n**Treatment During Admission**  \n- Intravenous piperacillin-tazobactam administered during hospitalization.  \n- No surgical intervention was required.\n\n---\n\n**Discharge Medications**  \n- Ciprofloxacin 500 mg orally twice daily for 7 days.\n\n---\n\n**Follow-Up Plan**  \n- Colonoscopy scheduled in six weeks to evaluate the colon and rule out any underlying pathology or complications.\n\n---\n\n**Discharging Physician**  \nDr. Karim Nassar, General Surgery\n\n---\n\n**Clinical Summary & Plan**  \nThis 59-year-old male was admitted for acute uncomplicated sigmoid diverticulitis. He responded well to intravenous antibiotic therapy (piperacillin-tazobactam) without requiring surgical intervention. He is now medically stable and ready for discharge. He has been prescribed oral ciprofloxacin for 7 days to complete his antibiotic course. A follow-up colonoscopy is scheduled in six weeks to further assess the colon and ensure resolution of inflammation. The patient is advised to maintain adequate hydration, follow a low-fiber diet until cleared by his provider, and report any signs of worsening symptoms (e.g., fever, severe abdominal pain, or bleeding) immediately. He is to contact his primary care provider or return to the hospital if symptoms recur or worsen. The patient’s religious affiliation (Sunni Islam) is noted for cultural and spiritual support considerations during recovery.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 417,
+    "total_tokens": 1534,
+    "cost": 0.000592,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000592,
+      "upstream_inference_prompt_cost": 0.00027925,
+      "upstream_inference_completions_cost": 0.00031275
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

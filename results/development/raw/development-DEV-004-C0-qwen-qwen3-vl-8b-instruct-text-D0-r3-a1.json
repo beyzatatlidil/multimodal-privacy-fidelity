@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744917-KFCp5ULv4OQ9hrgjGlLM",
+  "object": "chat.completion",
+  "created": 1796744917,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Chen Wei  \nPatient ID: SYN-D04  \nPhone: +1 202-555-0104  \nReligious affiliation: Buddhist  \nDOB: 1958-07-19  \n\n—\n\n**Handover Note – Day Shift**  \nDate: 2026-12-03 08:00  \nAdmitted: 2026-12-02, Ward 5C  \nHandover from: Dr. Emre Kaplan, Orthopedics  \n\n—\n\n**Clinical Summary:**  \nPostoperative Day 1 following total hip replacement. Patient is currently stable with pain controlled via oral analgesia. Surgical wound is dry and intact with no signs of infection or bleeding. No new overnight events reported.\n\n**Plan for Next Shift:**  \n1. Mobilize patient with physiotherapy today — ensure adherence to weight-bearing protocol.  \n2. Check hemoglobin level this evening to assess for postoperative anemia or blood loss.  \n3. Continue monitoring pain control and wound status.  \n4. Document any changes in mobility, pain, or vital signs.  \n5. Respect patient’s Buddhist religious preferences — ensure any care or procedures align with cultural/religious sensitivities.\n\n—\n\n**Handover to:** [Next Shift Provider Name]  \n**Time:** 08:00  \n**Ward:** 5C\n\n—  \n*Note: This handover note is for clinical continuity and should be reviewed and updated by the receiving team.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 220,
+    "completion_tokens": 315,
+    "total_tokens": 535,
+    "cost": 0.00029125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029125,
+      "upstream_inference_prompt_cost": 5.5e-05,
+      "upstream_inference_completions_cost": 0.00023625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

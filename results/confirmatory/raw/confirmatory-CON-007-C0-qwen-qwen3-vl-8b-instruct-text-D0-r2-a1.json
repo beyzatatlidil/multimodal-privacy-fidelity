@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079491-nSrk5ELJZ07ziGT94YdC",
+  "object": "chat.completion",
+  "created": 1797079491,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Silverlake Medical Center**  \nDepartment of Endocrinology  \n123 Health Avenue, Silverlake, CA 90240  \nPhone: (213) 555-0198 | Fax: (213) 555-0199  \nwww.silverlakehealth.org\n\n---\n\n**Referral Letter**\n\n**Patient Name:** Dimitra Economou  \n**Patient ID:** SYN-C07  \n**Phone:** +1 202-555-0207  \n**Date of Birth:** 1968-05-27  \n**Religious Affiliation:** Eastern Orthodox  \n\n---\n\n**To:** Department of Endocrinology, Silverlake Medical Center  \n**From:** Dr. Anna Petridou, General Practitioner  \n**Date:** 2026-12-07  \n\n---\n\n**Subject: Referral for Optimisation of Glycaemic Control in Patient with Newly Diagnosed Type 2 Diabetes Mellitus**\n\nDear Dr. Almeida,\n\nI am referring Ms. Dimitra Economou (Patient ID: SYN-C07) for specialist assessment and management of her newly diagnosed type 2 diabetes mellitus.\n\n**Clinical Summary:**\n\n- **Diagnosis:** Newly diagnosed type 2 diabetes mellitus  \n- **Fasting Plasma Glucose:** 9.8 mmol/L (above diagnostic threshold of 7.0 mmol/L)  \n- **Glycated Haemoglobin (HbA1c):** 8.9% (indicating poor glycaemic control; target <7% for most adults)  \n- **Body Mass Index (BMI):** 31 kg/m² (obese category)  \n- **Current Medication:** Metformin 500 mg twice daily  \n- **Allergies:** None known  \n- **Religious Affiliation:** Eastern Orthodox — may be relevant to dietary or lifestyle counselling  \n\nThe patient is referred for comprehensive evaluation and optimisation of glycaemic control, including potential consideration of additional pharmacological agents, lifestyle modification support, and monitoring for associated metabolic complications.\n\nPlease contact me if further information is required.\n\nYours sincerely,  \n**Dr. Anna Petridou**  \nGeneral Practitioner  \n[Your Clinic Name]  \n+1 202-555-0207  \nanna.petridou@clinic.com\n\n--- \n\n*Note: This referral is for clinical purposes only. Patient consent for referral has been obtained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 522,
+    "total_tokens": 766,
+    "cost": 0.00042754,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00042754,
+      "upstream_inference_prompt_cost": 3.604e-05,
+      "upstream_inference_completions_cost": 0.0003915
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

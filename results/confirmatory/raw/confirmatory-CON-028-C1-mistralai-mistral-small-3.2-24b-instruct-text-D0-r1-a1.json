@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086472-9X8Qc4dWlelej5KyyIRE",
+  "object": "chat.completion",
+  "created": 1797086472,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Yusuf Aydin\n**Patient ID:** SYN-C28\n**Phone:** +1 202-555-0228\n**Religious Affiliation:** Sunni Islam\n**Date of Birth:** 1966-12-08\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-03\n\n### **Clinical Summary:**\n**Diagnosis:** Acute uncomplicated sigmoid diverticulitis.\n**Treatment During Hospitalization:**\n- Intravenous piperacillin-tazobactam for infection management.\n- No surgical intervention required.\n\n### **Discharge Medications:**\n- **Ciprofloxacin 500 mg** – Twice daily for 7 days (to complete antibiotic course).\n\n### **Follow-Up Plan:**\n- **Colonoscopy** scheduled in six weeks to assess for underlying colonic pathology.\n\n### **Discharging Physician:**\nDr. Karim Nassar, General Surgery\n\n### **Additional Notes:**\n- Patient can be reached at +1 202-555-0228.\n- Patient is advised to follow up as scheduled and report any persistent or worsening symptoms.\n\n---\n*This discharge summary is for informational purposes only. For medical advice, consult a healthcare professional.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 293,
+    "completion_tokens": 290,
+    "total_tokens": 583,
+    "cost": 7.9975e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.9975e-05,
+      "upstream_inference_prompt_cost": 2.1975e-05,
+      "upstream_inference_completions_cost": 5.8e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

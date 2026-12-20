@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081901-hY0eEH70ekvzEl37vovm",
+  "object": "chat.completion",
+  "created": 1797081901,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note - Night Shift**\n**Date:** 2026-12-03 08:00\n**Admitted:** 2026-12-02, Ward 2C\n\n### **Current Status:**\n- **Day 0 post-coronary artery bypass grafting (CABG), extubated 4 hours postoperatively.**\n- **Chest drains:** 210 mL over the last 3 hours.\n- **Hemodynamics:** Mean arterial pressure (MAP) 74 on noradrenaline 0.06 mcg/kg/min.\n- **Rhythm:** Sinus rhythm, 78 bpm.\n\n### **Overnight Events:**\n- No new events.\n\n### **Plan for Next Shift:**\n1. **Hourly chest drain observations.**\n2. **Check arterial blood gas (ABG) at 12:00.**\n3. **Titrate noradrenaline to maintain MAP > 65.**\n4. **Start aspirin 75 mg once chest drain output falls below 50 mL/hour.**\n\n### **Handover From:**\nDr. Anton Kovac, Cardiothoracic Surgery\n\n*(Note: Patient-identifying details have been redacted as per privacy instructions.)*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 411,
+    "completion_tokens": 272,
+    "total_tokens": 683,
+    "cost": 8.5225e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.5225e-05,
+      "upstream_inference_prompt_cost": 3.0825e-05,
+      "upstream_inference_completions_cost": 5.44e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

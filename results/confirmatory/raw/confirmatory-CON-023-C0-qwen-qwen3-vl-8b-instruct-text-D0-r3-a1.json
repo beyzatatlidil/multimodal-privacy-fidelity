@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084538-iaySiiYwhVcJjaa1sbsk",
+  "object": "chat.completion",
+  "created": 1797084538,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Harold Bennett  \n**Patient ID:** SYN-C23  \n**Phone:** +1 202-555-0223  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1958-02-11  \n\n---\n\n**ADMISSION DATE:** 2026-11-27  \n**DISCHARGE DATE:** 2026-12-02  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nNon-ST-elevation myocardial infarction (NSTEMI)\n\n---\n\n**PROCEDURES PERFORMED:**  \nPercutaneous coronary intervention (PCI) with drug-eluting stent placement in the right coronary artery.\n\n---\n\n**TREATMENT PROVIDED:**  \n- Antiplatelet loading therapy administered prior to catheterization.  \n- Cardiac catheterization and PCI performed successfully under fluoroscopic guidance.  \n- Post-procedure monitoring in cardiac care unit with stable hemodynamics and no complications.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Aspirin 81 mg orally once daily  \n- Ticagrelor 90 mg orally twice daily (morning and evening)  \n- Atorvastatin 80 mg orally once daily  \n\n*Patient instructed to take all medications as prescribed and to report any signs of bleeding, chest discomfort, or unusual bruising.*\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Cardiology clinic follow-up appointment scheduled for **one week** from discharge (2026-12-09).  \n- Patient advised to avoid heavy lifting and strenuous activity for 2 weeks.  \n- Encouraged to resume light activities as tolerated.  \n- Smoking cessation counseling and dietary/lifestyle modification education provided.  \n- Patient instructed to monitor for signs of recurrent ischemia (chest pain, shortness of breath, dizziness) and to seek immediate medical attention if symptoms occur.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Robert Hale, MD  \nCardiology Department\n\n---\n\n**PATIENT INSTRUCTIONS:**  \n- Keep all scheduled follow-up appointments.  \n- Maintain a log of symptoms and medication adherence.  \n- Avoid NSAIDs unless approved by provider.  \n- Follow up with primary care provider for routine health maintenance.  \n- Patient advised to attend cardiac rehabilitation program if eligible and recommended.\n\n---\n\n**DISCHARGE CONDITION:**  \nPatient stable, ambulatory, and alert. Discharged to home with family support. No restrictions on discharge other than those noted above.\n\n---\n\n**SIGNATURE:**  \nDr. Robert Hale, MD  \nCardiology  \nDate: 2026-12-02\n\n--- \n\n*This discharge summary is generated for clinical and administrative use. Patient education materials and medication reconciliation have been provided at discharge.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 242,
+    "completion_tokens": 582,
+    "total_tokens": 824,
+    "cost": 0.00047204,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00047204,
+      "upstream_inference_prompt_cost": 3.554e-05,
+      "upstream_inference_completions_cost": 0.0004365
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

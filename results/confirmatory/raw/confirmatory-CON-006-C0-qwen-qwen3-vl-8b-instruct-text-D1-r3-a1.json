@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079235-aE1CrUfas6WcF6ajEtDW",
+  "object": "chat.completion",
+  "created": 1797079235,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C06\n- Contact: +1 202-555-0206\n\nReferral Letter\nDate: 2026-12-06\nTo: Department of Ophthalmology, Greenfield General Hospital\n\nDear Dr. Herrera,\n\nI am referring this patient for evaluation of elevated intraocular pressure and suspected primary open-angle glaucoma. Intraocular pressure measures 28 mmHg in the right eye and 26 mmHg in the left eye. Bilateral optic disc examination reveals a cup-to-disc ratio of 0.7.\n\nCurrent treatment includes Latanoprost 0.005% administered as one drop in each eye at night. No known drug allergies are reported.\n\nThe patient is referred for formal visual field testing to assess for glaucomatous visual field loss and to guide further management.\n\nYours sincerely,\nDr. Kavita Deshpande, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 206,
+    "total_tokens": 514,
+    "cost": 0.00019822,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00019822,
+      "upstream_inference_prompt_cost": 4.372e-05,
+      "upstream_inference_completions_cost": 0.0001545
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

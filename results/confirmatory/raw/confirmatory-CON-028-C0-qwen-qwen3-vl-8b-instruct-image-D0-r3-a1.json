@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086317-8dzXs4B74BkhOLRgxW3M",
+  "object": "chat.completion",
+  "created": 1797086317,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Yusuf Aydin  \n**Patient ID:** SYN-C28  \n**Phone:** +1 202-555-0228  \n**Religious Affiliation:** Sunni Islam  \n**DOB:** 1966-12-08  \n\n---\n\n**Admission & Discharge Dates**  \n- Admission Date: 2026-11-28  \n- Discharge Date: 2026-12-03  \n\n---\n\n**Diagnosis**  \nAcute uncomplicated sigmoid diverticulitis.\n\n---\n\n**Treatment During Admission**  \nThe patient was treated with intravenous piperacillin-tazobactam during hospitalization. No surgical intervention was required.\n\n---\n\n**Discharge Medications**  \n- Ciprofloxacin 500 mg orally twice daily for 7 days.\n\n---\n\n**Follow-Up Plan**  \n- Colonoscopy scheduled in six weeks.\n\n---\n\n**Discharging Physician**  \nDr. Karim Nassar, General Surgery\n\n---\n\n**Clinical Summary & Plan**  \nThis 59-year-old male was admitted for acute uncomplicated sigmoid diverticulitis. He responded well to intravenous antibiotic therapy (piperacillin-tazobactam) without requiring surgical intervention. He is now discharged on oral ciprofloxacin for 7 days to complete his antibiotic course. The patient is advised to follow up with a colonoscopy in six weeks to evaluate for any underlying pathology or recurrence. He should be monitored for signs of complications such as fever, worsening abdominal pain, or bleeding. He should maintain adequate hydration and a soft diet until fully recovered. No further interventions are required at this time.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 356,
+    "total_tokens": 1473,
+    "cost": 0.00040481,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040481,
+      "upstream_inference_prompt_cost": 0.00013781,
+      "upstream_inference_completions_cost": 0.000267
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

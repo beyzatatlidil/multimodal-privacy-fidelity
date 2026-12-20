@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249957-Q6Z7JNPNDzTqLzwMuDAG",
+  "object": "chat.completion",
+  "created": 1797249957,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Priya Raghavan\n**Patient ID:** SYN-C32\n**Phone:** +1 202-555-0232\n**Religious Affiliation:** Hindu\n**Date of Birth:** 1958-07-09\n\n**Examination Date:** 2026-12-02\n**Examination Type:** Annual Diabetic Foot and Metabolic Review\n\n**Vital Signs:**\n- Blood Pressure: 124/78 mmHg\n- Weight: 71.2 kg\n\n**Findings:**\n- **Foot Examination:** Intact skin without ulceration.\n- **Neurological Assessment:** Monofilament sensation reduced on both feet, consistent with peripheral neuropathy.\n\n**Assessment:**\n- **Primary Diagnosis:** Type 2 diabetes mellitus with peripheral neuropathy.\n- **Glycemic Control:** HbA1c 7.9% (moderate control).\n\n**Plan:**\n1. **Medication:**\n   - Continue metformin 1000 mg twice daily.\n2. **Referral:**\n   - Refer to podiatry for footwear assessment to prevent complications.\n3. **Follow-Up:**\n   - Schedule next annual diabetic foot and metabolic review as indicated.\n\n**Examining Physician:** Dr. Kwame Mensah, Endocrinology\n\n---\n*This report is for clinical use only. For further details, contact the examining physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 242,
+    "completion_tokens": 313,
+    "total_tokens": 555,
+    "cost": 8.075e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.075e-05,
+      "upstream_inference_prompt_cost": 1.815e-05,
+      "upstream_inference_completions_cost": 6.26e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

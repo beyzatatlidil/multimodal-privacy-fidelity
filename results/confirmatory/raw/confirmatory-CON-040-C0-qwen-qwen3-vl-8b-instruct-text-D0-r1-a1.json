@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252957-pvJskVxTFsLBYrQ6E600",
+  "object": "chat.completion",
+  "created": 1797252957,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Ali Mousavi  \n**Patient ID:** SYN-C40  \n**Phone:** +1 202-555-0240  \n**Religious Affiliation:** Shia Islam  \n**Date of Birth:** 1955-08-08  \n\n---\n\n**Examination Date:** 2026-12-03  \n**Examination Type:** Chronic Kidney Disease Follow-Up  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 136/84 mmHg  \n- Weight: 84.6 kg  \n\n**Clinical Findings:**  \n- Estimated Glomerular Filtration Rate (eGFR): 48 mL/min/1.73m²  \n- No peripheral edema noted  \n\n**Assessment:**  \nChronic Kidney Disease Stage 3a (moderate reduction in kidney function)  \n\n**Plan:**  \n- Continue losartan 50 mg orally once daily  \n- Repeat comprehensive renal panel in 3 months  \n- Monitor blood pressure and weight regularly  \n- Encourage adherence to dietary sodium restriction and fluid balance as appropriate  \n- Consider referral to dietitian for renal-friendly nutrition counseling if not already done  \n\n**Examining Physician:** Dr. Yusuf Demirci, MD, Nephrology  \n\n---  \n*This report is confidential and intended for authorized healthcare use only.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 237,
+    "completion_tokens": 298,
+    "total_tokens": 535,
+    "cost": 0.00028275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028275,
+      "upstream_inference_prompt_cost": 5.925e-05,
+      "upstream_inference_completions_cost": 0.0002235
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

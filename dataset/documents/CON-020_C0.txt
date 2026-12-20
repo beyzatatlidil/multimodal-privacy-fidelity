@@ -1,0 +1,17 @@
+Patient Name: Zainab Al-Hashimi
+Patient ID: SYN-C20
+Phone: +1 202-555-0220
+Religious affiliation: Shia Islam
+DOB: 1993-04-15
+
+Patient Handover Note - Night Shift
+Date: 2026-12-08 08:00
+Admitted: 2026-12-07, Ward 3B
+
+Current status: Post-ictal observation after a generalised tonic-clonic seizure lasting 2 minutes. Recovery to baseline within 45 minutes. Glasgow Coma Scale 15 at 07:00. Levetiracetam 500 mg twice daily started.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue 2-hourly neurological observations. Arrange electroencephalogram within 24 hours. Administer levetiracetam 500 mg at 08:00. Seizure precautions in place.
+
+Handover from: Dr. Aisha Rahman, Neurology

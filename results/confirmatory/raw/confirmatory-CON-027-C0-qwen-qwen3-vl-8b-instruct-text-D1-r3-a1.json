@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085978-rxM8x11VPRPheCkS5UFB",
+  "object": "chat.completion",
+  "created": 1797085978,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-C27\n- Contact: [Redacted]\n\nDischarge Summary\n\nAdmission Date: 2026-11-24  \nDischarge Date: 2026-12-01\n\nDiagnoses:\nCommunity-acquired pneumonia superimposed on chronic obstructive pulmonary disease (COPD).\n\nTreatment During Admission:\n- Intravenous ceftriaxone administered for 5 days.\n- Oral azithromycin completed as outpatient therapy.\n- Inhaled tiotropium continued throughout hospitalization for COPD management.\n\nDischarge Medications:\n- Amoxicillin-clavulanate 875 mg orally, twice daily for 5 days.\n\nFollow-up Plan:\n- Scheduled outpatient pulmonology clinic visit within two weeks for reassessment.\n\nDischarging Physician:\nDr. Anders Lund, Pulmonology\n\nNote: Patient is advised to monitor for signs of respiratory deterioration, including increased dyspnea, fever, or purulent sputum. Encourage adherence to prescribed antibiotics and inhaler regimen. Smoking cessation and avoidance of respiratory irritants are strongly recommended. Follow-up appointment is critical to assess response to treatment and adjust management as needed.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 258,
+    "total_tokens": 541,
+    "cost": 0.00023097,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00023097,
+      "upstream_inference_prompt_cost": 3.747e-05,
+      "upstream_inference_completions_cost": 0.0001935
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

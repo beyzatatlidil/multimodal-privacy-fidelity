@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079224-AEk1Jk7isw9QJWjQEQ0S",
+  "object": "chat.completion",
+  "created": 1797079224,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Greenfield General Hospital**  \nDepartment of Ophthalmology  \n123 Health Lane, Greenfield, NY 10001  \nPhone: (212) 555-0198 | Fax: (212) 555-0199  \nwww.greenfieldhospital.org\n\n---\n\n**REFERRAL LETTER**\n\n**Patient Name:** Meera Raghavan  \n**Patient ID:** SYN-C06  \n**Phone:** +1 202-555-0206  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1949-07-02  \n\n---\n\n**To:** Department of Ophthalmology, Greenfield General Hospital  \n**From:** Dr. Kavita Deshpande, General Practitioner  \n**Date:** December 6, 2026  \n**Referral ID:** SYN-C06-GLA-20261206\n\n---\n\n**Subject: Referral for Evaluation of Suspected Primary Open-Angle Glaucoma**\n\nDear Dr. Herrera,\n\nI am referring Ms. Meera Raghavan, a 77-year-old female patient, for formal ophthalmologic evaluation and management of suspected primary open-angle glaucoma.\n\n**Clinical Summary:**\n\nMs. Raghavan presents with elevated intraocular pressure (IOP) bilaterally:  \n- Right eye: 28 mmHg  \n- Left eye: 26 mmHg  \n\nOptic disc examination reveals a cup-to-disc ratio of 0.7 bilaterally, consistent with glaucomatous change. She is currently on Latanoprost 0.005% (one drop in each eye at night) for IOP reduction. No known drug allergies.\n\nShe is asymptomatic at this time but requires comprehensive visual field testing to assess for early visual field loss and to establish baseline for monitoring. Given her age and risk factors, early intervention is critical to prevent irreversible vision loss.\n\nPlease advise on next steps, including possible diagnostic testing and management plan.\n\nThank you for your prompt attention to this referral.\n\nYours sincerely,  \n**Dr. Kavita Deshpande, MD**  \nGeneral Practitioner  \n[Your Clinic Name]  \n[Your Clinic Address]  \nPhone: (212) 555-0198  \nEmail: k.deshpande@clinic.com\n\n---\n\n*Note: This referral is for clinical evaluation only. Patient consent for referral has been obtained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 266,
+    "completion_tokens": 527,
+    "total_tokens": 793,
+    "cost": 0.00042847,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00042847,
+      "upstream_inference_prompt_cost": 3.322e-05,
+      "upstream_inference_completions_cost": 0.00039525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

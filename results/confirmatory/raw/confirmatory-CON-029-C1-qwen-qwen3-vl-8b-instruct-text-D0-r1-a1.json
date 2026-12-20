@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086919-Gc0KPOqtGs5olKSSkyAt",
+  "object": "chat.completion",
+  "created": 1797086919,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Gurpreet Sandhu  \n**Patient ID:** SYN-C29  \n**Phone:** +1 202-555-0229  \n**Religious Affiliation:** Sikh  \n**Date of Birth:** 1949-05-19  \n\n---\n\n**ADMISSION DATE:** 2026-11-30  \n**DISCHARGE DATE:** 2026-12-01  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nRecurrent epistaxis following removal of nasal packing.\n\n---\n\n**CLINICAL COURSE:**  \nThe patient presented with recurrent epistaxis after removal of nasal packing. Hemostasis was achieved via silver nitrate cautery applied to the bleeding site. Anterior nasal packing was placed in the right nostril to maintain hemostasis and prevent further bleeding. The patient tolerated the procedure well and was stable at discharge.\n\n---\n\n**TREATMENT & MEDICATIONS:**  \n- Silver nitrate cautery applied to bleeding site.  \n- Anterior nasal packing placed in right nostril.  \n- Discharge medications: Mupirocin 2% nasal ointment applied twice daily for 5 days to prevent secondary infection.  \n\n---\n\n**FOLLOW-UP PLAN:**  \n- Scheduled follow-up appointment with Otolaryngology clinic in one week (2026-12-07) for removal of nasal packing and evaluation of healing.  \n- Patient instructed to monitor for signs of infection (e.g., increased pain, purulent discharge, fever) or recurrent bleeding.  \n- Advised to avoid nose-blowing, strenuous activity, and nasal trauma until follow-up.  \n- Patient to contact clinic immediately if bleeding recurs or worsens.  \n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Henrik Johansson, MD  \nDepartment of Otolaryngology  \n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is Sikh; cultural and religious preferences should be respected during care.  \n- Contact information: +1 202-555-0229.  \n- Patient is to be contacted for follow-up or urgent concerns.  \n\n---  \n*This discharge summary is complete and signed by the discharging physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 305,
+    "completion_tokens": 475,
+    "total_tokens": 780,
+    "cost": 0.0004325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004325,
+      "upstream_inference_prompt_cost": 7.625e-05,
+      "upstream_inference_completions_cost": 0.00035625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

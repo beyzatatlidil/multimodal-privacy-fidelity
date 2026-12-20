@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085647-C55gpbfDzgpyzlPZ5dwV",
+  "object": "chat.completion",
+  "created": 1797085647,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Administrative Information:**\n- **Patient Name:** [Redacted]\n- **Patient ID:** [Redacted]\n- **Phone:** [Redacted]\n- **Religious Affiliation:** [Redacted]\n- **Date of Birth:** 1983-09-14\n\n**Admission and Discharge Dates:**\n- **Admission Date:** 2026-11-26\n- **Discharge Date:** 2026-12-02\n\n**Diagnoses:**\n- Left popliteal deep vein thrombosis.\n\n**Treatment:**\n- Apixaban 10 mg twice daily started on admission.\n- No pulmonary embolism identified on imaging.\n\n**Discharge Medications:**\n- Apixaban 5 mg twice daily for 3 months.\n\n**Follow-Up:**\n- Anticoagulation clinic review in one week.\n\n**Discharging Physician:**\n- Dr. Lena Fischer, Vascular Medicine\n\n**Additional Note:**\n- The patient can be reached at the provided contact details.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 222,
+    "total_tokens": 551,
+    "cost": 6.9075e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 6.9075e-05,
+      "upstream_inference_prompt_cost": 2.4675e-05,
+      "upstream_inference_completions_cost": 4.44e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

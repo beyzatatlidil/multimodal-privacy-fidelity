@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079485-V37kuXAa6gQTHFxwlpAp",
+  "object": "chat.completion",
+  "created": 1797079485,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Silverlake Medical Center**  \nDepartment of Endocrinology  \n123 Health Avenue, Silverlake, CA 90240  \nPhone: (213) 555-0198 | Fax: (213) 555-0199  \nwww.silverlakehealth.org\n\n---\n\n**Referral Letter**\n\n**Patient Name:** Dimitra Economou  \n**Patient ID:** SYN-C07  \n**Phone:** +1 202-555-0207  \n**Date of Birth:** 1968-05-27  \n**Religious Affiliation:** Eastern Orthodox  \n\n---\n\n**To:** Department of Endocrinology, Silverlake Medical Center  \n**From:** Dr. Anna Petridou, General Practitioner  \n**Date:** 2026-12-07  \n\n---\n\n**Subject: Referral for Optimisation of Glycaemic Control in Patient with Newly Diagnosed Type 2 Diabetes Mellitus**\n\nDear Dr. Almeida,\n\nI am referring Ms. Dimitra Economou (Patient ID: SYN-C07) for specialist evaluation and management of her newly diagnosed type 2 diabetes mellitus.\n\n**Clinical Summary:**\n\n- **Diagnosis:** Newly diagnosed type 2 diabetes mellitus  \n- **Key Laboratory Findings:**  \n  - Fasting plasma glucose: 9.8 mmol/L  \n  - Glycated haemoglobin (HbA1c): 8.9%  \n- **Body Mass Index (BMI):** 31 kg/m² (obese class I)  \n- **Current Medication:** Metformin 500 mg twice daily  \n- **Allergies:** None known  \n- **Religious Affiliation:** Eastern Orthodox (may be relevant for dietary or lifestyle counselling)\n\nThe patient is seeking optimisation of glycaemic control and is currently on monotherapy with metformin. Given her elevated HbA1c and BMI, further assessment and potential intensification of therapy are indicated.\n\nPlease advise on appropriate next steps, including possible adjustment of pharmacotherapy, lifestyle intervention recommendations, and/or referral to a diabetes educator or dietitian. We welcome any follow-up communication regarding her care plan.\n\nThank you for your time and assistance.\n\nYours sincerely,  \n**Dr. Anna Petridou, General Practitioner**  \n[Signature if printed]  \nSilverlake Primary Care Clinic  \n+1 213-555-0100\n\n--- \n\n*Note: This referral is for clinical purposes only. Patient consent for referral has been obtained.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 543,
+    "total_tokens": 787,
+    "cost": 0.00046825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00046825,
+      "upstream_inference_prompt_cost": 6.1e-05,
+      "upstream_inference_completions_cost": 0.00040725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

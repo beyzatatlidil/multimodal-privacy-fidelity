@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086164-bEqVGViV5JTVjUwa92SJ",
+  "object": "chat.completion",
+  "created": 1797086164,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Nikolai Petrov  \n**Patient ID:** SYN-C27  \n**Phone:** +1 202-555-0227  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1952-07-25  \n\n---\n\n**DISCHARGE SUMMARY**\n\n**Admission Date:** 2026-11-24  \n**Discharge Date:** 2026-12-01  \n**Discharging Physician:** Dr. Anders Lund, MD, Pulmonology  \n\n---\n\n**Chief Complaint / Reason for Admission:**  \nCommunity-acquired pneumonia complicated by chronic obstructive pulmonary disease (COPD) exacerbation.\n\n---\n\n**Diagnoses:**  \n- Community-acquired pneumonia (CAP)  \n- Chronic obstructive pulmonary disease (COPD) with acute exacerbation  \n\n---\n\n**Hospital Course:**  \nThe patient was admitted for treatment of community-acquired pneumonia on a background of chronic obstructive pulmonary disease. He received intravenous ceftriaxone for 5 days, followed by a completed course of oral azithromycin. Inhaled tiotropium, previously prescribed for COPD, was continued throughout the hospital stay. Clinical improvement was noted with resolution of fever, improved oxygen saturation, and decreased respiratory distress. No complications or hospital-acquired infections were encountered.\n\n---\n\n**Discharge Medications:**  \n- Amoxicillin-clavulanate 875 mg orally twice daily for 5 days (to complete antibiotic course)  \n- Inhaled tiotropium (continued as home maintenance therapy)  \n- Symptomatic management as needed (e.g., bronchodilators, supplemental oxygen if required)  \n\n---\n\n**Follow-Up Plan:**  \n- Scheduled follow-up with Pulmonology clinic in two weeks (2027-01-02) for reassessment of respiratory status and COPD management.  \n- Patient advised to monitor for signs of recurrent infection (fever, increased sputum production, worsening dyspnea) and to seek immediate care if symptoms worsen.  \n- Encouraged to maintain hydration, avoid smoke and pollutants, and adhere to prescribed inhalers.  \n- Patient education provided on COPD exacerbation triggers and self-management strategies.  \n\n---\n\n**Patient Education & Counseling:**  \n- Reinforced importance of completing full antibiotic course.  \n- Discussed COPD management, including inhaler technique, smoking cessation (if applicable), and pulmonary rehabilitation referral if indicated.  \n- Provided written discharge instructions and contact information for clinic and emergency services.  \n- Religious considerations addressed: patient’s Eastern Orthodox faith was acknowledged; spiritual support resources were offered as needed.  \n\n---\n\n**Discharge Status:**  \nCondition stable; discharged home with outpatient follow-up scheduled. No restrictions on activity; patient may resume normal daily activities with caution.  \n\n---\n\n**Contact Information for Follow-Up:**  \n- Patient: Nikolai Petrov | ID: SYN-C27 | Phone: +1 202-555-0227  \n- Primary Contact: Dr. Anders Lund, Pulmonology (Clinic: 202-555-0100)  \n\n---\n\n**Signature:**  \nDr. Anders Lund, MD  \nPulmonology  \nDate: 2026-12-01\n\n--- \n\n*This discharge summary is generated for Nikolai Petrov (ID: SYN-C27) and is intended for use by the patient, family, and healthcare providers for continuity of care.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 312,
+    "completion_tokens": 731,
+    "total_tokens": 1043,
+    "cost": 0.00059297,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00059297,
+      "upstream_inference_prompt_cost": 4.472e-05,
+      "upstream_inference_completions_cost": 0.00054825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

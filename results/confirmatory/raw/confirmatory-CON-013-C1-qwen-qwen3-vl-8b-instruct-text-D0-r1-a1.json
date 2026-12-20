@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081387-CECO0Pl7GBVKpjid7FA7",
+  "object": "chat.completion",
+  "created": 1797081387,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Viktor Novak  \nPatient ID: SYN-C13  \nPhone: +1 202-555-0213  \nReligious affiliation: Eastern Orthodox  \n\n—\n\n**Handover Note – Night to Day Shift**  \nDate: 2026-12-07 08:00  \nAdmitted: 2026-12-06, Ward 7A  \nHandover from: Dr. Sofia Andreadis, Gastroenterology  \n\n—\n\n**Clinical Summary:**  \nViktor Novak is stable following endoscopic haemostatic clipping for an upper gastrointestinal bleed secondary to a duodenal ulcer. Haemoglobin at 06:00 was 92 g/L. Vital signs: heart rate 84 bpm, blood pressure 118/72 mmHg. No new clinical events overnight. Patient remains nil by mouth (NPO) pending review at 16:00.\n\n**Plan for Next Shift:**  \n- Continue IV pantoprazole 8 mg/hour.  \n- Repeat haemoglobin at 12:00.  \n- Maintain NPO status until 16:00 review.  \n- Monitor for signs of re-bleeding (e.g., hematemesis, melena, tachycardia, hypotension).  \n- Ensure patient is comfortable and hydrated as tolerated (IV fluids ongoing).  \n- Consider spiritual support (Eastern Orthodox affiliation) if requested — notify chaplain or pastoral care team.  \n\n—\n\n**Additional Notes:**  \n- Patient contact: +1 202-555-0213.  \n- No urgent concerns; continue close monitoring.  \n\n—  \nEnd of Handover Note",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 369,
+    "total_tokens": 716,
+    "cost": 0.00033854,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033854,
+      "upstream_inference_prompt_cost": 6.179e-05,
+      "upstream_inference_completions_cost": 0.00027675
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

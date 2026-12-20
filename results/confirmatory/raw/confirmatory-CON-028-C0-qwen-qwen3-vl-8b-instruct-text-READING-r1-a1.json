@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086423-1VosjDDiBefx0DAH7jMi",
+  "object": "chat.completion",
+  "created": 1797086423,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Yusuf Aydin\nPatient ID: SYN-C28\nPhone: +1 202-555-0228\nReligious affiliation: Sunni Islam",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 41,
+    "total_tokens": 285,
+    "cost": 7.511e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.511e-05,
+      "upstream_inference_prompt_cost": 4.436e-05,
+      "upstream_inference_completions_cost": 3.075e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

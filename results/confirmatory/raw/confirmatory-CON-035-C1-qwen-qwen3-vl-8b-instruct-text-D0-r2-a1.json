@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251344-C8BTX0LdK3aGwvrIRvum",
+  "object": "chat.completion",
+  "created": 1797251344,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Mateo Rossi  \n**Patient ID:** SYN-C35  \n**Phone:** +1 202-555-0235  \n**Religious Affiliation:** Atheist  \n**Date of Birth:** 1994-09-27  \n\n---\n\n**Examination Date:** 2026-12-05  \n**Examination Type:** Pre-marathon athletic clearance evaluation  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 118/72 mmHg  \n- Heart Rate: 54 bpm at rest  \n\n**Clinical Findings:**  \n- Resting electrocardiogram (ECG): Sinus bradycardia without ischemic changes.  \n- Cardiorespiratory auscultation: Unremarkable.  \n\n**Assessment:**  \nNo cardiac contraindications to endurance exercise. The patient’s resting heart rate and ECG findings are consistent with a well-conditioned athlete and do not indicate any acute or chronic cardiac pathology that would preclude marathon participation.  \n\n**Plan:**  \n- Clear for marathon participation.  \n- Advise patient to maintain adequate hydration during the event.  \n- Recommend routine post-event follow-up if symptoms arise (e.g., chest discomfort, dizziness, or excessive fatigue).  \n\n---\n\n**Examining Physician:**  \nDr. Carla Mendes, MD  \nSports Medicine  \n\n---\n\n**Additional Note:**  \nPatient Mateo Rossi (ID: SYN-C35) may be contacted at +1 202-555-0235 for follow-up or clarification.  \n\n---  \n*This report is for clinical use only. No medical advice should be derived from this document without direct physician consultation.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 366,
+    "total_tokens": 672,
+    "cost": 0.00031772,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031772,
+      "upstream_inference_prompt_cost": 4.322e-05,
+      "upstream_inference_completions_cost": 0.0002745
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

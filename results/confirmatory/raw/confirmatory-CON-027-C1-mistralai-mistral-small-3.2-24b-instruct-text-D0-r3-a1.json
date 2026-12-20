@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086056-fI0SPBH1rglIrOrNfIic",
+  "object": "chat.completion",
+  "created": 1797086056,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Nikolai Petrov\n**Patient ID:** SYN-C27\n**Phone:** +1 202-555-0227\n**Religious Affiliation:** Eastern Orthodox\n**Date of Birth:** 1952-07-25\n\n**Admission Date:** 2026-11-24\n**Discharge Date:** 2026-12-01\n\n**Discharging Physician:** Dr. Anders Lund, Pulmonology\n\n---\n\n### **Clinical Summary:**\n**Diagnoses:**\n- Community-acquired pneumonia (CAP) on a background of chronic obstructive pulmonary disease (COPD).\n\n**Hospital Course:**\n- The patient was treated with intravenous ceftriaxone for 5 days and completed an oral azithromycin course.\n- Inhaled tiotropium was continued throughout the admission for COPD management.\n\n**Discharge Medications:**\n- Amoxicillin-clavulanate 875 mg twice daily for 5 days (to complete the antibiotic course).\n\n**Follow-Up:**\n- Pulmonology clinic review in two weeks.\n\n**Additional Notes:**\n- The patient can be reached at +1 202-555-0227.\n\n---\n\n**Discharging Physician:** Dr. Anders Lund, Pulmonology\n**Date of Discharge:** 2026-12-01\n\n---\nThis discharge summary follows standard formatting, including patient identification, clinical details, treatment, medications, and follow-up instructions.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 304,
+    "completion_tokens": 326,
+    "total_tokens": 630,
+    "cost": 0.000132,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000132,
+      "upstream_inference_prompt_cost": 3.42e-05,
+      "upstream_inference_completions_cost": 9.78e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

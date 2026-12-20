@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079708-k7lBHKN1XSP3ODFd85nk",
+  "object": "chat.completion",
+  "created": 1797079708,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** Ebba Lindgren\n**Patient ID:** SYN-C08\n**Phone:** +1 202-555-0208\n**Religious Affiliation:** Lutheran\n**Date of Birth:** 1955-03-14\n\n**Date:** 2026-12-08\n**To:** Department of Pulmonology, Foxglove District Hospital\n\n**Dear Dr. Forsberg,**\n\nI am referring **Ebba Lindgren**, a 71-year-old female, for further evaluation of a **chronic cough** persisting for **three months**, complicated by a **single episode of hemoptysis** one week ago. A **chest radiograph** demonstrates a **right upper lobe opacity**.\n\n**Current Medications:**\n- Tiotropium 18 mcg once daily\n\n**Allergies:** None known\n\nGiven the concerning symptoms and radiographic findings, I would appreciate your expertise in performing a **bronchoscopic evaluation** to further assess the etiology of her cough and hemoptysis.\n\nPlease contact me if additional information is required.\n\n**Yours sincerely,**\n**Dr. Jonas Holmgren, General Practitioner**\n\n---\nThis letter follows a standard clinical referral format, including administrative details, a concise clinical summary, and a clear request for further evaluation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 229,
+    "completion_tokens": 288,
+    "total_tokens": 517,
+    "cost": 0.0001121625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001121625,
+      "upstream_inference_prompt_cost": 2.57625e-05,
+      "upstream_inference_completions_cost": 8.64e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

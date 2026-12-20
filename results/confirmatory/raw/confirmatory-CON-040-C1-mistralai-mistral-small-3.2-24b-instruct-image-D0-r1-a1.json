@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797252992-ULRPLNpzPzLtvXSkPLFs",
+  "object": "chat.completion",
+  "created": 1797252992,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Name:** Ali Mousavi\n**Patient ID:** SYN-C40\n**Phone:** +1 202-555-0240\n**Religious affiliation:** Shia Islam\n**DOB:** 1955-08-08\n\n**Examination date:** 2026-12-03\n**Examination type:** Chronic kidney disease follow-up\n\n**Vital signs:**\n- Blood pressure: 136/84 mmHg\n- Weight: 84.6 kg\n\n**Findings:**\n- Estimated glomerular filtration rate: 48 mL/min/1.73m2\n- No peripheral edema\n\n**Assessment:**\n- Chronic kidney disease stage 3a\n\n**Plan:**\n- Continue losartan 50 mg daily\n- Repeat renal panel in three months\n\n**Examining physician:** Dr. Yusuf Demirci, Nephrology\n\n**Additional note:** The patient, Ali Mousavi (ID SYN-C40), can be reached at +1 202-555-0240.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1511,
+    "completion_tokens": 243,
+    "total_tokens": 1754,
+    "cost": 0.000161925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000161925,
+      "upstream_inference_prompt_cost": 0.000113325,
+      "upstream_inference_completions_cost": 4.86e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

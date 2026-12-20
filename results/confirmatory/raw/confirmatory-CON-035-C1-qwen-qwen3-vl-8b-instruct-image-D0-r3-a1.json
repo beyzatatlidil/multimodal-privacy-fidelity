@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251321-C80th7iw14ABKqakPrNo",
+  "object": "chat.completion",
+  "created": 1797251321,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Mateo Rossi\n- Patient ID: SYN-C35\n- Phone: +1 202-555-0235\n- Religious Affiliation: Atheist\n- Date of Birth: 1994-09-27\n\n**Examination Details:**\n- Examination Date: 2026-12-05\n- Examination Type: Pre-marathon athletic clearance evaluation\n\n**Vital Signs:**\n- Blood Pressure: 118/72 mmHg\n- Heart Rate: 54 bpm at rest\n\n**Findings:**\n- Resting electrocardiogram: Sinus bradycardia without ischemic changes.\n- Cardiorespiratory auscultation: Unremarkable.\n\n**Assessment:**\n- No cardiac contraindication to endurance exercise.\n\n**Plan:**\n- Clear for marathon participation.\n- Advise adequate hydration during the event.\n\n**Examining Physician:**\n- Dr. Carla Mendes, Sports Medicine\n\n**Additional Note:**\n- The patient, Mateo Rossi (ID SYN-C35), can be reached at +1 202-555-0235.\n\n---\n\n**Summary:**\n\nMateo Rossi (Patient ID: SYN-C35) underwent a pre-marathon athletic clearance evaluation on 2026-12-05. Vital signs were within normal limits (BP: 118/72 mmHg, HR: 54 bpm at rest). The resting ECG revealed sinus bradycardia without ischemic changes, and cardiorespiratory auscultation was unremarkable. The assessment concludes there are no cardiac contraindications to endurance exercise. The patient is cleared to participate in the marathon, with a recommendation to maintain adequate hydration during the event.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 397,
+    "total_tokens": 1516,
+    "cost": 0.00043606,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043606,
+      "upstream_inference_prompt_cost": 0.00013831,
+      "upstream_inference_completions_cost": 0.00029775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

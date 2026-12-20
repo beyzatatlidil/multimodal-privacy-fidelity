@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082753-bF1OFDu3wxL49JLwOZWh",
+  "object": "chat.completion",
+  "created": 1797082753,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Rajinder Kaur  \n**Patient ID:** SYN-C18  \n**Phone:** +1 202-555-0218  \n**Religious Affiliation:** Sikh  \n**DOB:** 1965-02-28  \n\n---\n\n**Clinical Summary:**\n\n- **Admission Date:** 2026-12-03, Ward 5A  \n- **Diagnosis:** Acute pancreatitis, day 2, likely gallstone etiology  \n- **Current Status:**  \n  - Pain score: 3/10 on regular paracetamol (well-controlled)  \n  - Lipase: 8x ULN, trending downward  \n  - IV crystalloids: 150 mL/hour (ongoing)  \n- **Overnight Events:** None new  \n- **Religious Considerations:** Sikh – ensure dietary and fluid intake aligns with religious practices; avoid alcohol and non-vegetarian foods if contraindicated; consider prayer/ritual needs if applicable  \n\n---\n\n**Plan for Next Shift:**\n\n1. **Fluid Balance:** Continue strict hourly fluid input/output charting.  \n2. **Monitoring:**  \n   - Monitor serum calcium every 4 hours (risk of hypocalcemia in acute pancreatitis).  \n   - Assess pain every 4 hours; if score remains ≤3/10, prepare for oral fluid reintroduction.  \n3. **Diagnostic:**  \n   - Arrange abdominal ultrasound today to evaluate for gallstones or biliary obstruction.  \n4. **Medications/Interventions:**  \n   - Continue IV fluids and analgesia as tolerated.  \n   - Avoid oral intake until pain is well-controlled and bowel sounds return (if applicable).  \n5. **Communication:**  \n   - Notify surgical team if lipase rises, pain increases, or signs of complications (e.g., fever, vomiting, hypotension) develop.  \n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Clara Ekström, General Surgery  \n**Date/Time:** 2026-12-04 08:00  \n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 279,
+    "completion_tokens": 471,
+    "total_tokens": 750,
+    "cost": 0.00038972,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00038972,
+      "upstream_inference_prompt_cost": 3.647e-05,
+      "upstream_inference_completions_cost": 0.00035325
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

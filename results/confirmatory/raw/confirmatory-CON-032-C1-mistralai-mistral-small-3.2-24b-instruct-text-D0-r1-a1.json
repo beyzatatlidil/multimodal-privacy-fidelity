@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250093-ADKX4WqdTHT28QDmzkhs",
+  "object": "chat.completion",
+  "created": 1797250093,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Name:** Priya Raghavan\n**Patient ID:** SYN-C32\n**Phone:** +1 202-555-0232\n**Religious Affiliation:** Hindu\n**Date of Birth:** 1958-07-09\n\n**Examination Date:** 2026-12-02\n**Examination Type:** Annual Diabetic Foot and Metabolic Review\n\n### **Vital Signs:**\n- **Blood Pressure:** 124/78 mmHg\n- **Weight:** 71.2 kg\n\n### **Findings:**\n- **Foot Examination:** Intact skin without ulceration.\n- **Neurological Assessment:** Monofilament sensation reduced on both feet, consistent with peripheral neuropathy.\n- **Metabolic Control:** HbA1c 7.9%.\n\n### **Assessment:**\n- **Type 2 Diabetes Mellitus (T2DM)** with **peripheral neuropathy**.\n- **Glycemic Control:** Moderately controlled (HbA1c 7.9%).\n\n### **Plan:**\n1. **Medication:**\n   - Continue **metformin 1000 mg twice daily**.\n2. **Foot Care:**\n   - **Refer to podiatry** for footwear assessment to prevent complications.\n3. **Follow-Up:**\n   - Annual diabetic foot and metabolic review as indicated.\n\n**Examining Physician:** Dr. Kwame Mensah, Endocrinology\n\n**Additional Note:** The patient, Priya Raghavan (ID SYN-C32), can be reached at +1 202-555-0232.\n\n---\nThis report follows a structured clinical format, summarizing key findings, assessment, and management plan while maintaining patient confidentiality.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 316,
+    "completion_tokens": 379,
+    "total_tokens": 695,
+    "cost": 9.95e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 9.95e-05,
+      "upstream_inference_prompt_cost": 2.37e-05,
+      "upstream_inference_completions_cost": 7.58e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

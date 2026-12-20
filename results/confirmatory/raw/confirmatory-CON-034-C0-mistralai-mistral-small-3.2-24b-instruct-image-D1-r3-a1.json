@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250714-xxEnKsjLT3h1lBquZbPU",
+  "object": "chat.completion",
+  "created": 1797250714,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Examination date:** 2026-12-04\n**Examination type:** Thyroid nodule examination.\n\n**Vital signs:** Heart rate 68 bpm, regular.\n**Findings:** Palpable 1.5 cm nodule in the right thyroid lobe, firm and mobile with swallowing. No cervical lymphadenopathy.\n**Assessment:** Thyroid nodule requiring sonographic characterization.\n**Plan:** Order thyroid ultrasound with fine-needle aspiration if indicated.\n\n**Examining physician:** Dr. Nora Bergstrom, Internal Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1556,
+    "completion_tokens": 122,
+    "total_tokens": 1678,
+    "cost": 0.0001411,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001411,
+      "upstream_inference_prompt_cost": 0.0001167,
+      "upstream_inference_completions_cost": 2.44e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

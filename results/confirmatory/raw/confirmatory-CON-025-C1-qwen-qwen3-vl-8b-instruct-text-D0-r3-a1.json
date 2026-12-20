@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797085415-An9rY73aBO4JZ0CdVds1",
+  "object": "chat.completion",
+  "created": 1797085415,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Diego Ferreira  \n**Patient ID:** SYN-C25  \n**Phone:** +1 202-555-0225  \n**Religious Affiliation:** Atheist  \n**Date of Birth:** 1999-03-22  \n\n---\n\n**DISCHARGE SUMMARY**\n\n**Admission Date:** 2026-11-30  \n**Discharge Date:** 2026-12-03  \n**Discharging Physician:** Dr. Nia Adeyemi, MD, Emergency Medicine  \n\n---\n\n**Chief Complaint:**  \nAcute gastroenteritis with dehydration and associated nausea.\n\n**History of Present Illness:**  \nPatient presented to the emergency department with a 2-day history of watery diarrhea, intermittent vomiting, and abdominal cramping. He reported significant oral intake reduction and mild dehydration. No fever, blood in stool, or recent travel. No known foodborne exposure. Vital signs on admission showed tachycardia and mild hypotension consistent with dehydration. No signs of systemic infection or complications.\n\n**Diagnoses:**  \n- Acute viral gastroenteritis with dehydration (resolved)  \n- Nausea (resolved with treatment)\n\n**Treatment Provided:**  \n- Intravenous normal saline administered for rehydration.  \n- Ondansetron 4 mg IV administered for nausea control.  \n- Patient remained afebrile and hemodynamically stable throughout admission.  \n- No antibiotics prescribed — viral etiology confirmed by clinical course and absence of bacterial markers.\n\n**Discharge Medications:**  \n- Oral rehydration solution (ORS) as needed for continued hydration.  \n- No prescription medications required beyond ORS.  \n- Patient advised to avoid dairy, caffeine, and spicy foods until gastrointestinal symptoms resolve.\n\n**Follow-Up Plan:**  \n- Primary care follow-up within one week if symptoms persist or worsen.  \n- Patient instructed to return to ED if signs of dehydration recur (e.g., decreased urine output, dizziness, dry mucous membranes, or lethargy).  \n- Encouraged to maintain adequate fluid intake and monitor for resolution of diarrhea and nausea.\n\n**Patient Education:**  \n- Emphasized importance of hydration and gradual reintroduction of bland diet.  \n- Advised to avoid alcohol and nonsteroidal anti-inflammatory drugs (NSAIDs) until fully recovered.  \n- No dietary restrictions beyond temporary avoidance of irritants.  \n- Patient confirmed understanding of discharge instructions and follow-up plan.\n\n**Additional Notes:**  \n- Patient is an atheist; no religious or spiritual interventions required.  \n- Contactable at +1 202-555-0225 for any questions or concerns.  \n- Discharge was deemed appropriate with resolution of dehydration and symptoms.\n\n---\n\n**Signature:**  \nDr. Nia Adeyemi, MD  \nEmergency Medicine  \nDate: 2026-12-03\n\n--- \n\n*This discharge summary is complete and reflects the patient’s clinical course, treatment, and follow-up plan.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 284,
+    "completion_tokens": 624,
+    "total_tokens": 908,
+    "cost": 0.00050572,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00050572,
+      "upstream_inference_prompt_cost": 3.772e-05,
+      "upstream_inference_completions_cost": 0.000468
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082057-tBSVCW6nnpGEVrCroW2b",
+  "object": "chat.completion",
+  "created": 1797082057,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Yuki Tanaka  \n**Patient ID:** SYN-C16  \n**Phone:** +1 202-555-0216  \n**Religious affiliation:** Buddhist  \n**DOB:** 1972-10-08  \n\n---\n\n**Patient Handover Note – Night Shift**  \n**Date:** 2026-12-08 08:00  \n**Admitted:** 2026-12-07, Ward 4A  \n\n---\n\n**Current Status:**  \nPatient is admitted with **acute pyelonephritis**, on **day 1 of intravenous ceftriaxone 2 g daily**.  \n- **Vital signs at 06:00:** Temperature 38.6°C with rigors, heart rate 102 bpm, blood pressure 106/64 mmHg.  \n- **No new overnight events reported.**  \n\n---\n\n**Plan for Next Shift:**  \n1. **Continue 4-hourly temperature monitoring.**  \n2. **Administer intravenous paracetamol 1 g if temperature exceeds 38.5°C.**  \n3. **Repeat blood cultures if a new fever spike occurs.**  \n4. **Maintain urine output above 0.5 mL/kg/hour.**  \n\n---\n\n**Handover from:** Dr. Lina Haddad, Infectious Diseases",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 306,
+    "total_tokens": 1424,
+    "cost": 0.00036756,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036756,
+      "upstream_inference_prompt_cost": 0.00013806,
+      "upstream_inference_completions_cost": 0.0002295
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

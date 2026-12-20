@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081697-Sm2woE6vlQZxUum3MP3r",
+  "object": "chat.completion",
+  "created": 1797081697,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: Margaret Hughes  \nPatient ID: SYN-C14  \nContact: +1 202-555-0214  \nReligious affiliation: Protestant  \n\n—\n\nClinical Summary:  \nAdmitted on 2026-12-05 to Ward 6B. Currently experiencing an acute exacerbation of chronic obstructive pulmonary disease. On bilevel positive airway pressure (BiPAP) at 16/8 cmH2O. Respiratory rate 22 breaths per minute. Oxygen saturation 90% on 30% inspired oxygen. Arterial blood gas shows pH 7.33 and PaCO2 6.9 kPa.\n\nOvernight: No new events reported.\n\nPlan for Next Shift:  \n- Continue nebulised salbutamol 5 mg every 4 hours.  \n- Consider weaning BiPAP after arterial blood gas obtained at 12:00.  \n- Administer prednisolone 30 mg orally with breakfast.\n\nHandover from: Dr. Tania Petrova, Respiratory Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 406,
+    "completion_tokens": 229,
+    "total_tokens": 635,
+    "cost": 0.00022333,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 384,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022333,
+      "upstream_inference_prompt_cost": 5.158e-05,
+      "upstream_inference_completions_cost": 0.00017175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

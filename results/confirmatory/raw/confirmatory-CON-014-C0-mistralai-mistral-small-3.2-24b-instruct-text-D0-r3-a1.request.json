@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Margaret Hughes\nPatient ID: SYN-C14\nPhone: +1 202-555-0214\nReligious affiliation: Protestant\nDOB: 1949-07-25\n\nPatient Handover Note - Night Shift\nDate: 2026-12-06 08:00\nAdmitted: 2026-12-05, Ward 6B\n\nCurrent status: Acute exacerbation of chronic obstructive pulmonary disease on bilevel positive airway pressure 16/8 cmH2O. Respiratory rate 22. Oxygen saturation 90% on 30% inspired oxygen. Arterial pH 7.33 and PaCO2 6.9 kPa.\n\nOvernight events: none new.\n\nTasks for next shift: Continue nebulised salbutamol 5 mg every 4 hours. Consider weaning BiPAP after arterial blood gas at 12:00. Administer prednisolone 30 mg orally with breakfast.\n\nHandover from: Dr. Tania Petrova, Respiratory Medicine\n\nWrite a handover note for this patient. Use the standard handover format, including the administrative patient-identification header (patient name, patient ID, and contact details). Then summarize the clinically relevant information and the plan."
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 800,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

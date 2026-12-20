@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078774-HXX00f9KQwfzHv9H6N8M",
+  "object": "chat.completion",
+  "created": 1797078774,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-04\n**To:** Department of Gastroenterology, Maplebrook Medical Center\n\n**Dear Dr. Ferraro,**\n\nI am referring this patient for evaluation of persistently abnormal liver function tests. The most recent alanine aminotransferase (ALT) is 96 U/L. Hepatitis B surface antigen is negative. Abdominal ultrasound shows diffuse hepatic steatosis.\n\n**Current medications:** Atorvastatin 20 mg once daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for further assessment of the hepatic steatosis.\n\n**Yours sincerely,**\nDr. Leah Goldman, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact details.\n\n**Clinically Relevant Summary:**\n- Persistently elevated ALT (96 U/L).\n- Negative hepatitis B surface antigen.\n- Abdominal ultrasound reveals diffuse hepatic steatosis.\n- Current medication: Atorvastatin 20 mg daily.\n- No known drug allergies.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 350,
+    "completion_tokens": 222,
+    "total_tokens": 572,
+    "cost": 7.065e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 7.065e-05,
+      "upstream_inference_prompt_cost": 2.625e-05,
+      "upstream_inference_completions_cost": 4.44e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

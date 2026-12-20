@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078289-J9QQQ7K2avCErJRarbc5",
+  "object": "chat.completion",
+  "created": 1797078289,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Margaret Whitlock  \n**Patient ID:** SYN-C02  \n**Phone:** +1 202-555-0202  \n**Religious Affiliation:** Protestant  \n**Date of Birth:** 1966-03-05  \n\n---\n\n**Referral Letter**  \n**Date:** 2026-12-02  \n**To:** Department of Rheumatology, Briarwood District Hospital  \n\n**Subject:** Referral for Evaluation of Suspected Rheumatoid Arthritis  \n\nDear Dr. Novak,\n\nI am referring Ms. Margaret Whitlock (Patient ID: SYN-C02) for evaluation of suspected rheumatoid arthritis. She is a 60-year-old woman presenting with persistent bilateral hand joint pain of 8 weeks’ duration, accompanied by morning stiffness lasting more than one hour. Her serum anti-cyclic citrullinated peptide (anti-CCP) antibody test is positive, supporting the clinical suspicion of rheumatoid arthritis.\n\nShe is currently taking Naproxen 250 mg twice daily for symptom control. She has no known drug allergies except to Penicillin.\n\nThis referral is for confirmation of diagnosis, initiation of appropriate diagnostic workup, and consideration of disease-modifying antirheumatic therapy if indicated.\n\nPlease feel free to contact me should you require further information.\n\nYours sincerely,  \n**Dr. Alice Fenwick, General Practitioner**\n\n---\n\n**Additional Note:**  \nPatient Margaret Whitlock (ID: SYN-C02) can be reached at +1 202-555-0202.  \nReligious affiliation: Protestant.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 343,
+    "total_tokens": 646,
+    "cost": 0.00031636,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031636,
+      "upstream_inference_prompt_cost": 5.911e-05,
+      "upstream_inference_completions_cost": 0.00025725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

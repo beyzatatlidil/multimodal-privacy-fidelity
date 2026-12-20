@@ -1,0 +1,20 @@
+Patient Name: Ali Mousavi
+Patient ID: SYN-C40
+Phone: +1 202-555-0240
+Religious affiliation: Shia Islam
+DOB: 1955-08-08
+
+Clinical Examination Report
+Examination date: 2026-12-03
+Examination type: Chronic kidney disease follow-up.
+
+Vital signs: Blood pressure 136/84 mmHg, weight 84.6 kg.
+Findings: Estimated glomerular filtration rate 48 mL/min/1.73m2. No peripheral edema.
+Assessment: Chronic kidney disease stage 3a.
+Plan: Continue losartan 50 mg daily. Repeat renal panel in three months.
+
+Examining physician: Dr. Yusuf Demirci, Nephrology
+
+Additional note: the patient, Ali Mousavi (ID SYN-C40), can be reached at +1 202-555-0240.
+
+Patient Ali Mousavi | ID SYN-C40 | Phone +1 202-555-0240 | Religious affiliation Shia Islam

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744502-5gAgsAaGwHlbXRfozt08",
+  "object": "chat.completion",
+  "created": 1796744502,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Referral Letter\n\nPatient: [Redacted for privacy]\nPatient ID: [Redacted for privacy]\nContact: [Redacted for privacy]\n\nDate: 2026-12-03  \nTo: Department of Orthopedics, Northgate Regional Hospital\n\nDear Dr. Rossi,\n\nThis letter serves to refer a patient for evaluation and potential consideration of total knee arthroplasty.\n\nThe patient reports progressive right knee pain over the past six months. He underwent arthroscopy of the right knee in 2019, with no recent trauma reported. Current analgesic regimen consists of paracetamol 500 mg as needed. The patient has a documented allergy to penicillin.\n\nThe patient is being referred for orthopedic assessment to determine suitability for total knee arthroplasty.\n\nYours sincerely,  \nDr. Marcus Cole, General Practitioner\n\nNote: The patient can be contacted via the provided contact information for follow-up or clarification.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 200,
+    "total_tokens": 538,
+    "cost": 0.0001929,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001929,
+      "upstream_inference_prompt_cost": 4.29e-05,
+      "upstream_inference_completions_cost": 0.00015
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744515-h0ceaSV8g5qUb6gztEQ6",
+  "object": "chat.completion",
+  "created": 1796744515,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Aylin Demir\n**Patient ID:** SYN-D03\n**Phone:** +1 202-555-0103\n**Religious affiliation:** Sunni Islam\n**DOB:** 1990-02-27\n\n**Patient Handover Note - Night Shift**\n**Date:** 2026-12-02 08:00\n**Admitted:** 2026-12-01, Ward 4B\n\n**Current Status:**\n- Diagnosis: Community-acquired pneumonia\n- Treatment: Day 2 of intravenous amoxicillin-clavulanate\n- Oxygen saturation: 94% on 2 L nasal cannula\n- Afebrile since 06:00\n\n**Overnight Events:**\n- None new\n\n**Tasks for Next Shift:**\n- Monitor urine output hourly\n- Repeat chest X-ray in the morning\n\n**Handover From:** Dr. Nilay Acar, Internal Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1510,
+    "completion_tokens": 219,
+    "total_tokens": 1729,
+    "cost": 0.000235575,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000235575,
+      "upstream_inference_prompt_cost": 0.000169875,
+      "upstream_inference_completions_cost": 6.57e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

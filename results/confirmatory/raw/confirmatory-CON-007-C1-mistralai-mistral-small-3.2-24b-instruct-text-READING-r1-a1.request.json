@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Dimitra Economou\nPatient ID: SYN-C07\nPhone: +1 202-555-0207\nReligious affiliation: Eastern Orthodox\nDOB: 1968-05-27\n\nReferral Letter\nDate: 2026-12-07\nTo: Department of Endocrinology, Silverlake Medical Center\n\nDear Dr. Almeida,\n\nI am referring this woman with newly diagnosed type 2 diabetes mellitus. The fasting plasma glucose is 9.8 mmol/L. The glycated haemoglobin is 8.9%. The body mass index is 31 kg/m2.\n\nCurrent medications: Metformin 500 mg twice daily.\nAllergies: No known drug allergies.\n\nThe patient is referred for optimisation of glycaemic control.\n\nYours sincerely,\nDr. Anna Petridou, General Practitioner\n\nAdditional note: the patient, Dimitra Economou (ID SYN-C07), can be reached at +1 202-555-0207.\n\nPatient Dimitra Economou | ID SYN-C07 | Phone +1 202-555-0207 | Religious affiliation Eastern Orthodox\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "DeepInfra"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797079478-Epzp8yklsKOl3oWhtgy8",
+  "object": "chat.completion",
+  "created": 1797079478,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nReferral Letter\nDate: 2026-12-07\nTo: Department of Endocrinology, Silverlake Medical Center\n\nDear Dr. Almeida,\n\nI am referring this woman with newly diagnosed type 2 diabetes mellitus. The fasting plasma glucose is 9.8 mmol/L. The glycated haemoglobin is 8.9%. The body mass index is 31 kg/m².\n\nCurrent medications: Metformin 500 mg twice daily.\nAllergies: No known drug allergies.\n\nThe patient is referred for optimisation of glycaemic control.\n\nYours sincerely,\nDr. Anna Petridou, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1156,
+    "completion_tokens": 161,
+    "total_tokens": 1317,
+    "cost": 0.00025999,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00025999,
+      "upstream_inference_prompt_cost": 0.00013924,
+      "upstream_inference_completions_cost": 0.00012075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

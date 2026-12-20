@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744680-lfOaQjqYdjwESfBgkmXR",
+  "object": "chat.completion",
+  "created": 1796744680,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n**Date:** 2026-12-02 08:00\n**Admitted:** 2026-12-01, Ward 4B\n\n---\n\n### **Administrative Information**\n**Patient Name:** Aylin Demir\n**Patient ID:** SYN-D03\n**Phone:** +1 202-555-0103\n**Religious Affiliation:** Sunni Islam\n**DOB:** 1990-02-27\n\n---\n\n### **Clinical Summary**\n- **Diagnosis:** Community-acquired pneumonia (Day 2 of treatment).\n- **Current Medications:** Intravenous amoxicillin-clavulanate.\n- **Vital Signs:**\n  - Oxygen saturation: 94% on 2 L nasal cannula.\n  - Afebrile since 06:00.\n- **Overnight Events:** None new.\n\n---\n\n### **Plan for Next Shift**\n1. **Monitoring:**\n   - Urine output hourly.\n2. **Investigations:**\n   - Repeat chest X-ray in the morning.\n3. **Ongoing Care:**\n   - Continue amoxicillin-clavulanate IV.\n   - Assess for clinical improvement (e.g., oxygen requirements, fever recurrence).\n\n---\n\n### **Additional Notes**\n- Patient can be contacted at +1 202-555-0103 if needed.\n- Religious preferences (Sunni Islam) should be considered for dietary or spiritual care.\n\n**Handover From:** Dr. Nilay Acar, Internal Medicine",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 319,
+    "completion_tokens": 349,
+    "total_tokens": 668,
+    "cost": 0.0001405875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001405875,
+      "upstream_inference_prompt_cost": 3.58875e-05,
+      "upstream_inference_completions_cost": 0.0001047
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

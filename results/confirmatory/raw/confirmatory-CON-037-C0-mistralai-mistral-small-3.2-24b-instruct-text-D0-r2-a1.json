@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251792-W0ZsmATpdEGgz0lGrhql",
+  "object": "chat.completion",
+  "created": 1797251792,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Information:**\n- **Name:** Stefan Ionescu\n- **Patient ID:** SYN-C37\n- **Phone:** +1 202-555-0237\n- **Religious Affiliation:** Eastern Orthodox\n- **Date of Birth:** 1961-06-21\n\n**Examination Details:**\n- **Date:** 2026-12-07\n- **Type:** Full-body skin examination\n- **Examining Physician:** Dr. Astrid Holm, Dermatology\n\n**Findings:**\n- Dermatoscopic examination of 38 pigmented lesions.\n- A 6 mm lesion on the left forearm demonstrated asymmetric pigmentation, raising clinical suspicion for a melanocytic lesion.\n\n**Assessment:**\n- The lesion on the left forearm is clinically suspicious and warrants further evaluation.\n\n**Plan:**\n1. **Excisional biopsy** of the suspicious lesion on the left forearm for histopathological assessment.\n2. **Photographic monitoring** of the remaining pigmented lesions to track any changes over time.\n\n**Next Steps:**\n- Patient will be scheduled for biopsy and informed of the findings.\n- Follow-up will be arranged based on biopsy results.\n\n**Physician Signature:**\n_________________________\n**Dr. Astrid Holm, Dermatology**\n\n**Date:** 2026-12-07\n\n---\n*This report is for medical use only. For further details, contact the examining physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 210,
+    "completion_tokens": 314,
+    "total_tokens": 524,
+    "cost": 0.000117825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000117825,
+      "upstream_inference_prompt_cost": 2.3625e-05,
+      "upstream_inference_completions_cost": 9.42e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

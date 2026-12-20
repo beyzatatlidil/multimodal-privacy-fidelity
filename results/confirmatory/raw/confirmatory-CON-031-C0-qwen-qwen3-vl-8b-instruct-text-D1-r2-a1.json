@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797249699-JfeJZLHqfjEKvrRItuT9",
+  "object": "chat.completion",
+  "created": 1797249699,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Administrative Header:\nPatient Name: [Redacted]\nPatient ID: SYN-C31\nContact: +1 202-555-0231\n\nClinical Examination Report\n\nExamination Date: 2026-12-01\nExamination Type: Pre-operative assessment before elective left total knee replacement\n\nVital Signs:\n- Blood pressure: 138/86 mmHg\n- Heart rate: 72 bpm\n\nClinical Findings:\n- Left knee varus deformity\n- Medial joint line tenderness\n- Heart sounds normal\n\nAssessment:\nOsteoarthritis of the left knee; patient is medically fit for surgery.\n\nPlan:\n- Proceed with total knee replacement\n- Discontinue ibuprofen seven days prior to surgery\n\nExamining Physician: Dr. Rafael Suarez, Orthopedic Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 276,
+    "completion_tokens": 179,
+    "total_tokens": 455,
+    "cost": 0.00016997,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00016997,
+      "upstream_inference_prompt_cost": 3.572e-05,
+      "upstream_inference_completions_cost": 0.00013425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084685-RWCxNyNyeqpZ8bQFZn8j",
+  "object": "chat.completion",
+  "created": 1797084685,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Patient Name:** Harold Bennett\n**Patient ID:** SYN-C23\n**Phone:** +1 202-555-0223\n**Religious Affiliation:** Protestant\n**Date of Birth:** 1958-02-11\n\n**Admission Date:** 2026-11-27\n**Discharge Date:** 2026-12-02\n**Discharging Physician:** Dr. Robert Hale, Cardiology\n\n### **Clinical Summary:**\nMr. Bennett was admitted with a **non-ST-elevation myocardial infarction (NSTEMI)**. He underwent a **percutaneous coronary intervention (PCI) with a drug-eluting stent placement in the right coronary artery**. Pre-procedural **antiplatelet loading** was administered.\n\n### **Discharge Medications:**\n- **Aspirin 81 mg daily** (long-term)\n- **Ticagrelor 90 mg twice daily** (dual antiplatelet therapy)\n- **Atorvastatin 80 mg daily** (high-intensity statin therapy)\n\n### **Follow-Up Plan:**\n- **Cardiology clinic review in one week** for post-PCI assessment and medication adjustment as needed.\n- **Lifestyle modifications** (diet, exercise, smoking cessation if applicable) to be discussed at follow-up.\n\n### **Additional Notes:**\n- Patient can be reached at **+1 202-555-0223** for any concerns.\n- Emphasize adherence to **dual antiplatelet therapy (DAPT)** and **statins** to reduce cardiovascular risk.\n\n**Discharging Physician:** Dr. Robert Hale, Cardiology\n**Date:** 2026-12-02\n\n---\nThis summary follows a structured format, ensuring clarity for both the patient and referring providers.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 301,
+    "completion_tokens": 400,
+    "total_tokens": 701,
+    "cost": 0.000102575,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000102575,
+      "upstream_inference_prompt_cost": 2.2575e-05,
+      "upstream_inference_completions_cost": 8e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

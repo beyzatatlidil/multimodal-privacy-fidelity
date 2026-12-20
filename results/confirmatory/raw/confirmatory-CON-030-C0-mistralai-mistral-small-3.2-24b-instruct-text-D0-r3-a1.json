@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797087007-J9mO7jC1ar2AtP0YZE6Z",
+  "object": "chat.completion",
+  "created": 1797087007,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Zahra Hosseini\n**Patient ID:** SYN-C30\n**Phone:** +1 202-555-0230\n**Religious Affiliation:** Shia Islam\n**Date of Birth:** 1955-08-02\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-01\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n\n### **Clinical Summary:**\n**Diagnosis:** Symptomatic iron deficiency anemia.\n**Presentation:** The patient presented with fatigue, pallor, and shortness of breath. Initial laboratory evaluation revealed a hemoglobin level of 6.8 g/dL, confirming severe anemia.\n**Treatment:**\n- Two units of packed red blood cells (PRBCs) were transfused during admission.\n- Hemoglobin improved to 9.1 g/dL at discharge.\n- Oral iron supplementation (ferrous sulfate 325 mg daily) was initiated to address underlying iron deficiency.\n\n### **Discharge Plan:**\n**Medications:**\n- Ferrous sulfate 325 mg daily (to be taken on an empty stomach for optimal absorption).\n- Advised to avoid antacids, calcium supplements, and coffee/tea within 2 hours of iron intake.\n\n**Follow-Up:**\n- Hematology clinic review in two weeks for reassessment of hemoglobin, iron studies, and tolerance to iron therapy.\n- Patient advised to monitor for symptoms of anemia recurrence (fatigue, dizziness) and report any adverse effects of iron therapy (e.g., constipation, nausea).\n\n**Dietary Recommendations:**\n- Encouraged to consume an iron-rich diet (red meat, leafy greens, legumes) and vitamin C-rich foods to enhance iron absorption.\n\n**Patient Education:**\n- Counselled on the importance of adherence to iron therapy and follow-up appointments.\n- Provided written instructions on medication administration and dietary modifications.\n\n**Discharging Physician:** Dr. Camille Laurent, Hematology\n**Date:** 2026-12-01\n\n---\n*This summary is for informational purposes only. For medical advice, consult the treating physician.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 226,
+    "completion_tokens": 479,
+    "total_tokens": 705,
+    "cost": 0.000169125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000169125,
+      "upstream_inference_prompt_cost": 2.5425e-05,
+      "upstream_inference_completions_cost": 0.0001437
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

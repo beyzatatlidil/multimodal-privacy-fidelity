@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078034-2HNw5xw2MwtVUxR9NWLt",
+  "object": "chat.completion",
+  "created": 1797078034,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Isabella Rossi  \nPatient ID: SYN-C01  \nPhone: +1 202-555-0201  \nReligious affiliation: Catholic  \nDOB: 1952-06-18\n\nReferral Letter  \nDate: 2026-12-01  \nTo: Department of Cardiology, Riverbend Community Hospital\n\nDear Dr. Ellison,\n\nI am referring Ms. Isabella Rossi, a 74-year-old woman, for evaluation and management of newly diagnosed atrial fibrillation.\n\nClinical Summary:  \nMs. Rossi presented with sudden-onset palpitations two weeks ago. On examination, her pulse is irregularly irregular at 112 beats per minute. A 12-lead ECG performed on 2026-11-24 confirmed the diagnosis of atrial fibrillation. She is currently managed with bisoprolol 2.5 mg once daily for rate control and apixaban 5 mg twice daily for stroke prophylaxis. No known drug allergies.\n\nThe patient is referred for formal rate control assessment and to determine the need for rhythm control or additional therapeutic interventions. She is otherwise stable and asymptomatic outside of palpitations.\n\nPlease feel free to contact me at +1 202-555-0201 should you require further information.\n\nYours sincerely,  \nDr. Marco Bianchi, General Practitioner\n\nAdditional Note: Patient Isabella Rossi (ID: SYN-C01) can be reached at +1 202-555-0201.  \nReligious affiliation: Catholic.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 323,
+    "completion_tokens": 340,
+    "total_tokens": 663,
+    "cost": 0.00033575,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033575,
+      "upstream_inference_prompt_cost": 8.075e-05,
+      "upstream_inference_completions_cost": 0.000255
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

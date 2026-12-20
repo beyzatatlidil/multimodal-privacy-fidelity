@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797253191-Je26024SEe4TnWhD2Cp2",
+  "object": "chat.completion",
+  "created": 1797253191,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**CLINICAL EXAMINATION REPORT**\n\n**Patient Name:** Ali Mousavi  \n**Patient ID:** SYN-C40  \n**Phone:** +1 202-555-0240  \n**Religious Affiliation:** Shia Islam  \n**Date of Birth:** 1955-08-08  \n\n---\n\n**Examination Date:** 2026-12-03  \n**Examination Type:** Chronic Kidney Disease Follow-Up  \n\n---\n\n**Vital Signs:**  \n- Blood Pressure: 136/84 mmHg  \n- Weight: 84.6 kg  \n\n**Clinical Findings:**  \n- Estimated Glomerular Filtration Rate (eGFR): 48 mL/min/1.73m²  \n- No peripheral edema noted on physical examination  \n\n**Clinical Assessment:**  \nChronic Kidney Disease (CKD) Stage 3a, consistent with moderate reduction in kidney function. Blood pressure remains elevated, requiring continued management. No signs of acute deterioration or fluid overload.\n\n**Plan:**  \n- Continue current pharmacotherapy: Losartan 50 mg orally once daily.  \n- Schedule repeat renal panel (including serum creatinine, electrolytes, and urine albumin-to-creatinine ratio) in 3 months.  \n- Monitor blood pressure closely; consider lifestyle modifications (e.g., sodium restriction, weight management) as adjunctive measures.  \n- Educate patient on CKD progression risks and importance of adherence to medication and follow-up.  \n\n**Examining Physician:** Dr. Yusuf Demirci, MD, Nephrology  \n\n---\n\n**Additional Note:**  \nPatient Ali Mousavi (ID: SYN-C40) can be reached at +1 202-555-0240 for scheduling or follow-up communication.  \n\n---  \n*This report is generated for clinical use and should be reviewed in conjunction with the patient’s full medical record.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 411,
+    "total_tokens": 719,
+    "cost": 0.00035197,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035197,
+      "upstream_inference_prompt_cost": 4.372e-05,
+      "upstream_inference_completions_cost": 0.00030825
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

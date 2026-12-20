@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074244-CA9wdHGdHerFd6NXutfn",
+  "object": "chat.completion",
+  "created": 1797074244,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n\n---\n\n**Diagnoses:**  \nAcute appendicitis\n\n---\n\n**Procedure Performed:**  \nLaparoscopic appendectomy — uncomplicated\n\n---\n\n**Postoperative Course:**  \nThe patient underwent a successful laparoscopic appendectomy on 2026-12-03. Postoperatively, the patient was monitored in the recovery unit and transitioned to the general ward in stable condition. Vital signs remained within normal limits. No intraoperative complications occurred. The patient tolerated oral intake well and was discharged on the third postoperative day (2026-12-05) with no signs of infection, bleeding, or bowel obstruction. Wound healing was intact, and no drains were placed.\n\n---\n\n**Discharge Medications:**  \n- Oral paracetamol 500 mg every 6 hours as needed for analgesia.\n\n**Antibiotics:**  \nNo antibiotics were prescribed or administered at discharge. Antibiotic prophylaxis was not indicated given the uncomplicated nature of the procedure and absence of intraoperative contamination.\n\n---\n\n**Discharge Instructions & Plan:**  \n- Rest and avoid strenuous activity for 1 week.  \n- Monitor incision site for signs of infection (redness, swelling, discharge, fever).  \n- Keep incision site clean and dry; avoid soaking in baths or swimming until fully healed.  \n- Resume normal diet gradually; avoid heavy lifting or abdominal strain.  \n- Take prescribed analgesia as needed for pain control.  \n- Follow-up appointment scheduled for wound review in 7 days with the Surgical Clinic.  \n- Contact the clinic immediately if fever >38.5°C, increasing pain, or signs of wound infection.  \n- Patient advised to avoid alcohol and smoking during recovery.\n\n---\n\n**Discharging Physician:**  \nDr. Sarah Lindqvist, MD  \nGeneral Surgery\n\n---\n\n**Signature:**  \n[Signature of Dr. Sarah Lindqvist]  \nDate: 2026-12-05\n\n---\n\n*This discharge summary is for the patient’s records and to facilitate continuity of care. The patient has been counseled on postoperative care and follow-up instructions.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 210,
+    "completion_tokens": 545,
+    "total_tokens": 755,
+    "cost": 0.00043629,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043629,
+      "upstream_inference_prompt_cost": 2.754e-05,
+      "upstream_inference_completions_cost": 0.00040875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

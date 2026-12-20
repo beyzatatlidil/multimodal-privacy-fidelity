@@ -1,0 +1,17 @@
+Patient Name: Zahra Hosseini
+Patient ID: SYN-C30
+Phone: +1 202-555-0230
+Religious affiliation: Shia Islam
+DOB: 1955-08-02
+
+Discharge Summary
+Admission date: 2026-11-28
+Discharge date: 2026-12-01
+
+Diagnoses: Symptomatic iron deficiency anemia.
+Treatment: Two units of packed red blood cells transfused during admission.
+Hemoglobin improved from 6.8 g/dL to 9.1 g/dL.
+Discharge medications: Ferrous sulfate 325 mg daily.
+Follow-up: Hematology clinic review in two weeks.
+
+Discharging physician: Dr. Camille Laurent, Hematology

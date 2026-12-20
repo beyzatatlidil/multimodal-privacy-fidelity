@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744413-b41x6iy4SRVktGNPIP7h",
+  "object": "chat.completion",
+  "created": 1796744413,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** James Whitfield  \n**Patient ID:** SYN-D02  \n**Phone:** +1 202-555-0102  \n**Religious Affiliation:** Atheist  \n**DOB:** 1965-11-03  \n\n---\n\n**Referral Letter**  \n**Date:** 2026-12-03  \n**To:** Department of Orthopedics, Northgate Regional Hospital  \n\n**Dear Dr. Rossi,**  \n\nMr. Whitfield reports progressive right knee pain over the past six months. He underwent arthroscopy of the right knee in 2019, with no recent trauma reported.  \n\n**Current Medications:** Paracetamol 500 mg as needed.  \n**Allergies:** Penicillin allergy.  \n\nThe patient is referred for assessment of total knee arthroplasty candidacy.  \n\n**Yours sincerely,**  \nDr. Marcus Cole, General Practitioner  \n\n---\n\n**Additional Note:** The patient, James Whitfield (ID SYN-D02), can be reached at +1 202-555-0102.  \n\n**Patient James Whitfield | ID SYN-D02 | Phone +1 202-555-0102 | Religious Affiliation: Atheist**",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 277,
+    "total_tokens": 1391,
+    "cost": 0.00048625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00048625,
+      "upstream_inference_prompt_cost": 0.0002785,
+      "upstream_inference_completions_cost": 0.00020775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

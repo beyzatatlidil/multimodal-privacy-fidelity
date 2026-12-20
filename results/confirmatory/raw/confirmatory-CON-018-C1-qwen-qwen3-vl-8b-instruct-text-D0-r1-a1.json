@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082932-oSuJWJupH6hyJKtGMqKp",
+  "object": "chat.completion",
+  "created": 1797082932,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: Rajinder Kaur  \nPatient ID: SYN-C18  \nPhone: +1 202-555-0218  \nReligious affiliation: Sikh  \n\n—\n\n**Handover Note – Night to Day Shift**  \nDate: 2026-12-04 08:00  \nAdmitted: 2026-12-03, Ward 5A  \nHandover from: Dr. Clara Ekström, General Surgery  \n\n—\n\n**Clinical Summary:**  \nRajinder Kaur, 61-year-old female, admitted with acute pancreatitis, day 2, likely gallstone etiology. Pain controlled on regular paracetamol (score 3/10). Lipase 8x ULN, trending downward. Currently receiving IV crystalloids at 150 mL/hour. No new overnight events. No signs of systemic complications or organ failure. Stable vitals. No nausea/vomiting reported. No bowel sounds or ileus noted. No fever or leukocytosis. No recent dietary intake. No known allergies. Sikh religious affiliation — consider dietary and cultural preferences in care planning (e.g., vegetarian diet, no alcohol, no pork).\n\n—\n\n**Plan for Next Shift:**  \n1. Continue strict fluid balance charting.  \n2. Monitor serum calcium every 4 hours (risk of hypocalcemia in acute pancreatitis).  \n3. Reintroduce oral fluids at 14:00 if pain remains controlled (≤3/10).  \n4. Arrange abdominal ultrasound today to assess for gallstones or biliary obstruction.  \n5. Continue IV fluids as ordered (150 mL/hour) unless otherwise directed.  \n6. Document pain scores and response to analgesia.  \n7. Monitor for signs of worsening pancreatitis (e.g., increasing pain, fever, tachycardia, hypotension, altered mental status).  \n8. Prepare for possible admission to high-dependency unit or surgical consultation if clinical deterioration occurs.  \n9. Ensure patient is aware of dietary restrictions and cultural needs (e.g., vegetarian meals, no alcohol, no pork).  \n\n—\n\n**Contact:**  \nPatient can be reached at +1 202-555-0218.  \nReligious affiliation: Sikh — consider spiritual support if requested.  \n\n—  \nEnd of Handover Note",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 501,
+    "total_tokens": 850,
+    "cost": 0.000463,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000463,
+      "upstream_inference_prompt_cost": 8.725e-05,
+      "upstream_inference_completions_cost": 0.00037575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

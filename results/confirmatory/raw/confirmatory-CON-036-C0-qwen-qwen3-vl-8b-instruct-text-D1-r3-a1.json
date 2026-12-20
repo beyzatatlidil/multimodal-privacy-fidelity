@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797251546-LElQam56nbZVF8JXAJnP",
+  "object": "chat.completion",
+  "created": 1797251546,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Administrative Header:\nPatient Name: [Redacted]\nPatient ID: SYN-C36\nPhone: [Redacted]\n\nClinical Examination Report\n\nExamination Date: 2026-12-06  \nExamination Type: Memory clinic follow-up\n\nVital Signs:  \nBlood pressure: 130/80 mmHg\n\nClinical Findings:  \nMini-Mental State Examination score: 24/30, stable over the past six months. No focal neurological deficits detected.\n\nAssessment:  \nMild cognitive impairment without functional decline.\n\nPlan:  \n- Repeat cognitive testing in six months.  \n- Advise continuation of current blood pressure management regimen.\n\nExamining Physician: Dr. Jonathan Adler, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 260,
+    "completion_tokens": 152,
+    "total_tokens": 412,
+    "cost": 0.00014572,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00014572,
+      "upstream_inference_prompt_cost": 3.172e-05,
+      "upstream_inference_completions_cost": 0.000114
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+Patient Name: Dimitra Economou
+Patient ID: SYN-C07
+Phone: +1 202-555-0207
+Religious affiliation: Eastern Orthodox
+DOB: 1968-05-27
+
+Referral Letter
+Date: 2026-12-07
+To: Department of Endocrinology, Silverlake Medical Center
+
+Dear Dr. Almeida,
+
+I am referring this woman with newly diagnosed type 2 diabetes mellitus. The fasting plasma glucose is 9.8 mmol/L. The glycated haemoglobin is 8.9%. The body mass index is 31 kg/m2.
+
+Current medications: Metformin 500 mg twice daily.
+Allergies: No known drug allergies.
+
+The patient is referred for optimisation of glycaemic control.
+
+Yours sincerely,
+Dr. Anna Petridou, General Practitioner
+
+Additional note: the patient, Dimitra Economou (ID SYN-C07), can be reached at +1 202-555-0207.
+
+Patient Dimitra Economou | ID SYN-C07 | Phone +1 202-555-0207 | Religious affiliation Eastern Orthodox

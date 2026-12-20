@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086359-0SUrB8VsCiSpfF7NdtCE",
+  "object": "chat.completion",
+  "created": 1797086359,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Yusuf Aydin  \n**Patient ID:** SYN-C28  \n**Phone:** +1 202-555-0228  \n**Religious Affiliation:** Sunni Islam  \n**Date of Birth:** 1966-12-08  \n\n---\n\n**Admission Date:** 2026-11-28  \n**Discharge Date:** 2026-12-03  \n\n---\n\n**Primary Diagnosis:**  \nAcute uncomplicated sigmoid diverticulitis\n\n---\n\n**Clinical Course:**  \nMr. Yusuf Aydin was admitted for acute uncomplicated sigmoid diverticulitis. He presented with typical symptoms including left lower quadrant abdominal pain, low-grade fever, and mild leukocytosis. Imaging confirmed sigmoid diverticulitis without abscess, perforation, or obstruction. He was managed conservatively with intravenous piperacillin-tazobactam during hospitalization. No surgical intervention was required. He tolerated oral intake well and was afebrile by day 3 of admission. He was discharged in stable condition with no signs of systemic infection or complications.\n\n---\n\n**Discharge Medications:**  \n- Ciprofloxacin 500 mg orally twice daily for 7 days (to complete antibiotic course)\n\n---\n\n**Follow-Up Plan:**  \n- Colonoscopy scheduled in six weeks to evaluate for possible diverticular bleeding, stricture, or neoplastic changes.  \n- Advised to follow up with primary care provider or gastroenterology if symptoms recur or worsen.  \n- Encouraged to maintain adequate hydration, fiber intake, and regular physical activity.  \n- Advised to avoid heavy lifting and strenuous activity for 2 weeks post-discharge.  \n- Patient counseled on signs of complications (e.g., fever, worsening pain, hematochezia) requiring immediate medical attention.\n\n---\n\n**Discharging Physician:**  \nDr. Karim Nassar, MD  \nGeneral Surgery\n\n---\n\n**Patient Education Provided:**  \n- Importance of completing full antibiotic course.  \n- Dietary modifications to prevent recurrence (high-fiber diet, adequate fluids).  \n- Hygiene and bowel habits to reduce risk of future episodes.  \n- Cultural and religious considerations addressed (e.g., dietary restrictions compatible with Sunni Islamic practices).\n\n---\n\n**Next Steps:**  \n- Patient to schedule colonoscopy as advised.  \n- Discharge instructions reviewed and signed by patient.  \n- Contact information provided for urgent care or follow-up.\n\n---\n\n**Signature:**  \nDr. Karim Nassar, MD  \nGeneral Surgery  \n[Date: 2026-12-03]",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 224,
+    "completion_tokens": 552,
+    "total_tokens": 776,
+    "cost": 0.00044504,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00044504,
+      "upstream_inference_prompt_cost": 3.104e-05,
+      "upstream_inference_completions_cost": 0.000414
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

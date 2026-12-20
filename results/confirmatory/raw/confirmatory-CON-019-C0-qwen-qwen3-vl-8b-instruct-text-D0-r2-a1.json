@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083151-7OieDoMhvY7Vf2PZbiSp",
+  "object": "chat.completion",
+  "created": 1797083151,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Name:** Brigid O'Sullivan  \n**Patient ID:** SYN-C19  \n**Phone:** +1 202-555-0219  \n**Religious Affiliation:** Catholic  \n**DOB:** 1947-08-30  \n\n---\n\n**Handover Note – Night Shift to Day Shift**  \n**Date:** 2026-12-06 08:00  \n**Handover From:** Dr. Roisin Byrne, Geriatric Medicine  \n**Admission Date:** 2026-12-05, Ward 9A  \n\n---\n\n**Clinical Summary:**  \nBrigid O’Sullivan, 79-year-old female, admitted for treatment of urinary tract infection. On day 2 of treatment, she is currently experiencing hyperactive delirium. Agitation has responded to verbal de-escalation; no new events overnight. 4AT score was 6 at 06:00, indicating moderate delirium. Intravenous fluids are running at 80 mL/hour. No significant changes in vital signs or clinical status overnight.\n\n---\n\n**Plan for Next Shift:**  \n- Continue one-to-one observation for safety.  \n- Repeat 4AT assessment at 12:00 to monitor delirium progression.  \n- Encourage oral intake during meals; monitor hydration and nutrition.  \n- Avoid benzodiazepines unless there is an imminent safety risk (e.g., aggression or self-harm).  \n- Maintain patient’s religious and cultural needs — Catholic preferences should be respected.  \n- Document all observations, including agitation episodes, response to interventions, and fluid intake.\n\n---\n\n**Contact:**  \nFor urgent concerns, contact Dr. Roisin Byrne (Geriatric Medicine) or the ward team.  \nPhone: +1 202-555-0219 (Patient contact) — Ward staff may be reached via internal paging or emergency call system.\n\n---  \n*End of Handover Note*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 274,
+    "completion_tokens": 419,
+    "total_tokens": 693,
+    "cost": 0.00034947,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00034947,
+      "upstream_inference_prompt_cost": 3.522e-05,
+      "upstream_inference_completions_cost": 0.00031425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

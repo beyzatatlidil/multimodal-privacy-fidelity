@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797082779-itxoDx9dMF4QizPm7QE2",
+  "object": "chat.completion",
+  "created": 1797082779,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Rajinder Kaur  \n**Patient ID:** SYN-C18  \n**Phone:** +1 202-555-0218  \n**Religious Affiliation:** Sikh  \n**DOB:** 1965-02-28  \n\n---\n\n**Clinical Summary:**\n\nRajinder Kaur, 61-year-old female, admitted to Ward 5A on 2026-12-03 with acute pancreatitis, likely gallstone-related. Currently on day 2 of illness. Pain is controlled at 3/10 with regular paracetamol. Lipase is 8x upper limit of normal but trending downward. Receiving IV crystalloids at 150 mL/hour. No new events overnight.\n\n**Key Monitoring:**\n- Strict fluid balance charting ongoing.\n- 4-hourly serum calcium monitoring required.\n- Pain control to be reassessed before reintroducing oral fluids at 14:00.\n\n**Plan for Next Shift:**\n1. Continue IV fluid therapy and strict fluid balance charting.\n2. Monitor serum calcium every 4 hours.\n3. Reintroduce oral fluids at 14:00 if pain remains ≤3/10.\n4. Arrange abdominal ultrasound today to evaluate for gallstones or other causes.\n5. Notify surgical team if pain escalates, lipase rises, or calcium falls.\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Clara Ekström, General Surgery  \n**Date/Time:** 2026-12-04 08:00\n\n— End of Handover —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 279,
+    "completion_tokens": 360,
+    "total_tokens": 639,
+    "cost": 0.00030647,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030647,
+      "upstream_inference_prompt_cost": 3.647e-05,
+      "upstream_inference_completions_cost": 0.00027
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

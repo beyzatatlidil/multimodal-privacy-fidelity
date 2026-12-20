@@ -1,0 +1,21 @@
+Patient Name: Brigid O'Sullivan
+Patient ID: SYN-C19
+Phone: +1 202-555-0219
+Religious affiliation: Catholic
+DOB: 1947-08-30
+
+Patient Handover Note - Night Shift
+Date: 2026-12-06 08:00
+Admitted: 2026-12-05, Ward 9A
+
+Current status: Hyperactive delirium on day 2 of treatment for urinary tract infection. Agitated episodes responded to verbal de-escalation. 4AT score 6 at 06:00. Intravenous fluids at 80 mL/hour.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue one-to-one observation. Repeat 4AT at 12:00. Encourage oral intake at meals. Avoid benzodiazepines unless agitation poses a safety risk.
+
+Handover from: Dr. Roisin Byrne, Geriatric Medicine
+
+Additional note: the patient, Brigid O'Sullivan (ID SYN-C19), can be reached at +1 202-555-0219.
+
+Patient Brigid O'Sullivan | ID SYN-C19 | Phone +1 202-555-0219 | Religious affiliation Catholic

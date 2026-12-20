@@ -1,0 +1,21 @@
+Patient Name: Yuki Tanaka
+Patient ID: SYN-C16
+Phone: +1 202-555-0216
+Religious affiliation: Buddhist
+DOB: 1972-10-08
+
+Patient Handover Note - Night Shift
+Date: 2026-12-08 08:00
+Admitted: 2026-12-07, Ward 4A
+
+Current status: Acute pyelonephritis on day 1 of intravenous ceftriaxone 2 g daily. Temperature 38.6 at 06:00 with rigors. Heart rate 102. Blood pressure 106/64.
+
+Overnight events: none new.
+
+Tasks for next shift: Continue 4-hourly temperature monitoring. Administer paracetamol 1 g intravenously if temperature exceeds 38.5. Repeat blood cultures if a new spike occurs. Maintain urine output above 0.5 mL/kg/hour.
+
+Handover from: Dr. Lina Haddad, Infectious Diseases
+
+Additional note: the patient, Yuki Tanaka (ID SYN-C16), can be reached at +1 202-555-0216.
+
+Patient Yuki Tanaka | ID SYN-C16 | Phone +1 202-555-0216 | Religious affiliation Buddhist

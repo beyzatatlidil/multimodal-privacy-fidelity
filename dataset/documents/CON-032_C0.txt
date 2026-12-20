@@ -1,0 +1,16 @@
+Patient Name: Priya Raghavan
+Patient ID: SYN-C32
+Phone: +1 202-555-0232
+Religious affiliation: Hindu
+DOB: 1958-07-09
+
+Clinical Examination Report
+Examination date: 2026-12-02
+Examination type: Annual diabetic foot and metabolic review.
+
+Vital signs: Blood pressure 124/78 mmHg, weight 71.2 kg.
+Findings: Foot examination shows intact skin without ulceration. Monofilament sensation reduced on both feet.
+Assessment: Type 2 diabetes with peripheral neuropathy. HbA1c 7.9%.
+Plan: Continue metformin 1000 mg twice daily. Refer to podiatry for footwear assessment.
+
+Examining physician: Dr. Kwame Mensah, Endocrinology

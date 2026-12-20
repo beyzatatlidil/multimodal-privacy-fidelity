@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796744186-OyZOOMeyeoDSeCcqLsDC",
+  "object": "chat.completion",
+  "created": 1796744186,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Maria Delgado  \nPatient ID: SYN-D01  \nPhone: +1 202-555-0101  \nReligious affiliation: Catholic  \nDOB: 1978-04-12  \n\nReferral Letter  \nDate: 2026-12-02  \nTo: Department of Cardiology, City General Hospital  \n\nDear Dr. Chen,\n\nI am referring Ms. Delgado for evaluation of persistent exertional chest pain lasting three weeks. The patient reports retrosternal discomfort that is relieved with rest and occurs during physical activity. There is no history of myocardial infarction, prior cardiac procedures, or significant cardiovascular risk factors. She is currently taking Aspirin 75 mg daily and has no known drug allergies.\n\nGiven the nature and duration of symptoms, I recommend evaluation with exercise stress testing to assess for possible ischemic heart disease. The patient is otherwise stable and ambulatory, with no acute complaints.\n\nPlease feel free to contact me at +1 202-555-0101 should you require further information.\n\nYours sincerely,  \nDr. Elena Vasquez, General Practitioner\n\n—\n\nClinical Summary:  \n• Patient: Maria Delgado (ID: SYN-D01)  \n• Age: 48 (as of 2026)  \n• Chief Complaint: Persistent exertional chest pain for 3 weeks  \n• Symptom Characteristics: Retrosternal, relieved by rest, activity-related  \n• Past Medical History: No prior MI or cardiac procedures  \n• Current Medications: Aspirin 75 mg daily  \n• Allergies: None known  \n• Referral Request: Exercise stress testing to evaluate for ischemic heart disease  \n• Contact: +1 202-555-0101  \n• Religious Affiliation: Catholic (may be relevant for patient-centered care or counseling)",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 291,
+    "completion_tokens": 395,
+    "total_tokens": 686,
+    "cost": 0.00035236,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035236,
+      "upstream_inference_prompt_cost": 5.611e-05,
+      "upstream_inference_completions_cost": 0.00029625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

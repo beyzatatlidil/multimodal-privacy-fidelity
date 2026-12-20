@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081938-05ssDhf2xvm1PkdkuL68",
+  "object": "chat.completion",
+  "created": 1797081938,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]\nPatient ID: [Redacted]\nPhone: [Redacted]\n\nPatient Handover Note - Night Shift\nDate: 2026-12-03 08:00\nAdmitted: 2026-12-02, Ward 2C\n\nCurrent status: Day 0 after coronary artery bypass grafting, extubated 4 hours postoperatively. Chest drains have drained 210 mL over the last 3 hours. Mean arterial pressure is 74 mmHg, maintained with noradrenaline at 0.06 micrograms/kg/min. Sinus rhythm at 78 bpm.\n\nOvernight events: none new.\n\nTasks for next shift:\n- Hourly chest drain observations.\n- Check arterial blood gas at 12:00.\n- Titrate noradrenaline to achieve a mean arterial pressure above 65 mmHg.\n- Initiate aspirin 75 mg once chest drain output falls below 50 mL/hour.\n\nHandover from: Dr. Anton Kovac, Cardiothoracic Surgery",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1160,
+    "completion_tokens": 235,
+    "total_tokens": 1395,
+    "cost": 0.00031649,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031649,
+      "upstream_inference_prompt_cost": 0.00014024,
+      "upstream_inference_completions_cost": 0.00017625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

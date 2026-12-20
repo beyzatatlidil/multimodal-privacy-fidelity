@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797086589-O5jxzdJG8T1kpK8y0y2Y",
+  "object": "chat.completion",
+  "created": 1797086589,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Discharge Summary**\n\n**Patient Name:** Yusuf Aydin  \n**Patient ID:** SYN-C28  \n**Phone:** +1 202-555-0228  \n**Religious Affiliation:** Sunni Islam  \n**Date of Birth:** 1966-12-08  \n\n---\n\n**Admission Date:** 2026-11-28  \n**Discharge Date:** 2026-12-03  \n\n---\n\n**Primary Diagnosis:**  \nAcute uncomplicated sigmoid diverticulitis\n\n---\n\n**Clinical Course:**  \nThe patient was admitted for acute uncomplicated sigmoid diverticulitis. During hospitalization, he received intravenous piperacillin-tazobactam for antimicrobial coverage. No signs of complications (e.g., abscess, perforation, obstruction, or systemic inflammatory response) were identified. No surgical intervention was required. The patient tolerated oral intake and was clinically stable at discharge.\n\n---\n\n**Discharge Medications:**  \n- Ciprofloxacin 500 mg orally twice daily for 7 days (to complete antibiotic course)\n\n---\n\n**Follow-Up Plan:**  \n- Colonoscopy scheduled in six (6) weeks to evaluate for possible diverticular changes or other colonic pathology.  \n- Patient advised to follow a low-residue diet for 2–3 days post-discharge, then gradually transition to a high-fiber diet as tolerated.  \n- Encourage adequate hydration and regular physical activity.  \n- Instruct patient to contact provider immediately if symptoms recur (e.g., fever, abdominal pain, nausea, or bleeding).\n\n---\n\n**Discharging Physician:**  \nDr. Karim Nassar, MD  \nGeneral Surgery\n\n---\n\n**Additional Notes:**  \n- Patient is reachable at +1 202-555-0228.  \n- Patient’s religious affiliation (Sunni Islam) noted for cultural and dietary considerations; no specific religious restrictions impacted care.  \n- Discharge instructions reviewed with patient and family. Patient understood plan and verbalized understanding.\n\n---\n\n**Discharge Status:**  \nCondition stable; discharged home with outpatient follow-up scheduled.\n\n— End of Discharge Summary —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 295,
+    "completion_tokens": 453,
+    "total_tokens": 748,
+    "cost": 0.0004135,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004135,
+      "upstream_inference_prompt_cost": 7.375e-05,
+      "upstream_inference_completions_cost": 0.00033975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

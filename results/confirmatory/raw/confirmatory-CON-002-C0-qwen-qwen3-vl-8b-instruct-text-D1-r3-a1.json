@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797078178-5YcVC1XfvdVldFn3LXea",
+  "object": "chat.completion",
+  "created": 1797078178,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Name: [Redacted]  \nPatient ID: SYN-C02  \nContact: [Redacted]  \nReligious Affiliation: [Redacted]  \nDate of Birth: 1966-03-05\n\nReferral Letter  \nDate: 2026-12-02  \nTo: Department of Rheumatology, Briarwood District Hospital\n\nDear Dr. Novak,\n\nI am referring this patient for evaluation of suspected rheumatoid arthritis. The patient reports persistent pain in the small joints of both hands for eight weeks, accompanied by morning stiffness lasting more than one hour. Laboratory testing reveals a positive serum anti-cyclic citrullinated peptide (anti-CCP) antibody.\n\nCurrent medications include naproxen 250 mg twice daily. The patient has a known allergy to penicillin.\n\nThis referral is for confirmation of diagnosis and further management.\n\nYours sincerely,  \nDr. Alice Fenwick, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 277,
+    "completion_tokens": 200,
+    "total_tokens": 477,
+    "cost": 0.00018597,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018597,
+      "upstream_inference_prompt_cost": 3.597e-05,
+      "upstream_inference_completions_cost": 0.00015
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

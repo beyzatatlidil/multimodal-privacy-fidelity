@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083801-Xa9CiA9nqLco7aym3O6x",
+  "object": "chat.completion",
+  "created": 1797083801,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Tomasz Kowalski  \n**Patient ID:** SYN-C21  \n**Phone:** +1 202-555-0221  \n**Religious Affiliation:** Catholic  \n**Date of Birth:** 1962-04-17  \n\n---\n\n**Admission Date:** 2026-11-29  \n**Discharge Date:** 2026-12-02  \n\n---\n\n**Diagnoses:**  \nLeft lower limb cellulitis — clinically improving at time of discharge.\n\n---\n\n**Treatment During Admission:**  \nIntravenous cefazolin 2 g administered every 8 hours for the duration of hospitalization.\n\n---\n\n**Discharge Medications:**  \nCephalexin 500 mg orally, four times daily for 7 days.  \n*Patient instructed to complete full course, even if symptoms resolve.*\n\n---\n\n**Follow-Up Plan:**  \n- Schedule follow-up skin examination with primary care provider within one week.  \n- Advise patient to monitor for signs of worsening infection (increased redness, swelling, warmth, pus, fever, or pain) and to seek immediate medical attention if any of these occur.  \n- Encourage adherence to medication regimen and proper wound care if applicable.  \n- Provide patient education on signs of recurrence or complications.\n\n---\n\n**Discharging Physician:**  \nDr. Simon Faulkner, MD  \nInternal Medicine\n\n---\n\n**Patient Education Provided:**  \n- Importance of completing antibiotic course.  \n- Signs and symptoms requiring urgent re-evaluation.  \n- Hygiene and self-care instructions for affected limb.  \n- Reminder to contact primary care if symptoms persist or worsen after 7 days.\n\n---\n\n**Discharge Status:**  \nPatient stable, improving, and ready for home care with outpatient follow-up.\n\n---\n\n**Signature:**  \nDr. Simon Faulkner, MD  \nInternal Medicine  \nDate: 2026-12-02\n\n--- \n\n*This discharge summary is for clinical and administrative use only. Patient confidentiality is maintained in accordance with HIPAA regulations.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 221,
+    "completion_tokens": 437,
+    "total_tokens": 658,
+    "cost": 0.000383,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000383,
+      "upstream_inference_prompt_cost": 5.525e-05,
+      "upstream_inference_completions_cost": 0.00032775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

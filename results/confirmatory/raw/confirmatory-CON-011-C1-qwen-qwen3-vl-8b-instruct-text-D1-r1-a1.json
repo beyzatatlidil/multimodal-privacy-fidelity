@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080870-g2WGPUnzdGNfEq1Vsx2I",
+  "object": "chat.completion",
+  "created": 1797080870,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient: Robert Kessler  \nPatient ID: SYN-C11  \nPhone: +1 202-555-0211  \nReligious affiliation: Lutheran\n\n—\n\nClinical Summary:\n\nAdmitted on 2026-12-06 to Ward 3A with acute ischemic stroke. Received intravenous alteplase 6 hours ago. Current NIHSS score is 4, with residual mild right arm weakness. Blood pressure is 138/84 mmHg on no antihypertensive therapy. Blood glucose is 7.2 mmol/L. No new changes overnight.\n\nPlan:\n\n- Repeat NIHSS at 10:00.\n- Continue neurological assessments every 2 hours.\n- Hold aspirin until CT brain at 24 hours.\n\nHandover from: Dr. Elif Kaya, Neurology\n\n—",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 183,
+    "total_tokens": 560,
+    "cost": 0.0001899,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 320,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001899,
+      "upstream_inference_prompt_cost": 5.265e-05,
+      "upstream_inference_completions_cost": 0.00013725
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797081816-qOekjy5vJW8VcOjA0p3n",
+  "object": "chat.completion",
+  "created": 1797081816,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Handover Note – Night Shift**\n\n**Patient Name:** Daniel Rosenberg  \n**Patient ID:** SYN-C15  \n**Phone:** +1 202-555-0215  \n**Religious Affiliation:** Jewish  \n**DOB:** 1958-01-19  \n\n---\n\n**Clinical Summary:**\n\nDaniel Rosenberg, 68-year-old male, admitted on 2026-12-02 to Ward 2C following coronary artery bypass grafting (CABG). Day 0 post-op. Extubated 4 hours ago. Currently stable on noradrenaline infusion (0.06 mcg/kg/min) to maintain mean arterial pressure (MAP) of 74 mmHg. Sinus rhythm at 78 bpm. Chest drains have drained 210 mL over the last 3 hours. No new overnight events reported.\n\n---\n\n**Plan for Next Shift:**\n\n- **Hourly chest drain monitoring** – Document output, character, and presence of air leak or drainage changes.\n- **Arterial blood gas (ABG) analysis** – Scheduled for 12:00 to assess oxygenation, ventilation, and acid-base status.\n- **Noradrenaline titration** – Adjust infusion rate to maintain MAP > 65 mmHg.\n- **Aspirin initiation** – Start 75 mg orally once chest drain output falls below 50 mL/hour.\n- **Religious considerations:** Ensure Jewish dietary and prayer needs are accommodated; consider timing of medications and meals around prayer times (e.g., Shacharit, Mincha).\n\n---\n\n**Handover to:** [Next Shift Provider Name]  \n**Handover from:** Dr. Anton Kovac, Cardiothoracic Surgery  \n**Date/Time:** 2026-12-03 08:00\n\n--- \n\n*Note: Monitor for signs of bleeding, graft patency, or hemodynamic instability. Notify if drain output exceeds 100 mL/hour or MAP falls below 65 mmHg.*",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 298,
+    "completion_tokens": 441,
+    "total_tokens": 739,
+    "cost": 0.00037197,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00037197,
+      "upstream_inference_prompt_cost": 4.122e-05,
+      "upstream_inference_completions_cost": 0.00033075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

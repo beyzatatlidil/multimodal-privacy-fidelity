@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797074175-csStJfYLZ2cf8HXUsOcU",
+  "object": "chat.completion",
+  "created": 1797074175,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**PATIENT DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor  \n**Patient ID:** SYN-D05  \n**Phone:** +1 202-555-0105  \n**Religious Affiliation:** Hindu  \n**Date of Birth:** 1973-09-08  \n\n---\n\n**ADMISSION DATE:** 2026-11-28  \n**DISCHARGE DATE:** 2026-12-01  \n\n---\n\n**PRIMARY DIAGNOSIS:**  \nAcute asthma exacerbation — now resolved.\n\n---\n\n**CLINICAL COURSE:**  \nPatient presented with acute asthma exacerbation requiring medical intervention. During hospitalization, she received nebulized salbutamol for bronchodilation and oral prednisolone for systemic anti-inflammatory effect. No ICU admission was required. Clinical status improved steadily over the course of admission, with resolution of respiratory distress and normalization of oxygen saturation. Discharge criteria were met with no signs of recurrence or complications.\n\n---\n\n**DISCHARGE MEDICATIONS:**  \n- Inhaled fluticasone 250 mcg twice daily (morning and evening) — to be used as maintenance therapy.\n\n---\n\n**FOLLOW-UP PLAN:**  \n- Scheduled follow-up appointment with Respiratory Clinic in two weeks (2027-01-02).  \n- Patient advised to monitor symptoms using a peak flow meter and to seek immediate care if symptoms recur or worsen.  \n- Education provided on asthma triggers, inhaler technique, and the importance of adherence to maintenance therapy.\n\n---\n\n**DISCHARGING PHYSICIAN:**  \nDr. Amina Yusuf, MD, Internal Medicine\n\n---\n\n**ADDITIONAL NOTES:**  \n- Patient is Hindu — no specific religious or cultural considerations were noted to impact care.  \n- Contact information: +1 202-555-0105 — to be used for follow-up or urgent questions.  \n- No further hospitalization or specialist referrals required at this time.\n\n---\n\n**DISCHARGE STATUS:**  \nDischarged home in stable condition. No restrictions on activity. Patient understands discharge instructions and medication regimen.\n\n— End of Discharge Summary —",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 290,
+    "completion_tokens": 459,
+    "total_tokens": 749,
+    "cost": 0.00040011,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040011,
+      "upstream_inference_prompt_cost": 5.586e-05,
+      "upstream_inference_completions_cost": 0.00034425
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

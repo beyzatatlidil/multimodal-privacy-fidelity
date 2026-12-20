@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080496-ojeTDDYKBjEwAHbOoEWU",
+  "object": "chat.completion",
+  "created": 1797080496,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Patient Identification Header**\n\nPatient Name: Amritpal Kaur  \nPatient ID: SYN-C10  \nPhone: +1 202-555-0210  \nReligious Affiliation: Sikh  \nDate of Birth: 1957-10-06  \n\n---\n\n**Referral Letter**\n\nDate: 2026-12-03  \nTo: Department of Otolaryngology, Bluebell Community Hospital  \n\nDear Dr. Voss,\n\nI am referring Ms. Amritpal Kaur (Patient ID: SYN-C10) for evaluation of persistent benign paroxysmal positional vertigo (BPPV). The patient is a 68-year-old woman presenting with recurrent episodes of vertigo lasting less than one minute, consistently triggered by turning over in bed. Clinical examination reveals a positive Dix-Hallpike manoeuvre on the right side, consistent with posterior canal BPPV.\n\nCurrent medications: Amlodipine 5 mg once daily.  \nAllergies: None known.  \n\nThe patient is otherwise well, with no history of trauma, neurological deficits, or systemic illness. No prior vestibular or otological interventions have been performed. She is seeking definitive diagnosis and management, including possible canalith repositioning maneuvers.\n\nPlease advise on appropriate diagnostic workup and treatment plan. I will follow up as needed.\n\nYours sincerely,  \nDr. Ravinder Chahal, General Practitioner",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "completion_tokens": 301,
+    "total_tokens": 542,
+    "cost": 0.000286,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000286,
+      "upstream_inference_prompt_cost": 6.025e-05,
+      "upstream_inference_completions_cost": 0.00022575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

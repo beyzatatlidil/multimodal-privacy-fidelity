@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745848-qu307JwQ8pJPCoal3t6i",
+  "object": "chat.completion",
+  "created": 1796745848,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length",
+      "native_finish_reason": "length",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** George Papadopoulos  \n**Patient ID:** SYN-D06  \n**Phone:** +1 202-555-0106  \n**Religious Affiliation:** Eastern Orthodox  \n**Date of Birth:** 1969-05-30  \n\n---\n\n**Admission Date:** 2026-12-03  \n**Discharge Date:** 2026-12-05  \n\n---\n\n**Diagnoses:**  \nAcute appendicitis\n\n---\n\n**Procedure Performed:**  \nLaparoscopic appendectomy — uncomplicated\n\n---\n\n**Postoperative Course:**  \nThe patient underwent a successful laparoscopic appendectomy on 2026-12-03. Postoperatively, the patient was monitored in the recovery unit and transitioned to the general ward in stable condition. Vital signs remained within normal limits. No intraoperative complications occurred. The patient tolerated oral intake well and was discharged on the third postoperative day (2026-12-05) with no signs of infection, bleeding, or bowel obstruction. Wound healing was intact, and no drains were placed.\n\n---\n\n**Discharge Medications:**  \n- Oral paracetamol 500 mg every 6 hours as needed for analgesia.\n\n**Antibiotics:**  \nNo antibiotics were prescribed or administered at discharge. Antibiotic prophylaxis was not indicated given the uncomplicated nature of the procedure and absence of intraoperative complications.\n\n---\n\n**Discharge Instructions & Plan:**  \n- Rest and avoid strenuous activity for 1 week.  \n- Monitor incision site for signs of infection (redness, swelling, discharge, fever).  \n- Take prescribed analgesia as needed for pain control.  \n- Resume normal diet gradually; avoid heavy lifting or abdominal strain.  \n- Attend wound review appointment in 7 days with the surgical",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 210,
+    "completion_tokens": 400,
+    "total_tokens": 610,
+    "cost": 0.0003525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003525,
+      "upstream_inference_prompt_cost": 5.25e-05,
+      "upstream_inference_completions_cost": 0.0003
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

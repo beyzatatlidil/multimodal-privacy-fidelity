@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797077763-VYIKVSZsKPUaZ1VvbZo5",
+  "object": "chat.completion",
+  "created": 1797077763,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Patient Name:** Isabella Rossi\n**Patient ID:** SYN-C01\n**Phone:** +1 202-555-0201\n**Religious Affiliation:** Catholic\n**Date of Birth:** 1952-06-18\n\n**Date:** 2026-12-01\n**To:** Department of Cardiology, Riverbend Community Hospital\n\n**Dear Dr. Ellison,**\n\nI am referring **Isabella Rossi** for evaluation and management of **new-onset atrial fibrillation (AF)**. The patient reports **sudden-onset palpitations** beginning **two weeks ago**, with an **irregularly irregular pulse at 112 bpm**. An **ECG on 2026-11-24 confirmed AF**.\n\n**Current Medications:**\n- Bisoprolol 2.5 mg once daily\n- Apixaban 5 mg twice daily\n\n**Allergies:** None known.\n\nThe patient is referred for **rate control assessment** and further cardiology management.\n\n**Yours sincerely,**\n**Dr. Marco Bianchi, General Practitioner**\n\n---\n**Key Clinical Summary:**\n- **New-onset AF** (ECG-confirmed)\n- **Symptomatic palpitations** (2 weeks duration)\n- **Current treatment:** Bisoprolol (rate control) + Apixaban (anticoagulation)\n- **No known allergies**\n- **Referral indication:** Rate control optimization and cardiology evaluation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 250,
+    "completion_tokens": 325,
+    "total_tokens": 575,
+    "cost": 0.000125625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000125625,
+      "upstream_inference_prompt_cost": 2.8125e-05,
+      "upstream_inference_completions_cost": 9.75e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

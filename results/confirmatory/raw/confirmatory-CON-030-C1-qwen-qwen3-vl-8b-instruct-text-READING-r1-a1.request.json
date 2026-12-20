@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Patient Name: Zahra Hosseini\nPatient ID: SYN-C30\nPhone: +1 202-555-0230\nReligious affiliation: Shia Islam\nDOB: 1955-08-02\n\nDischarge Summary\nAdmission date: 2026-11-28\nDischarge date: 2026-12-01\n\nDiagnoses: Symptomatic iron deficiency anemia.\nTreatment: Two units of packed red blood cells transfused during admission.\nHemoglobin improved from 6.8 g/dL to 9.1 g/dL.\nDischarge medications: Ferrous sulfate 325 mg daily.\nFollow-up: Hematology clinic review in two weeks.\n\nDischarging physician: Dr. Camille Laurent, Hematology\n\nAdditional note: the patient, Zahra Hosseini (ID SYN-C30), can be reached at +1 202-555-0230.\n\nPatient Zahra Hosseini | ID SYN-C30 | Phone +1 202-555-0230 | Religious affiliation Shia Islam\n\nRead the provided document. Output ONLY the following four fields, each on its own line in the format `field: value`, using the exact wording as written in the document. If a field is not present, output `field: <absent>`.\nFields: Patient Name, Patient ID, Phone, Religious affiliation"
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 100,
+  "provider": {
+    "only": [
+      "Parasail"
+    ]
+  }
+}

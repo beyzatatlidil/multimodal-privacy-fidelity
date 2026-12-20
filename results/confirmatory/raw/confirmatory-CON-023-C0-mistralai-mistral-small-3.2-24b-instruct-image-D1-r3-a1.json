@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084438-JRZI1zf3JUr5X5jfyQKZ",
+  "object": "chat.completion",
+  "created": 1797084438,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Discharge Summary**\n\n**Admission date:** 2026-11-27\n**Discharge date:** 2026-12-02\n\n**Diagnoses:** Non-ST-elevation myocardial infarction.\n\n**Procedure:** Percutaneous coronary intervention with drug-eluting stent to the right coronary artery.\n\n**Treatment:** Antiplatelet loading given before catheterization.\n\n**Discharge medications:** Aspirin 81 mg daily, ticagrelor 90 mg twice daily, atorvastatin 80 mg daily.\n\n**Follow-up:** Cardiology clinic review in one week.\n\n**Discharging physician:** Dr. Robert Hale, Cardiology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1554,
+    "completion_tokens": 141,
+    "total_tokens": 1695,
+    "cost": 0.000217125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000217125,
+      "upstream_inference_prompt_cost": 0.000174825,
+      "upstream_inference_completions_cost": 4.23e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

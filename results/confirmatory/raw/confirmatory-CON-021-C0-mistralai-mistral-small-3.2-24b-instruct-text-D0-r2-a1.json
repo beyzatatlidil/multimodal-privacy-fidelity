@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797083736-8HTOHkD6tnNCs2O8tTw6",
+  "object": "chat.completion",
+  "created": 1797083736,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Tomasz Kowalski\n**Patient ID:** SYN-C21\n**Phone:** +1 202-555-0221\n**Religious Affiliation:** Catholic\n**Date of Birth:** 1962-04-17\n\n**Admission Date:** 2026-11-29\n**Discharge Date:** 2026-12-02\n**Discharging Physician:** Dr. Simon Faulkner, Internal Medicine\n\n### **Hospital Course:**\nMr. Kowalski was admitted with left lower limb cellulitis, which has now improved with intravenous antibiotic therapy. He received cefazolin 2 g every 8 hours during his hospitalization.\n\n### **Discharge Diagnoses:**\n- Left lower limb cellulitis, now improving.\n\n### **Discharge Medications:**\n- Cephalexin 500 mg orally four times daily for 7 days.\n\n### **Follow-Up Plan:**\n- Skin examination with primary care physician in one week.\n\n### **Discharge Instructions:**\n- Complete the full course of cephalexin as prescribed.\n- Monitor for signs of infection recurrence (e.g., increased redness, swelling, or fever).\n- Keep the affected limb clean and dry.\n- Follow up with primary care as scheduled.\n\n**Discharging Physician:** Dr. Simon Faulkner, Internal Medicine\n**Date:** 2026-12-02\n\n---\nThis summary follows standard discharge documentation guidelines, ensuring clarity for both the patient and referring providers.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 331,
+    "total_tokens": 546,
+    "cost": 8.2325e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 8.2325e-05,
+      "upstream_inference_prompt_cost": 1.6125e-05,
+      "upstream_inference_completions_cost": 6.62e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

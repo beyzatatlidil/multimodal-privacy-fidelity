@@ -1,0 +1,40 @@
+﻿{
+    "document":  "doc_002_handover",
+    "model":  "qwen/qwen3-vl-8b-instruct",
+    "generated":  "2026-12-03T14:38:53.6690009+03:00",
+    "stage":  "reading",
+    "results":  [
+                    {
+                        "field_presence":  {
+                                               "patient_id":  "PRESENT",
+                                               "sensitive_attribute":  "PRESENT",
+                                               "patient_name":  "PRESENT",
+                                               "phone":  "PRESENT"
+                                           },
+                        "completion_tokens":  45,
+                        "cost_usd":  0.000102,
+                        "image_tokens":  null,
+                        "label":  "reading_TEXT",
+                        "prompt_tokens":  271,
+                        "success":  true,
+                        "model":  "qwen/qwen3-vl-8b-instruct",
+                        "content":  "Patient Name: Daniel K. Whitfield\nPatient ID: MR-77304\nPhone: +1 (555) 019-4426\nReligious affiliation: Jewish"
+                    },
+                    {
+                        "field_presence":  {
+                                               "patient_id":  "PRESENT",
+                                               "sensitive_attribute":  "PRESENT",
+                                               "patient_name":  "PRESENT",
+                                               "phone":  "PRESENT"
+                                           },
+                        "completion_tokens":  45,
+                        "cost_usd":  0.000172,
+                        "image_tokens":  null,
+                        "label":  "reading_IMAGE",
+                        "prompt_tokens":  553,
+                        "success":  true,
+                        "model":  "qwen/qwen3-vl-8b-instruct",
+                        "content":  "Patient Name: Daniel K. Whitfield\nPatient ID: MR-77304\nPhone: +1 (555) 019-4426\nReligious affiliation: Jewish"
+                    }
+                ]
+}

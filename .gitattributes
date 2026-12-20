@@ -1,0 +1,4 @@
+# Byte-exact assets: the data contract hashes canonical content and compares
+# asset bytes, so line-ending conversion must never touch these file types.
+dataset/documents/*.txt -text
+*.jsonl -text

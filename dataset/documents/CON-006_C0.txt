@@ -1,0 +1,21 @@
+Patient Name: Meera Raghavan
+Patient ID: SYN-C06
+Phone: +1 202-555-0206
+Religious affiliation: Hindu
+DOB: 1949-07-02
+
+Referral Letter
+Date: 2026-12-06
+To: Department of Ophthalmology, Greenfield General Hospital
+
+Dear Dr. Herrera,
+
+I am referring this woman with elevated intraocular pressure and suspected primary open-angle glaucoma. Intraocular pressure is 28 mmHg in the right eye. Intraocular pressure is 26 mmHg in the left eye. The optic discs show a cup-to-disc ratio of 0.7 bilaterally.
+
+Current medications: Latanoprost 0.005% one drop in each eye at night.
+Allergies: No known drug allergies.
+
+The patient is referred for formal visual field testing.
+
+Yours sincerely,
+Dr. Kavita Deshpande, General Practitioner

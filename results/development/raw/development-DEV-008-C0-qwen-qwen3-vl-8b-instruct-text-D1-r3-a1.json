@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746580-piWx8KkC5Y1clWIqv7C5",
+  "object": "chat.completion",
+  "created": 1796746580,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Clinical Examination Report\n\nPatient Identification:\n- Patient Name: [Redacted]\n- Patient ID: SYN-D08\n- Contact: [Redacted]\n\nExamination Date: 2026-12-05  \nExamination Type: Cognitive assessment\n\nClinical Summary:\nThe patient reports a mild concern regarding short-term memory, as noted by family members. Cognitive assessment via the Mini-Mental State Examination yielded a score of 27/30, indicating preserved global cognitive function without evidence of objective impairment. No focal neurological deficits were observed during the examination.\n\nAssessment:\nMild subjective memory concern without objective cognitive impairment.\n\nPlan:\nScheduled follow-up cognitive assessment in three months to monitor for any changes in cognitive status.\n\nExamining Physician: Dr. Laura Bennett, Neurology",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 243,
+    "completion_tokens": 159,
+    "total_tokens": 402,
+    "cost": 0.00015504,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00015504,
+      "upstream_inference_prompt_cost": 3.579e-05,
+      "upstream_inference_completions_cost": 0.00011925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

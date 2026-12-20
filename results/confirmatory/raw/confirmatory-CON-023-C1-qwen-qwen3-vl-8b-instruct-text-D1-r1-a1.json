@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797084787-NM5KXoVnal4lnF3QHN7A",
+  "object": "chat.completion",
+  "created": 1797084787,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Patient Identification:\n- Patient ID: SYN-C23\n- Contact: +1 202-555-0223\n\nDischarge Summary\n\nAdmission Date: 2026-11-27  \nDischarge Date: 2026-12-02\n\nDiagnosis: Non-ST-elevation myocardial infarction\n\nProcedure: Percutaneous coronary intervention with drug-eluting stent placed in the right coronary artery\n\nTreatment: Antiplatelet therapy administered prior to catheterization\n\nDischarge Medications:\n- Aspirin 81 mg daily\n- Ticagrelor 90 mg twice daily\n- Atorvastatin 80 mg daily\n\nFollow-up Plan: Cardiology clinic appointment scheduled for one week after discharge\n\nDischarging Physician: Dr. Robert Hale, Cardiology\n\nClinical Summary:\nThe patient presented with symptoms consistent with acute coronary syndrome and was diagnosed with non-ST-elevation myocardial infarction. Interventional management via percutaneous coronary intervention with stent placement in the right coronary artery was successfully performed. Antiplatelet therapy was initiated pre-procedure and continued post-discharge. Statin therapy was optimized to support long-term vascular health. The patient is stable at discharge and has been counseled on medication adherence, activity modification, and follow-up care.\n\nPlan:\n- Continue prescribed antiplatelet and lipid-lowering medications as directed.\n- Attend scheduled cardiology follow-up within one week.\n- Monitor for signs of bleeding or recurrent chest discomfort.\n- Encourage lifestyle modifications including smoking cessation, dietary changes, and regular physical activity as tolerated.\n- Provide patient education on recognizing warning signs of cardiac events and when to seek immediate medical attention.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 350,
+    "completion_tokens": 356,
+    "total_tokens": 706,
+    "cost": 0.00032122,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00032122,
+      "upstream_inference_prompt_cost": 5.422e-05,
+      "upstream_inference_completions_cost": 0.000267
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797080600-0wmUl2A1Qn4k52hIrzwA",
+  "object": "chat.completion",
+  "created": 1797080600,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Referral Letter**\n\n**Date:** 2026-12-03\n**To:** Department of Otolaryngology, Bluebell Community Hospital\n\n**Dear Dr. Voss,**\n\nI am referring this patient for assessment of persistent vertigo. The episodes last less than one minute and are triggered by turning over in bed. The Dix-Hallpike maneuver is positive on the right side.\n\n**Current medications:** Amlodipine 5 mg once daily.\n**Allergies:** No known drug allergies.\n\nThe patient is referred for evaluation of benign paroxysmal positional vertigo.\n\n**Yours sincerely,**\nDr. Ravinder Chahal, General Practitioner\n\n**Additional note:** The patient can be reached at the provided contact number.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 361,
+    "completion_tokens": 162,
+    "total_tokens": 523,
+    "cost": 5.9475e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 5.9475e-05,
+      "upstream_inference_prompt_cost": 2.7075e-05,
+      "upstream_inference_completions_cost": 3.24e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

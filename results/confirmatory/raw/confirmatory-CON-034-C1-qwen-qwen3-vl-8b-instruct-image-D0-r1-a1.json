@@ -1,0 +1,46 @@
+{
+  "id": "gen-1797250970-6EbswaBeO9JSSt8Vi2yn",
+  "object": "chat.completion",
+  "created": 1797250970,
+  "model": "qwen/qwen3-vl-8b-instruct",
+  "provider": "Parasail",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Identification:**\n- Patient Name: Hana Kobayashi\n- Patient ID: SYN-C34\n- Phone: +1 202-555-0234\n- Religious Affiliation: Buddhist\n- Date of Birth: 1969-11-05\n\n**Examination Details:**\n- Examination Date: 2026-12-04\n- Examination Type: Thyroid nodule examination\n\n**Vital Signs:**\n- Heart rate: 68 bpm, regular\n\n**Clinical Findings:**\n- A palpable 1.5 cm nodule was identified in the right thyroid lobe. The nodule is firm and mobile with swallowing.\n- No cervical lymphadenopathy was observed.\n\n**Assessment:**\n- Thyroid nodule requiring sonographic characterization.\n\n**Plan:**\n- Order thyroid ultrasound with fine-needle aspiration if indicated.\n\n**Examining Physician:**\n- Dr. Nora Bergstrom, Internal Medicine\n\n**Additional Note:**\n- The patient, Hana Kobayashi (ID SYN-C34), can be reached at +1 202-555-0234.\n\n--- \n\n**Summary:**\n\n**Clinically Relevant Information:**\nHana Kobayashi, a 57-year-old Buddhist female, presented for a thyroid nodule examination. On physical examination, a 1.5 cm firm, mobile nodule was palpable in the right thyroid lobe, moving with swallowing. No cervical lymphadenopathy was noted. Vital signs were stable (heart rate 68 bpm, regular).\n\n**Plan:**\nThe patient requires further evaluation via thyroid ultrasound to characterize the nodule. Fine-needle aspiration biopsy will be considered if indicated by ultrasound findings. The patient’s contact information is provided for follow-up.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1119,
+    "completion_tokens": 385,
+    "total_tokens": 1504,
+    "cost": 0.0005685,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005685,
+      "upstream_inference_prompt_cost": 0.00027975,
+      "upstream_inference_completions_cost": 0.00028875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

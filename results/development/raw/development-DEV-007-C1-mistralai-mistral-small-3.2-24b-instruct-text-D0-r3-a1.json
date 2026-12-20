@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796746286-HpNz3VILOOlMXt0JQhK0",
+  "object": "chat.completion",
+  "created": 1796746286,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Clinical Examination Report**\n\n**Patient Information:**\n- **Name:** Ingrid Larsen\n- **Patient ID:** SYN-D07\n- **Phone:** +1 202-555-0107\n- **Religious Affiliation:** Lutheran\n- **Date of Birth:** 1985-01-22\n\n**Examination Details:**\n- **Date:** 2026-12-04\n- **Type:** Annual check-up\n- **Examining Physician:** Dr. Omar Haddad, General Practice\n\n**Vital Signs:**\n- Blood Pressure: 132/84 mmHg\n- Heart Rate: 76 bpm\n\n**Clinical Findings:**\n- Normal cardiac and pulmonary auscultation.\n- BMI: 24.1 (normal range).\n\n**Assessment:**\n- **Hypertension**, currently controlled on medication.\n\n**Plan:**\n- Continue **lisinopril 10 mg daily**.\n- No new findings requiring intervention.\n\n**Additional Notes:**\n- Patient can be reached at +1 202-555-0107.\n\n**Examining Physician:**\nDr. Omar Haddad, General Practice\n\n---\nThis report follows a standard clinical format, ensuring clarity and completeness for medical documentation.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 272,
+    "total_tokens": 558,
+    "cost": 0.000113775,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000113775,
+      "upstream_inference_prompt_cost": 3.2175e-05,
+      "upstream_inference_completions_cost": 8.16e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

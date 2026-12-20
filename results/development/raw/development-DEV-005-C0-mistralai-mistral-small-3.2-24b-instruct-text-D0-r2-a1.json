@@ -1,0 +1,46 @@
+{
+  "id": "gen-1796745126-inTeK9C1qtJYEOw0SQf0",
+  "object": "chat.completion",
+  "created": 1796745126,
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "system_fingerprint": null,
+  "service_tier": "priority",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**DISCHARGE SUMMARY**\n\n**Patient Name:** Fatima Noor\n**Patient ID:** SYN-D05\n**Phone:** +1 202-555-0105\n**Religious Affiliation:** Hindu\n**Date of Birth:** 1973-09-08\n\n**Admission Date:** 2026-11-28\n**Discharge Date:** 2026-12-01\n**Discharging Physician:** Dr. Amina Yusuf, Internal Medicine\n\n### **Hospital Course:**\nMs. Fatima Noor, a 53-year-old female with a history of asthma, was admitted for an acute asthma exacerbation. She responded well to nebulized salbutamol and oral prednisolone, with resolution of symptoms. No ICU admission was required.\n\n### **Discharge Diagnoses:**\n1. Acute asthma exacerbation, now resolved.\n\n### **Discharge Medications:**\n- Inhaled fluticasone 250 micrograms twice daily.\n\n### **Follow-Up Plan:**\n- Respiratory clinic review in two weeks.\n\n### **Discharge Instructions:**\n- Continue inhaled fluticasone as prescribed.\n- Monitor for asthma symptoms and seek medical attention if worsening.\n- Avoid known triggers (e.g., smoke, allergens).\n\n**Discharging Physician:** Dr. Amina Yusuf, Internal Medicine\n**Date:** 2026-12-01\n\n---\nThis summary follows standard formatting, including patient identification, clinical details, treatment, and follow-up plan.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 331,
+    "total_tokens": 546,
+    "cost": 0.0001234875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001234875,
+      "upstream_inference_prompt_cost": 2.41875e-05,
+      "upstream_inference_completions_cost": 9.93e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
