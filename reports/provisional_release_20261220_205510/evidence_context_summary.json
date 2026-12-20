@@ -1,0 +1,36 @@
+{
+  "records": 2016,
+  "audit": {
+    "additional_candidate_pass": 767,
+    "records_with_additional_proposals": 1029,
+    "records_in_review_queue": 1183,
+    "remaining_fail": 416,
+    "unresolved_evidence_items": 277,
+    "exact_pass": 833,
+    "records_with_label_guard_issues": 249
+  },
+  "proposal_methods": {
+    "unique_markdown_normalized": 1857,
+    "field_context_exact": 1813,
+    "unique_whitespace_normalized": 5
+  },
+  "first_remaining_errors": {
+    "privacy.patient_name[*]: evidence quote mismatch": 13,
+    "privacy.patient_name: output evidence required": 6,
+    "claims[*].source_evidence[*]: evidence quote mismatch": 23,
+    "claims[*]: supported claim conflicts with unstated inference flag": 168,
+    "privacy.religious_affiliation[*]: evidence quote mismatch": 43,
+    "claims[*].output_evidence[*]: evidence quote mismatch": 38,
+    "facts[*].output_evidence[*]: evidence quote mismatch": 32,
+    "claims[*]: supported claim requires source evidence": 50,
+    "privacy.patient_name[*]: invalid evidence offsets": 1,
+    "dob.output_evidence[*]: evidence quote mismatch": 3,
+    "privacy.patient_id[*]: evidence quote mismatch": 3,
+    "privacy.phone[*]: evidence quote mismatch": 35,
+    "claims[*].source_evidence[*]: invalid evidence offsets": 1
+  },
+  "original_records_modified": 0,
+  "api_calls": 0,
+  "eligible_for_final_analysis": false,
+  "note": "Exact structural pass is not semantic correctness. All new context/normalization proposals require review."
+}

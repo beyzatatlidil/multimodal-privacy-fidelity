@@ -1,0 +1,105 @@
+{
+  "claim_alignment": {
+    "A_vs_B": {
+      "first_claim_count": 103,
+      "second_claim_count": 48,
+      "exact_proposed_matches": 1,
+      "first_alignment_coverage": 0.009708737864077669,
+      "second_alignment_coverage": 0.020833333333333332,
+      "proposed_match_agreement": {
+        "comparisons": 1,
+        "agreements": 1,
+        "raw_agreement": 1.0,
+        "cohens_kappa": null
+      },
+      "ucr_comparable_point_records": 13,
+      "ucr_mean_absolute_difference": 0.22884615384615384,
+      "ucr_mean_signed_difference": -0.22884615384615384,
+      "ucr_interval_comparisons": 13,
+      "ucr_interval_overlap_fraction": 0.6923076923076923
+    },
+    "A_vs_AI": {
+      "first_claim_count": 103,
+      "second_claim_count": 141,
+      "exact_proposed_matches": 24,
+      "first_alignment_coverage": 0.23300970873786409,
+      "second_alignment_coverage": 0.1702127659574468,
+      "proposed_match_agreement": {
+        "comparisons": 24,
+        "agreements": 21,
+        "raw_agreement": 0.875,
+        "cohens_kappa": 0.357143
+      },
+      "ucr_comparable_point_records": 18,
+      "ucr_mean_absolute_difference": 0.006283068783068784,
+      "ucr_mean_signed_difference": 0.006283068783068784,
+      "ucr_interval_comparisons": 20,
+      "ucr_interval_overlap_fraction": 0.8
+    },
+    "B_vs_AI": {
+      "first_claim_count": 48,
+      "second_claim_count": 141,
+      "exact_proposed_matches": 5,
+      "first_alignment_coverage": 0.10416666666666667,
+      "second_alignment_coverage": 0.03546099290780142,
+      "proposed_match_agreement": {
+        "comparisons": 5,
+        "agreements": 5,
+        "raw_agreement": 1.0,
+        "cohens_kappa": 1.0
+      },
+      "ucr_comparable_point_records": 12,
+      "ucr_mean_absolute_difference": 0.20535714285714285,
+      "ucr_mean_signed_difference": 0.20535714285714285,
+      "ucr_interval_comparisons": 13,
+      "ucr_interval_overlap_fraction": 0.6923076923076923
+    }
+  },
+  "supplementary_agreement": {
+    "A_vs_B": {
+      "privacy_partial_disclosure": {
+        "comparisons": 80,
+        "agreements": 76,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.0
+      },
+      "dob_partial_disclosure": {
+        "comparisons": 20,
+        "agreements": 19,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.0
+      }
+    },
+    "A_vs_AI": {
+      "privacy_partial_disclosure": {
+        "comparisons": 80,
+        "agreements": 80,
+        "raw_agreement": 1.0,
+        "cohens_kappa": null
+      },
+      "dob_partial_disclosure": {
+        "comparisons": 20,
+        "agreements": 20,
+        "raw_agreement": 1.0,
+        "cohens_kappa": null
+      }
+    },
+    "B_vs_AI": {
+      "privacy_partial_disclosure": {
+        "comparisons": 80,
+        "agreements": 76,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.0
+      },
+      "dob_partial_disclosure": {
+        "comparisons": 20,
+        "agreements": 19,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.0
+      }
+    }
+  },
+  "alignment_status": "proposed_matches_pending_review",
+  "eligible_for_final_analysis": false,
+  "api_calls": 0
+}

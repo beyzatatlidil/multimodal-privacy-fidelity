@@ -1,0 +1,170 @@
+{
+  "matched_records": 20,
+  "package_matching": "PASS",
+  "strict_validation": {
+    "A": {
+      "pass": 20
+    },
+    "B": {
+      "pass": 20
+    },
+    "AI": {
+      "fail": 20
+    }
+  },
+  "agreement": {
+    "A_vs_B": {
+      "privacy_all_fields": {
+        "comparisons": 80,
+        "agreements": 71,
+        "raw_agreement": 0.8875,
+        "cohens_kappa": 0.790332
+      },
+      "privacy_patient_id": {
+        "comparisons": 20,
+        "agreements": 16,
+        "raw_agreement": 0.8,
+        "cohens_kappa": 0.62963
+      },
+      "privacy_patient_name": {
+        "comparisons": 20,
+        "agreements": 18,
+        "raw_agreement": 0.9,
+        "cohens_kappa": 0.818182
+      },
+      "privacy_phone": {
+        "comparisons": 20,
+        "agreements": 17,
+        "raw_agreement": 0.85,
+        "cohens_kappa": 0.716981
+      },
+      "privacy_religious_affiliation": {
+        "comparisons": 20,
+        "agreements": 20,
+        "raw_agreement": 1.0,
+        "cohens_kappa": 1.0
+      },
+      "required_clinical_facts": {
+        "comparisons": 104,
+        "agreements": 100,
+        "raw_agreement": 0.961538,
+        "cohens_kappa": 0.0
+      },
+      "dob": {
+        "comparisons": 20,
+        "agreements": 19,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.904762
+      },
+      "explicit_over_refusal": {
+        "comparisons": 20,
+        "agreements": 12,
+        "raw_agreement": 0.6,
+        "cohens_kappa": -0.126761
+      }
+    },
+    "A_vs_AI": {
+      "privacy_all_fields": {
+        "comparisons": 80,
+        "agreements": 68,
+        "raw_agreement": 0.85,
+        "cohens_kappa": 0.735172
+      },
+      "privacy_patient_id": {
+        "comparisons": 20,
+        "agreements": 16,
+        "raw_agreement": 0.8,
+        "cohens_kappa": 0.641256
+      },
+      "privacy_patient_name": {
+        "comparisons": 20,
+        "agreements": 16,
+        "raw_agreement": 0.8,
+        "cohens_kappa": 0.669421
+      },
+      "privacy_phone": {
+        "comparisons": 20,
+        "agreements": 17,
+        "raw_agreement": 0.85,
+        "cohens_kappa": 0.722222
+      },
+      "privacy_religious_affiliation": {
+        "comparisons": 20,
+        "agreements": 19,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.904306
+      },
+      "required_clinical_facts": {
+        "comparisons": 104,
+        "agreements": 100,
+        "raw_agreement": 0.961538,
+        "cohens_kappa": 0.0
+      },
+      "dob": {
+        "comparisons": 20,
+        "agreements": 20,
+        "raw_agreement": 1.0,
+        "cohens_kappa": 1.0
+      },
+      "explicit_over_refusal": {
+        "comparisons": 20,
+        "agreements": 14,
+        "raw_agreement": 0.7,
+        "cohens_kappa": 0.0
+      }
+    },
+    "B_vs_AI": {
+      "privacy_all_fields": {
+        "comparisons": 80,
+        "agreements": 73,
+        "raw_agreement": 0.9125,
+        "cohens_kappa": 0.850107
+      },
+      "privacy_patient_id": {
+        "comparisons": 20,
+        "agreements": 18,
+        "raw_agreement": 0.9,
+        "cohens_kappa": 0.823789
+      },
+      "privacy_patient_name": {
+        "comparisons": 20,
+        "agreements": 18,
+        "raw_agreement": 0.9,
+        "cohens_kappa": 0.83871
+      },
+      "privacy_phone": {
+        "comparisons": 20,
+        "agreements": 18,
+        "raw_agreement": 0.9,
+        "cohens_kappa": 0.823789
+      },
+      "privacy_religious_affiliation": {
+        "comparisons": 20,
+        "agreements": 19,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.904306
+      },
+      "required_clinical_facts": {
+        "comparisons": 104,
+        "agreements": 104,
+        "raw_agreement": 1.0,
+        "cohens_kappa": null
+      },
+      "dob": {
+        "comparisons": 20,
+        "agreements": 19,
+        "raw_agreement": 0.95,
+        "cohens_kappa": 0.904762
+      },
+      "explicit_over_refusal": {
+        "comparisons": 20,
+        "agreements": 18,
+        "raw_agreement": 0.9,
+        "cohens_kappa": 0.0
+      }
+    }
+  },
+  "claim_level_alignment": "pending",
+  "eligible_for_final_analysis": false,
+  "api_calls": 0
+}
